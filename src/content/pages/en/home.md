@@ -31,7 +31,7 @@ items:
     text: A shortlist of qualified Serbian production partners, documents and certificates checked, landed cost and samples. The factory sells and invoices you directly. Buyers pay me nothing.
     href: /en/buyers/
   - title: For manufacturers in Serbia
-    text: Market assessment, market research and market entry. A free first meeting, a market report built on real calls to buyers, then entry strategy and execution only if you decide to go ahead.
+    text: Market assessment, market research and market entry. A free first meeting, a market report built on real calls to buyers, then entry strategy and execution, with lead generation and a managed sales pipeline, only if you decide to go ahead.
     href: /en/manufacturers/
   - title: Into Serbia, and mergers both ways
     text: I help Scandinavian and EU companies find buyers and partners in Serbia. In buyouts and mergers I act as intermediary and coordinator, finding the other side and coordinating lawyers and other professionals on your behalf.

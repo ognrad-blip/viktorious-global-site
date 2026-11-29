@@ -1,6 +1,6 @@
 ---
 title: For Serbian manufacturers
-description: Market assessment, market research and market entry in Scandinavia for Serbian manufacturers. Free first meeting, a market report based on real calls to buyers, then entry strategy and execution if you decide to go ahead.
+description: Market assessment, market research and market entry in Scandinavia for Serbian manufacturers. Free first meeting, a market report based on real calls to buyers, then lead generation and a managed sales pipeline if you decide to go ahead.
 heading: Sell to Scandinavian industry, with someone who sells to Norwegian companies every day.
 lead: I am Norwegian and Serbian, native in both languages. What I offer Serbian manufacturers is market assessment, market research and market entry, meaning the entry strategy and its execution. First we find out whether a Scandinavian market is worth it. Then, if you decide to go ahead, I take you into it.
 steps:
@@ -9,18 +9,18 @@ steps:
   - title: Market assessment and research
     text: A paid report on the target market you suggest. I spend 10 days on discovery, including calling potential buyers to test real interest. In a second meeting I present the report, with potential buyers, landed cost (freight and customs), competitors and the likelihood of success.
   - title: Market entry, only if you want to go ahead
-    text: Entry strategy and execution. If you decide to pursue Scandinavia, we continue on a monthly retainer, plus a percentage of the sales revenue I bring in once that commission exceeds the retainer.
+    text: Entry strategy and execution, including lead generation and building, moving and improving your sales pipeline. If you decide to pursue Scandinavia, we continue on a monthly retainer, plus a percentage of the sales revenue I bring in once that commission exceeds the retainer.
 items:
-  - title: Target list
-    text: We agree together which types of buyers and which countries to go after.
-  - title: Outreach
-    text: I call and email potential buyers, in Norwegian or English.
-  - title: Meetings
-    text: I visit buyers in Scandinavia, with you there or on your behalf.
-  - title: Quotes and samples
-    text: Quotes with landed cost, the documents buyers ask for, and samples for their approval.
+  - title: Lead generation
+    text: We agree which types of buyers and which countries to go after. I find the companies that fit, and the people in them who decide on purchasing.
+  - title: Pipeline generation
+    text: I call and email those buyers in Norwegian or English, and turn real interest into conversations and requests for quotes.
+  - title: Moving the pipeline
+    text: Meetings in Scandinavia, with you there or on your behalf, and quotes with landed cost, documents and samples, to move each buyer from first contact towards an order.
   - title: Orders and follow-up
-    text: You invoice the buyer directly. I stay the buyer's contact after delivery.
+    text: You invoice the buyer directly. I stay the buyer's contact after delivery, so the first order can become the next one.
+  - title: Improving the pipeline
+    text: I look at what works and what does not, drop dead ends, and put the effort where buyers are most likely to order.
 guarantee: I do not guarantee or promise results. Many factors can go either way, positive and negative, and I am not a guarantor for outcomes. What I promise is the work, done properly, and honest news, good or bad.
 cadence: I am not a miracle worker. I am a hard worker with a strategy, experience and knowledge. I work autonomously, on my own schedule, and I tell you straight away when there is news, good or bad. Always direct, and I tell it how it is.
 timeline:
