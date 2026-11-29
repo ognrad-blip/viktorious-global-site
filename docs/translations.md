@@ -34,6 +34,10 @@ the English, change the other two as well.
 | intermediary and coordinator (never the word for consultant-in-M&A) | mellomledd og koordinator | posrednik i koordinator |
 | cable harnesses | kabelsett | kablovski setovi |
 | metal fabrication and machining | metallbearbeiding og maskinering | metaloprerada i mašinska obrada |
+| more services | flere tjenester | ostale usluge |
+| AI product managers and developers | AI-produktledere og utviklere | AI produkt menadžeri i programeri |
+| customer service centre | kundesenter | centar za korisničku podršku |
+| at Serbian cost levels | til serbisk kostnadsnivå | po troškovima na srpskom nivou |
 
 Serbian addresses the reader with lowercase *vi* (web copy to many readers).
 Norwegian uses *du*, and *dere* where a company is meant.

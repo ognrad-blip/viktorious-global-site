@@ -13,8 +13,8 @@ const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
 <header class="sticky top-0 z-30 border-b border-line/80 bg-paper/90 backdrop-blur supports-[backdrop-filter]:bg-paper/75">
   <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-4 sm:px-8">
     <a href={`/${lang}/`} aria-label={ui.homeAria}><Logo /></a>
-    <nav aria-label={ui.mainNav} class="hidden md:block">
-      <ul class="flex items-center gap-8 text-[0.9rem]">
+    <nav aria-label={ui.mainNav} class="hidden lg:block">
+      <ul class="flex items-center gap-5 xl:gap-8 text-[0.88rem] xl:text-[0.9rem] whitespace-nowrap">
         {nav.map((n) => (
           <li>
             <a href={n.href} class:list={['transition-colors hover:text-fjord', path === n.href ? 'text-fjord font-semibold' : 'text-muted']} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a>
@@ -22,8 +22,8 @@ const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
         ))}
       </ul>
     </nav>
-    <div class="flex items-center gap-3 sm:gap-5">
-      <nav aria-label={ui.langLabel} class="hidden sm:block text-[0.78rem] font-semibold tracking-[0.08em] text-muted">
+    <div class="flex min-w-0 items-center gap-2 sm:gap-5">
+      <nav aria-label={ui.langLabel} class="hidden sm:block whitespace-nowrap text-[0.78rem] font-semibold tracking-[0.08em] text-muted">
         {langs.map((l, i) => (
           <>
             {i > 0 && <span aria-hidden="true" class="mx-1 text-line">/</span>}
@@ -31,8 +31,8 @@ const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
           </>
         ))}
       </nav>
-      <a href={bookHref} class="btn btn-copper whitespace-nowrap px-3.5 py-2 text-[0.8rem] sm:px-4 sm:text-[0.85rem]" rel={company.calendarUrl ? 'noopener' : undefined}>{ui.book}</a>
-      <details class="relative md:hidden">
+      <a href={bookHref} class="btn btn-copper min-w-0 text-center leading-tight sm:whitespace-nowrap px-3 py-2 text-[0.8rem] sm:px-4 sm:text-[0.85rem]" rel={company.calendarUrl ? 'noopener' : undefined}>{ui.book}</a>
+      <details class="relative lg:hidden">
         <summary class="flex h-9 w-9 cursor-pointer list-none items-center justify-center rounded-[3px] border border-line text-fjord" aria-label={ui.menu}>
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.5"/></svg>
         </summary>
