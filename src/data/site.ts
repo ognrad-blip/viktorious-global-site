@@ -12,10 +12,10 @@ export const company = {
   vat: '[VAT (PDV) number, if registered]',
   registry: 'Registered with the Serbian Business Registers Agency (APR)',
   email: '[email]@viktoriousglobal.com',
-  phoneNo: '[+47 phone number]',
-  phoneRs: '[+381 phone number]',
+  phoneNo: '+47 458 94 807',
+  phoneRs: '+381 65 244 8410',
   calendarUrl: '', // e.g. a Google Calendar or Cal.com booking link
-  linkedinUrl: '', // Ognjen's LinkedIn profile
+  linkedinUrl: 'https://www.linkedin.com/in/ognjen-radakovic-53067319b/', // Ognjen's LinkedIn profile
   domain: 'viktoriousglobal.com',
 };
 

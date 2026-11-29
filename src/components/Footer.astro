@@ -31,8 +31,9 @@ const rows: [string, string][] = [
       <p class="text-fjord-100/70">Email</p>
       <p set:html={rich(company.email)} />
       <p class="mt-3 text-fjord-100/70">Phone</p>
-      <p set:html={rich(company.phoneNo)} />
-      <p set:html={rich(company.phoneRs)} />
+      <p><a class="hover:text-white" href={`tel:${company.phoneNo.replace(/\s/g, '')}`}>{company.phoneNo}</a> (Norway)</p>
+      <p><a class="hover:text-white" href={`tel:${company.phoneRs.replace(/\s/g, '')}`}>{company.phoneRs}</a> (Serbia)</p>
+      <p class="mt-3"><a class="underline underline-offset-2 hover:text-white" href={company.linkedinUrl} rel="noopener">LinkedIn</a></p>
     </div>
   </div>
   <div class="border-t border-white/10">

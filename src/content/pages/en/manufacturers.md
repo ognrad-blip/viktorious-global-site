@@ -1,7 +1,7 @@
 ---
 title: For Serbian manufacturers
 description: Sell to Scandinavian industry. Free first meeting, a market report based on real calls to buyers, and sales representation if you decide to go ahead.
-heading: Sell to Scandinavian industry, with someone who has sold there for [X] years.
+heading: Sell to Scandinavian industry, with someone who sells to Norwegian companies every day.
 lead: I am Norwegian and Serbian, native in both languages. I help Serbian manufacturers test a Scandinavian market before they spend money on it, and then sell there if the answer is yes.
 steps:
   - title: Free first meeting
