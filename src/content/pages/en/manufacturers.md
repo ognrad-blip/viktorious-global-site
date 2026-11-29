@@ -14,7 +14,7 @@ items:
   - title: Lead generation
     text: We agree which types of buyers and which countries to go after. I find the companies that fit, and the people in them who decide on purchasing. My network is wide and varied, and one of my biggest assets. When it helps, I am not afraid to use it.
   - title: Pipeline generation
-    text: I call and email those buyers in Norwegian or English, and turn real interest into conversations and requests for quotes.
+    text: I call and email those buyers in Norwegian or English, and turn real interest into conversations and requests for quotes. My Norwegian-speaking co-workers and assistants help with prospecting and with booking calls and meetings. I run the work and stay your one contact.
   - title: Moving the pipeline
     text: Meetings in Scandinavia, with you there or on your behalf, and quotes with landed cost, documents and samples, to move each buyer from first contact towards an order.
   - title: Orders and follow-up
@@ -72,6 +72,8 @@ faq:
     a: No. Results depend on many factors that can go either way, positive and negative, so I never guarantee or promise outcomes. What I do promise is hard work, a clear strategy and honest news, good or bad.
   - q: Do I have to continue after the report?
     a: No. Further cooperation happens only if you decide to pursue Scandinavia.
+  - q: Do you do all of this alone?
+    a: No. I have Norwegian-speaking co-workers and assistants who help with prospecting and with booking meetings and calls. I run the work myself, and I stay your one contact from start to finish.
   - q: Do you work with my competitors?
     a: No. I never take on competing manufacturers. Once we decide to work together, you are with me and I am with you.
   - q: How is the commission tracked?
