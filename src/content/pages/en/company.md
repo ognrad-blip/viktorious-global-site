@@ -17,6 +17,6 @@ Serbian law requires a company website to show its legal name, seat address, reg
 
 - Connects Serbian manufacturers with buyers in Scandinavia, and Scandinavian and EU companies with Serbia
 - Market reports and sales representation for manufacturers
-- Sourcing support for buyers, at no cost to the buyer
+- Sourcing support for buyers: free when I bring the factory, or a paid supplier assessment when the buyer asks me to search
 - In-person meetings and interpreting in Norwegian, Serbian and English
 - Intermediary and coordinator in mergers and buyouts

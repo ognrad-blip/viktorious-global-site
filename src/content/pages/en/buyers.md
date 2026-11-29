@@ -2,7 +2,7 @@
 title: For Scandinavian buyers
 description: Qualified Serbian production partners, checked documents, landed cost and samples, with one Norwegian-speaking contact. Free when I bring you a factory; a paid supplier assessment when you ask me to search for you.
 heading: Qualified Serbian suppliers, with one contact who speaks your language.
-lead: Either I bring you a Serbian factory I represent, at no cost to you, or you ask me to find suppliers and I work for you. Either way I check the factories, show you the landed cost and arrange samples, and the factory sells and invoices you directly.
+lead: You send me drawings and requirements. I find and check Serbian factories in person, show you the landed cost and arrange samples. The factory sells and invoices you directly.
 items:
   - title: A shortlist of the best options
     text: I reach out across the market, not only to factories I already work with, and narrow it down to the Serbian factories that fit your part best on capability, capacity and price.
@@ -12,6 +12,8 @@ items:
     text: A price you can compare with your current supplier, including freight and customs to your site.
   - title: Samples before you commit
     text: Samples or a first article for your approval before any order.
+  - title: On the ground when it matters
+    text: I visit every factory before it reaches your shortlist, can be there for first-article checks if you want, and take up problems with the factory in its own language.
   - title: One contact after delivery
     text: I stay your contact once orders start, for questions, changes and follow-up with the factory.
 steps:
@@ -28,10 +30,10 @@ steps:
 options:
   - title: I bring you a factory
     tag: Free for you
-    text: When I approach you with a Serbian factory I represent, you pay me nothing. The factory pays me, and I tell you that openly from the start.
+    text: When I approach you with a Serbian factory I represent, you pay me nothing. The factory pays me, and I say so from the start.
   - title: You ask me to find suppliers
     tag: Paid supplier assessment
-    text: "It starts with a free first meeting. If, from my knowledge and experience, there are no good options in Serbia that could replace your current supplier, I tell you there and then, so you do not pay for an assessment that will not help you. If there are, you give me all your criteria, needs and specifications, and I work for you. I reach out across the market, check the suppliers and give you an honest view of the best choices, and we go through them together. I never disqualify a supplier on personal preference, only against your criteria. If a supplier I also represent is among the options, I tell you openly. The price is fixed and agreed up front."
+    text: After a free first meeting, you pay a fixed price agreed up front and I work for you. I reach out across the market and give you a comparison of the suppliers that meet your criteria, with capability and capacity, documents and certificates checked, landed cost and my recommendation. We go through it together. If one of them is a factory I also represent, I tell you.
 confidential: I work under strict NDA. How you work, your prices and your procedures stay between us and the parties involved in the deal. I never disclose them to anyone else without your permission, and I name you as a reference only if you say so.
 faq:
   - q: What does it cost me as a buyer?
@@ -39,7 +41,7 @@ faq:
   - q: What if there is nothing better than my current supplier?
     a: Then I tell you in the first meeting, honestly and from my knowledge and experience, before you pay for anything. I would rather lose an assignment than sell you an assessment that will not help you.
   - q: Whose side are you on?
-    a: "It depends on who asked. When I bring you a factory I represent, the factory pays me and I tell you so openly. When you ask me to find suppliers, you pay me and I work for you. I reach out across the market and judge every supplier against your criteria. I never disqualify a supplier on personal preference, only against your criteria. If a supplier I also represent is among the options, I tell you openly. Either way, I only introduce factories I have visited and would put my name to, because one bad introduction costs me both the buyer and the factory."
+    a: It depends on who asked. When I bring you a factory I represent, the factory pays me and I tell you so. When you ask me to find suppliers, you pay me and I work for you. I judge every supplier against your criteria, never on personal preference, and I tell you if one of them is a factory I also represent. Either way, I only introduce factories I have visited and would put my name to, because one bad introduction costs me both the buyer and the factory.
   - q: Who invoices, and who do I sign with?
     a: The factory. You sign your purchase agreement with the factory, it invoices you, and you pay it directly.
   - q: Why Serbia rather than Asia or Poland?
@@ -67,20 +69,11 @@ cta:
   href: /en/contact/#buyer
 ---
 
-## Who pays
-
-**The factory sells and invoices directly in both cases.** You sign your purchase agreement with the factory and pay the factory.
-
-- **I bring you a factory:** the factory pays me, you pay me nothing, and I tell you openly that I represent it.
-- **You ask me to find suppliers:** you pay a fixed price agreed up front, and I work for you. I never disqualify a supplier on personal preference, only against your criteria.
-
-You are free to compare every offer with your current supplier, and I never ask you for exclusivity.
-
 ## In person, in both countries
 
 I can visit factories on your behalf and report back, or travel with you to meet them and interpret both ways between Norwegian, Serbian and English. I can also meet you at your site in Scandinavia.
 
-My network in Serbia and Norway is wide and varied, and it is one of my biggest assets. I use it to find the right factory for your part, including ones that are hard to find online.
+I use my network in Serbia and Norway to find the right factory for your part, including ones that are hard to find online.
 
 ## What I source
 
