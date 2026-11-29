@@ -111,6 +111,8 @@ I quote the market report and the retainer after our first meeting, based on you
 - Metal fabrication and machining
 - Cable harnesses and electrical assembly
 
+Also: clothing and workwear, furniture and interiors, footwear and leather goods, cosmetics and natural products, and plastic parts (injection moulding).
+
 ## Mergers and buyouts
 
 If you want to sell your company, buy one in Scandinavia, or merge, I act as intermediary and coordinator. I find and approach the other side, gather the paperwork, and hire and coordinate lawyers and other professionals on your behalf.

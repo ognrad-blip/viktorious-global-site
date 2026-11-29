@@ -74,6 +74,8 @@ My network in Serbia and Norway is wide and varied, and it is one of my biggest 
 - Metal fabrication and machining
 - Cable harnesses and electrical assembly
 
+Also: clothing and workwear, furniture and interiors, footwear and leather goods, cosmetics and natural products, and plastic parts (injection moulding).
+
 If your need is outside these areas, ask anyway. I will tell you plainly if I am not the right person.
 
 ## Duty and origin

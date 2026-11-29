@@ -16,6 +16,7 @@ const pages = defineCollection({
     items: z.array(item).optional(),
     proofs: z.array(item.extend({ sources: z.array(z.object({ label: z.string(), href: z.string() })).optional() })).optional(),
     categories: z.array(item).optional(),
+    also: z.array(item).optional(),
     steps: z.array(item).optional(),
     cta: z.object({ label: z.string(), href: z.string(), note: z.string().optional() }).optional(),
     status: z.string().optional(),

@@ -28,6 +28,17 @@ categories:
     text: The other direction. I help Scandinavian and EU companies find buyers and partners in Serbia.
   - title: Mergers and acquisitions
     text: Buyouts and mergers in both directions. I act as intermediary and coordinator.
+also:
+  - title: Clothing and workwear
+    text: Private-label garments, uniforms and protective workwear.
+  - title: Furniture and interiors
+    text: Upholstered and solid furniture, and fittings for hotels and offices.
+  - title: Footwear and leather goods
+    text: Shoes, boots and leather products made to your design.
+  - title: Cosmetics and natural products
+    text: Herbal and natural products, and private-label care products.
+  - title: Plastic parts
+    text: Injection-moulded parts, alongside metal fabrication.
 items:
   - title: For buyers in Scandinavia
     text: A shortlist of the best Serbian production partners for your part, documents and certificates checked, landed cost and samples. The factory sells and invoices you directly. Buyers pay me nothing.
