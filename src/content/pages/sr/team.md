@@ -9,14 +9,25 @@ members:
     photo: ognjen-office
     role: Osnivač · strategija i vaš kontakt
     text: Vodim strategiju i trgovinu između Srbije i Skandinavije, obilazim fabrike i sastajem se sa kupcima. Ja sam vaša jedina kontakt osoba, na srpskom, norveškom ili engleskom.
+    links:
+      - label: LinkedIn
+        href: https://www.linkedin.com/in/ognjen-radakovic-53067319b/
   - name: Milica Miljus
     initials: MM
     role: Specijalista za korisničku podršku i odnose sa klijentima
     text: Milica vodi korisničku podršku i prodajne operacije u Srbiji, od obuke tima do kvaliteta svakodnevnog rada.
+    links:
+      - label: LinkedIn
+        href: https://www.linkedin.com/in/milica-miljus-17111994mc/
   - name: Srđan Mijušković
     initials: SM
     role: IT i AI
     text: Srđan sa mnom radi na IT-u, generisanju potencijalnih kupaca i optimizaciji prodajnog toka, i vodi tim AI produkt menadžera i programera koji razvija AI proizvode, vodi DevOps i integriše rešenja sa vašim sistemima.
+    links:
+      - label: LinkedIn
+        href: https://www.linkedin.com/in/srdjanmijuskovic/
+      - label: srdan.dev
+        href: https://www.srdan.dev
   - name: Saradnici koji govore norveški
     initials: NO
     role: Pronalaženje kupaca i zakazivanje

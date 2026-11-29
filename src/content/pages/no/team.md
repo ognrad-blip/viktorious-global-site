@@ -9,14 +9,25 @@ members:
     photo: ognjen-office
     role: Grunnlegger · strategi og din kontakt
     text: Jeg leder strategien og handelen mellom Serbia og Skandinavia, besøker fabrikkene og møter innkjøperne. Jeg er din eneste kontaktperson, på norsk, serbisk eller engelsk.
+    links:
+      - label: LinkedIn
+        href: https://www.linkedin.com/in/ognjen-radakovic-53067319b/
   - name: Milica Miljus
     initials: MM
     role: Spesialist i kundeservice og kunderelasjoner
     text: Milica leder kundeservice og salgsdrift i Serbia, fra opplæring av teamet til kvaliteten i arbeidet hver dag.
+    links:
+      - label: LinkedIn
+        href: https://www.linkedin.com/in/milica-miljus-17111994mc/
   - name: Srdjan Mijušković
     initials: SM
     role: IT og AI
     text: Srdjan jobber sammen med meg med IT, leadgenerering og optimalisering av salgspipeline, og leder teamet av AI-produktledere og utviklere som bygger AI-produkter, drifter DevOps og integrerer løsningene med systemene deres.
+    links:
+      - label: LinkedIn
+        href: https://www.linkedin.com/in/srdjanmijuskovic/
+      - label: srdan.dev
+        href: https://www.srdan.dev
   - name: Norsktalende medarbeidere
     initials: NO
     role: Prospektering og booking
