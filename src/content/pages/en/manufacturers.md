@@ -78,7 +78,7 @@ faq:
   - q: Will you share our prices or name us to others?
     a: No. I work under strict NDA. Your prices, procedures and way of working stay between us and the buyers involved. I name you as a reference only if you allow it.
   - q: Do you work with my competitors?
-    a: No. I never take on competing manufacturers. Once we decide to work together, you are with me and I am with you.
+    a: No. I never take on a manufacturer that competes with you for the same product and the same buyers. Once we decide to work together, you are with me and I am with you.
   - q: How is the commission tracked?
     a: The buyers I bring in are named in our agreement. You invoice them directly and send me a monthly statement of sales to those buyers. Commission is calculated on that sales revenue.
   - q: Which certificates do Scandinavian buyers ask for?
