@@ -3,6 +3,7 @@ import { getEntry, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import Steps from '../../components/Steps.astro';
+import Faq from '../../components/Faq.astro';
 import { rich } from '../../lib/text';
 
 const page = (await getEntry('pages', 'en/buyers'))!;
@@ -49,8 +50,10 @@ const { Content } = await render(page);
     <div class="prose-vg md:col-span-8 max-w-3xl"><Content /></div>
   </section>
 
+  {d.faq && <div class="border-t border-line bg-white"><Faq items={d.faq} n="04" /></div>}
+
   {d.cta && (
-    <div class="mx-auto max-w-7xl px-4 sm:px-8">
+    <div class="mx-auto max-w-7xl px-4 pt-20 sm:px-8">
       <div class="flex flex-col gap-6 border-t-2 border-fjord pt-10 sm:flex-row sm:items-center sm:justify-between">
         <p class="h-section">Have a drawing ready?</p>
         <a href={d.cta.href} class="btn btn-copper">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>

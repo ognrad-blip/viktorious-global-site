@@ -25,6 +25,19 @@ steps:
     text: Samples or first articles for your approval.
   - title: Orders and follow-up
     text: You order from the factory directly. I stay your contact.
+faq:
+  - q: Who invoices?
+    a: The factory. You sign your purchase agreement with the factory and pay the factory directly.
+  - q: What does it cost me as a buyer?
+    a: Nothing. Buyers pay me nothing. My work is paid by the manufacturers I represent.
+  - q: Which countries do you work with?
+    a: Buyers in Norway, Sweden, Denmark and Finland, and production partners in Serbia.
+  - q: Can we agree an NDA before I send drawings?
+    a: Yes. Tick the NDA option in the request form and we agree it before you share drawings.
+  - q: What about customs duty and VAT?
+    a: Goods that qualify as Serbian origin can enter without customs duty when they travel with valid proof of origin. Import VAT still applies. Both are part of the landed cost I show you.
+  - q: How quickly do you reply?
+    a: Within 1 working day.
 cta:
   label: Send a request for quote
   href: /en/contact/#buyer

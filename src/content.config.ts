@@ -19,6 +19,16 @@ const pages = defineCollection({
     steps: z.array(item).optional(),
     cta: z.object({ label: z.string(), href: z.string(), note: z.string().optional() }).optional(),
     status: z.string().optional(),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
+    timeline: z.array(z.object({ when: z.string(), title: z.string(), text: z.string() })).optional(),
+    compare: z
+      .object({
+        heading: z.string(),
+        intro: z.string().optional(),
+        columns: z.tuple([z.string(), z.string()]),
+        rows: z.array(z.object({ label: z.string(), hire: z.string(), me: z.string() })),
+      })
+      .optional(),
   }),
 });
 

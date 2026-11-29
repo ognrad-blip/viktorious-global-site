@@ -1,0 +1,22 @@
+---
+import { rich } from '../lib/text';
+interface Props { items: { q: string; a: string }[]; n?: string }
+const { items, n } = Astro.props;
+---
+<section class="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-8 md:grid-cols-12 md:py-28" aria-labelledby="faq">
+  <div class="md:col-span-4">
+    <p class="eyebrow">{n && <span class="n">{n}</span>}Questions</p>
+    <h2 id="faq" class="h-section mt-4">Straight answers.</h2>
+  </div>
+  <div class="border-t-2 border-fjord md:col-span-8">
+    {items.map((f) => (
+      <details class="group border-b border-line">
+        <summary class="flex cursor-pointer list-none items-baseline justify-between gap-6 py-5 text-lg font-semibold tracking-tight text-fjord hover:text-fjord-700 [&::-webkit-details-marker]:hidden">
+          {f.q}
+          <span aria-hidden="true" class="shrink-0 text-xl font-normal text-copper transition-transform group-open:rotate-45">+</span>
+        </summary>
+        <p class="max-w-2xl pb-6 leading-relaxed text-muted" set:html={rich(f.a)} />
+      </details>
+    ))}
+  </div>
+</section>

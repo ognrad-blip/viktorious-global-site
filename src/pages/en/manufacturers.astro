@@ -5,6 +5,7 @@ import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import photo from '../../assets/photos/ognjen-window.jpg';
 import { rich } from '../../lib/text';
+import Faq from '../../components/Faq.astro';
 
 const page = (await getEntry('pages', 'en/manufacturers'))!;
 const d = page.data;
@@ -35,6 +36,56 @@ const cta = d.cta;
     </ol>
   </section>
 
+  {d.timeline && (
+    <section class="border-y border-line bg-white" aria-labelledby="when">
+      <div class="mx-auto max-w-7xl px-4 py-20 sm:px-8 md:py-28">
+        <p class="eyebrow"><span class="n">02</span>What you get and when</p>
+        <h2 id="when" class="h-section mt-4 max-w-2xl">A clear answer before you commit.</h2>
+        <div class="relative mt-14">
+        <div aria-hidden="true" class="absolute top-[0.45rem] right-0 left-0 hidden h-px bg-line md:block"></div>
+        <ol class="relative grid gap-10 md:grid-cols-4 md:gap-8">
+          {d.timeline.map((t, i) => (
+            <li class="relative">
+              <span aria-hidden="true" class:list={['block h-3.5 w-3.5 rounded-full border-2', i === 0 ? 'border-copper bg-copper' : 'border-fjord bg-white']}></span>
+              <p class="eyebrow mt-5">{t.when}</p>
+              <h3 class="mt-2 text-lg font-semibold tracking-tight text-fjord">{t.title}</h3>
+              <p class="mt-2 text-[0.95rem] leading-relaxed text-muted" set:html={rich(t.text)} />
+            </li>
+          ))}
+        </ol>
+        </div>
+      </div>
+    </section>
+  )}
+
+  {d.compare && (
+    <section class="mx-auto max-w-7xl px-4 py-20 sm:px-8 md:py-28" aria-labelledby="compare">
+      <p class="eyebrow"><span class="n">03</span>Compare</p>
+      <h2 id="compare" class="h-section mt-4 max-w-3xl">{d.compare.heading}</h2>
+      {d.compare.intro && <p class="mt-4 max-w-xl text-muted">{d.compare.intro}</p>}
+      <div class="mt-12 overflow-hidden border-t-2 border-fjord">
+        <div class="hidden grid-cols-[14rem_1fr_1fr] md:grid">
+          <span></span>
+          <span class="px-6 py-4 text-sm font-semibold text-muted">{d.compare.columns[0]}</span>
+          <span class="bg-fjord px-6 py-4 text-sm font-semibold text-white">{d.compare.columns[1]}</span>
+        </div>
+        {d.compare.rows.map((r) => (
+          <div class="grid border-b border-line md:grid-cols-[14rem_1fr_1fr]">
+            <p class="pt-5 pb-2 font-semibold text-fjord md:py-5 md:pr-6">{r.label}</p>
+            <div class="pb-3 md:px-6 md:py-5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-muted md:hidden">{d.compare!.columns[0]}</p>
+              <p class="mt-1 leading-relaxed text-muted md:mt-0">{r.hire}</p>
+            </div>
+            <div class="mb-4 bg-white p-4 md:mb-0 md:bg-fjord-100/50 md:px-6 md:py-5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-fjord md:hidden">{d.compare!.columns[1]}</p>
+              <p class="mt-1 leading-relaxed text-ink md:mt-0">{r.me}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
   <section class="border-t border-line bg-white">
     <div class="mx-auto grid max-w-7xl gap-14 px-4 py-20 sm:px-8 md:grid-cols-12 md:py-28">
       <figure class="md:col-span-4">
@@ -47,8 +98,10 @@ const cta = d.cta;
     </div>
   </section>
 
+  {d.faq && <Faq items={d.faq} n="04" />}
+
   {cta && (
-    <div class="mx-auto max-w-7xl px-4 pt-20 sm:px-8">
+    <div class="mx-auto max-w-7xl px-4 sm:px-8">
       <div class="flex flex-col gap-6 border-t-2 border-fjord pt-10 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p class="h-section">The first meeting is free.</p>
