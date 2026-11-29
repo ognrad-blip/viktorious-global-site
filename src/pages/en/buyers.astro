@@ -23,6 +23,7 @@ const { Content } = await render(page);
         <p class="font-semibold text-fjord">The factory sells and invoices directly.</p>
         <p class="font-semibold text-fjord">Buyers pay me nothing.</p>
       </div>
+      {d.confidential && <p class="mt-8 border-l-2 border-fjord bg-stone px-5 py-4 text-[0.95rem] leading-relaxed text-ink"><span class="font-semibold text-fjord">Everything stays confidential. </span>{d.confidential}</p>}
     </div>
     <ol class="border-t border-line md:col-span-8">
       {d.items?.map((it, i) => (

@@ -25,6 +25,7 @@ steps:
     text: Samples or first articles for your approval.
   - title: Orders and follow-up
     text: You order from the factory directly. I stay your contact.
+confidential: I work under strict NDA. How you work, your prices and your procedures stay between us and the parties involved in the deal. I never disclose them to anyone else without your permission, and I name you as a reference only if you say so.
 faq:
   - q: What does it cost me as a buyer?
     a: Nothing. Buyers pay me nothing. My work is paid by the manufacturers I represent.
@@ -43,7 +44,9 @@ faq:
   - q: What payment terms and Incoterms apply?
     a: You agree them directly with the factory, and each quote states them. The landed cost I show you includes freight and customs to your site, so offers are comparable whatever the Incoterm.
   - q: Can we agree an NDA before I send drawings?
-    a: Yes. Tick the NDA option in the request form and we agree it before you share drawings. Your drawings go only to factories that are asked to quote.
+    a: Yes. Tick the NDA option in the request form and we sign it before you share drawings. Everything you send me is confidential either way. The NDA puts it in writing. Your drawings go only to factories that are asked to quote.
+  - q: Will you share our prices or name us to others?
+    a: No. I work under strict NDA. Your prices, procedures and way of working stay between us and the factories quoting for you. I name you as a reference only if you allow it.
   - q: What happens if something goes wrong after delivery?
     a: I stay your contact after delivery. I take the issue up with the factory in its own language and follow it until it is resolved. Claims are handled under your purchase agreement with the factory.
 cta:

@@ -59,6 +59,7 @@ compare:
     - label: Best when
       hire: You already know the market works and want a full-time person in-house.
       me: You want to test a Scandinavian market and start selling without a fixed hire.
+confidential: I work under strict NDA. How you work, your prices and your procedures stay between us and the parties involved in the deal. I never disclose them to anyone else without your permission, and I name you as a reference only if you say so.
 faq:
   - q: What does the first meeting cost?
     a: Nothing, and there is no obligation.
@@ -74,6 +75,8 @@ faq:
     a: No. Further cooperation happens only if you decide to pursue Scandinavia.
   - q: Do you do all of this alone?
     a: No. I have Norwegian-speaking co-workers and assistants who help with prospecting and with booking meetings and calls. I run the work myself, and I stay your one contact from start to finish.
+  - q: Will you share our prices or name us to others?
+    a: No. I work under strict NDA. Your prices, procedures and way of working stay between us and the buyers involved. I name you as a reference only if you allow it.
   - q: Do you work with my competitors?
     a: No. I never take on competing manufacturers. Once we decide to work together, you are with me and I am with you.
   - q: How is the commission tracked?
