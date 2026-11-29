@@ -1,8 +1,8 @@
 ---
 title: For Scandinavian buyers
-description: Qualified Serbian production partners, checked documents, landed cost and samples. One Norwegian-speaking contact. Buyers pay me nothing.
+description: Qualified Serbian production partners, checked documents, landed cost and samples, with one Norwegian-speaking contact. Free when I bring you a factory; a paid supplier assessment when you ask me to search for you.
 heading: Qualified Serbian suppliers, with one contact who speaks your language.
-lead: You send me what you need. I find and check the factories, show you the landed cost and arrange samples. The factory sells and invoices you directly, and you pay me nothing.
+lead: Either I bring you a Serbian factory I represent, at no cost to you, or you ask me to find suppliers and I work for you. Either way I check the factories, show you the landed cost and arrange samples, and the factory sells and invoices you directly.
 items:
   - title: A shortlist of the best options
     text: I reach out across the market, not only to factories I already work with, and narrow it down to the Serbian factories that fit your part best on capability, capacity and price.
@@ -16,7 +16,7 @@ items:
     text: I stay your contact once orders start, for questions, changes and follow-up with the factory.
 steps:
   - title: Request
-    text: Send drawings, specifications and volumes. Tell me if you need an NDA first.
+    text: A free first meeting. You give me drawings, specifications, volumes and your criteria. Tell me if you need an NDA first.
   - title: Outreach, shortlist and checks
     text: I reach out to suitable factories, narrow them down to the best options and check their documents and certificates.
   - title: Quote with landed cost
@@ -25,12 +25,19 @@ steps:
     text: Samples or first articles for your approval.
   - title: Orders and follow-up
     text: You order from the factory directly. I stay your contact.
+options:
+  - title: I bring you a factory
+    tag: Free for you
+    text: When I approach you with a Serbian factory I represent, you pay me nothing. The factory pays me, and I tell you that openly from the start.
+  - title: You ask me to find suppliers
+    tag: Paid supplier assessment
+    text: "After a free first meeting, you give me all your criteria, needs and specifications, and I work for you. I reach out across the market, check the suppliers and give you an honest view of the best choices, and we go through them together. I never disqualify a supplier on personal preference, only against your criteria. If a supplier I also represent is among the options, I tell you openly. The price is fixed and agreed up front."
 confidential: I work under strict NDA. How you work, your prices and your procedures stay between us and the parties involved in the deal. I never disclose them to anyone else without your permission, and I name you as a reference only if you say so.
 faq:
   - q: What does it cost me as a buyer?
-    a: Nothing. My work is paid by manufacturers.
-  - q: If the factories pay you, whose side are you on?
-    a: I am paid by manufacturers, not by buyers, and I say so openly. That is why my work is free for you. Your shortlist does not depend on who I have a contract with. I reach out across the market and pick the best options for your part. A factory I already work with has proven itself to me, with its paperwork in order and export done the proper way, so that counts in its favour, but it never takes the place of a better option. One bad introduction costs me both the buyer and the factory, so I only introduce factories I have visited and would put my name to.
+    a: Nothing when I bring you a factory I represent. When you ask me to find suppliers for you, it is a paid supplier assessment at a fixed price we agree up front, after a free first meeting.
+  - q: Whose side are you on?
+    a: "It depends on who asked. When I bring you a factory I represent, the factory pays me and I tell you so openly. When you ask me to find suppliers, you pay me and I work for you. I reach out across the market and judge every supplier against your criteria. I never disqualify a supplier on personal preference, only against your criteria. If a supplier I also represent is among the options, I tell you openly. Either way, I only introduce factories I have visited and would put my name to, because one bad introduction costs me both the buyer and the factory."
   - q: Who invoices, and who do I sign with?
     a: The factory. You sign your purchase agreement with the factory, it invoices you, and you pay it directly.
   - q: Why Serbia rather than Asia or Poland?
@@ -60,7 +67,12 @@ cta:
 
 ## Who pays
 
-**The factory sells and invoices directly. Buyers pay me nothing.** You sign your purchase agreement with the factory and pay the factory. My work is paid by manufacturers, and I say so openly. Your shortlist does not depend on who I have a contract with: I reach out across the market and pick the best options for your part. I only introduce factories I have visited and would put my name to. You are free to compare every offer with your current supplier, and I never ask you for exclusivity.
+**The factory sells and invoices directly in both cases.** You sign your purchase agreement with the factory and pay the factory.
+
+- **I bring you a factory:** the factory pays me, you pay me nothing, and I tell you openly that I represent it.
+- **You ask me to find suppliers:** you pay a fixed price agreed up front, and I work for you. I never disqualify a supplier on personal preference, only against your criteria.
+
+You are free to compare every offer with your current supplier, and I never ask you for exclusivity.
 
 ## In person, in both countries
 

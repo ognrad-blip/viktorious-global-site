@@ -97,9 +97,9 @@ cta:
 
 Scandinavian buyers are careful and loyal to suppliers that deliver. A report built on real conversations with potential buyers tells you whether there is demand for your product, at what landed cost, and against which competitors, before you commit to a sales effort.
 
-## Buyers pay me nothing
+## The buyer is your customer
 
-You sell and invoice directly to the buyer, and buyers pay me nothing. That keeps the relationship between you and your customer.
+You sell and invoice directly to the buyer. When I bring a buyer to you, the buyer pays me nothing. That keeps the relationship between you and your customer.
 
 ## Fees
 

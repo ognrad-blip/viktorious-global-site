@@ -41,7 +41,7 @@ also:
     text: Injection-moulded parts, alongside metal fabrication.
 items:
   - title: For buyers in Scandinavia
-    text: A shortlist of the best Serbian production partners for your part, documents and certificates checked, landed cost and samples. The factory sells and invoices you directly. Buyers pay me nothing.
+    text: A shortlist of the best Serbian production partners for your part, documents and certificates checked, landed cost and samples. Free when I bring you a factory I represent, or a paid supplier assessment when you ask me to search for you.
     href: /en/buyers/
   - title: For manufacturers in Serbia
     text: Market assessment, market research and market entry. A free first meeting, a market report built on real calls to buyers, then entry strategy and execution, with lead generation and a managed sales pipeline, only if you decide to go ahead.
