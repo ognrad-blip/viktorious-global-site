@@ -1,3 +1,5 @@
+import { t, type Lang } from '../i18n';
+
 // Company and contact details used in the footer, /company, /contact and
 // /privacy. Anything in [square brackets] is a placeholder and is highlighted
 // on the site until replaced with the real value.
@@ -6,11 +8,10 @@ export const company = {
   brand: 'Viktorious Global',
   legalName: '[Legal name of the company]',
   legalForm: '[legal form, e.g. d.o.o. or preduzetnik]',
-  seatAddress: '[Seat address, postcode, city], Serbia',
+  seatAddress: '[Seat address, postcode, city]', // the country is added per language
   maticniBroj: '[matični broj]',
   pib: '[PIB]',
   vat: '[VAT (PDV) number, if registered]',
-  registry: 'Registered with the Serbian Business Registers Agency (APR)',
   email: '[email]@viktoriousglobal.com',
   phoneNo: '+47 458 94 807',
   phoneRs: '+381 65 244 8410',
@@ -26,9 +27,18 @@ export const forms = {
   manufacturer: '',
 };
 
-export const nav = [
-  { href: '/en/buyers/', label: 'For buyers' },
-  { href: '/en/manufacturers/', label: 'For manufacturers' },
-  { href: '/en/company/', label: 'Company' },
-  { href: '/en/contact/', label: 'Contact' },
-];
+// Company details in a given language. While a value is still a [placeholder],
+// the placeholder text is shown in that language; once you type the real
+// value above, it is used on every language version.
+export function companyFor(lang: Lang) {
+  const c = t(lang).company;
+  const ph = (v: string, alt: string) => (v.startsWith('[') ? alt : v);
+  return {
+    ...company,
+    legalName: ph(company.legalName, c.legalNamePh),
+    legalForm: ph(company.legalForm, c.legalFormPh),
+    seatAddress: `${ph(company.seatAddress, c.seatPh)}, ${t(lang).country}`,
+    vat: ph(company.vat, c.vatPh),
+    registry: t(lang).registry,
+  };
+}

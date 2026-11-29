@@ -2,7 +2,9 @@
 // Embeds a Tally form once its ID is set in src/data/site.ts. Until then it
 // shows the fields the form will have, so the page layout is final.
 interface Props { formId: string; title: string; fields: string[] }
+import { langFromUrl, t } from '../i18n';
 const { formId, title, fields } = Astro.props;
+const ui = t(langFromUrl(Astro.url)).form;
 ---
 {formId ? (
   <iframe
@@ -15,8 +17,8 @@ const { formId, title, fields } = Astro.props;
   ></iframe>
 ) : (
   <div class="border-2 border-dashed border-line bg-white p-5">
-    <p class="text-sm font-semibold text-fjord"><mark class="ph">[Tally form not connected yet]</mark></p>
-    <p class="mt-2 text-sm text-muted">This form will ask for:</p>
+    <p class="text-sm font-semibold text-fjord"><mark class="ph">{ui.notConnected}</mark></p>
+    <p class="mt-2 text-sm text-muted">{ui.willAsk}</p>
     <ul class="mt-2 list-disc space-y-1 pl-5 text-sm">
       {fields.map((f) => <li>{f}</li>)}
     </ul>

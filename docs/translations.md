@@ -1,0 +1,51 @@
+# Norwegian and Serbian versions: draft for Ognjen's review
+
+Status: **draft**. The Norwegian (`/no`) and Serbian (`/sr`, Latin script) text was
+written from the English pages on 29 Nov 2026. Ognjen reviews and corrects both
+before launch. The draft status is not shown on the public pages.
+
+## Where the text is
+
+| What | File |
+| --- | --- |
+| Page text (headlines, tiles, steps, FAQ, body) | `src/content/pages/no/*.md`, `src/content/pages/sr/*.md` |
+| Short interface text (menu, buttons, section headings, footer, form field lists) | `src/i18n/index.ts` (`no` and `sr` blocks) |
+| Company details (one place for all languages) | `src/data/site.ts` |
+
+Each Markdown file mirrors the English file with the same name. When you change
+the English, change the other two as well.
+
+## Word choices to check
+
+| English | Norwegian | Serbian |
+| --- | --- | --- |
+| Scandinavia / Scandinavian | Skandinavia / skandinavisk | Skandinavija / skandinavski |
+| landed cost | levert pris (frakt og toll) | cena franko kupac (prevoz i carina) |
+| market report | markedsrapport | izveštaj o tržištu |
+| discovery (about a month) | kartlegging | istraživanje |
+| retainer | fast månedlig honorar | mesečni paušal |
+| commission | provisjon | provizija |
+| shortlist | kortliste | uži izbor |
+| first article | førsteartikkel | prvi komad iz proizvodnje |
+| NDA | taushetserklæring / taushetsplikt (NDA) | ugovor o poverljivosti (NDA) |
+| lead generation / pipeline | leadgenerering / salgspipeline | pronalaženje kupaca / prodajni proces |
+| proof of origin | opprinnelsesbevis | dokaz o poreklu |
+| mergers and acquisitions | fusjoner og oppkjøp | spajanja i preuzimanja |
+| intermediary and coordinator (never the word for consultant-in-M&A) | mellomledd og koordinator | posrednik i koordinator |
+| cable harnesses | kabelsett | kablovski setovi |
+| metal fabrication and machining | metallbearbeiding og maskinering | metaloprerada i mašinska obrada |
+
+Serbian addresses the reader with lowercase *vi* (web copy to many readers).
+Norwegian uses *du*, and *dere* where a company is meant.
+
+## Things I decided that you may want to change
+
+- URLs stay the same in all languages (`/no/buyers/`, `/sr/manufacturers/`), only the
+  language part changes. Localised URLs (e.g. `/no/innkjopere/`) can come in Phase 3.
+- The Norwegian manufacturer page keeps the Serbian line "Zakažite besplatan prvi
+  sastanak." under the button, as on the English page. The Serbian page uses it as
+  the button itself.
+- The Serbian privacy notice cites the matching article of the Serbian law
+  (čl. 12 st. 1 ZZPL) next to each GDPR legal basis. Still marked for lawyer review.
+- City names: Göteborg and København in Norwegian, Geteborg and Kopenhagen in Serbian.
+- `/` still redirects to `/en/`.

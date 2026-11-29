@@ -1,14 +1,20 @@
 ---
-import { company, nav } from '../data/site';
+import { companyFor } from '../data/site';
+import { langFromUrl, navFor, t } from '../i18n';
 import { rich } from '../lib/text';
 import Logo from './Logo.astro';
 const year = new Date().getFullYear();
+const lang = langFromUrl(Astro.url);
+const ui = t(lang);
+const f = ui.footer;
+const nav = navFor(lang);
+const company = companyFor(lang);
 const rows: [string, string][] = [
-  ['Company', company.legalName],
-  ['Seat', company.seatAddress],
-  ['Matični broj', company.maticniBroj],
-  ['PIB', company.pib],
-  ['VAT', company.vat],
+  [f.rows.company, company.legalName],
+  [f.rows.seat, company.seatAddress],
+  [f.rows.mb, company.maticniBroj],
+  [f.rows.pib, company.pib],
+  [f.rows.vat, company.vat],
 ];
 const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
 ---
@@ -17,26 +23,26 @@ const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
     <div class="grid gap-12 md:grid-cols-12">
       <div class="md:col-span-4">
         <Logo light />
-        <p class="mt-5 max-w-xs text-sm leading-relaxed text-fjord-100/75">Serbian manufacturing for Scandinavian industry, and Scandinavian and EU companies into Serbia.</p>
+        <p class="mt-5 max-w-xs text-sm leading-relaxed text-fjord-100/75">{f.tagline}</p>
       </div>
       <div class="md:col-span-2">
-        <p class="eyebrow">Site</p>
+        <p class="eyebrow">{f.site}</p>
         <ul class="mt-4 space-y-2 text-sm">
           {nav.map((n) => <li><a class="hover:text-white" href={n.href}>{n.label}</a></li>)}
-          <li><a class="hover:text-white" href="/en/privacy/">Privacy</a></li>
+          <li><a class="hover:text-white" href={`/${lang}/privacy/`}>{ui.nav.privacy}</a></li>
         </ul>
       </div>
       <div class="md:col-span-3">
-        <p class="eyebrow">Contact</p>
+        <p class="eyebrow">{f.contact}</p>
         <ul class="mt-4 space-y-2 text-sm">
           <li set:html={rich(company.email)} />
-          <li><a class="num hover:text-white" href={tel(company.phoneNo)}>{company.phoneNo}</a> <span class="text-fjord-100/55">Norway</span></li>
-          <li><a class="num hover:text-white" href={tel(company.phoneRs)}>{company.phoneRs}</a> <span class="text-fjord-100/55">Serbia</span></li>
+          <li><a class="num hover:text-white" href={tel(company.phoneNo)}>{company.phoneNo}</a> <span class="text-fjord-100/55">{f.norway}</span></li>
+          <li><a class="num hover:text-white" href={tel(company.phoneRs)}>{company.phoneRs}</a> <span class="text-fjord-100/55">{f.serbia}</span></li>
           <li><a class="hover:text-white" href={company.linkedinUrl} rel="noopener">LinkedIn ↗</a></li>
         </ul>
       </div>
       <div class="md:col-span-3">
-        <p class="eyebrow">Company</p>
+        <p class="eyebrow">{f.company}</p>
         <dl class="mt-4 space-y-1.5 text-sm">
           {rows.map(([k, v]) => (
             <div class="flex gap-3"><dt class="w-24 shrink-0 text-fjord-100/55">{k}</dt><dd set:html={rich(v)} /></div>
@@ -46,7 +52,7 @@ const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
     </div>
     <div class="mt-16 md:mt-20 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-fjord-100/55 sm:flex-row sm:justify-between">
       <p>{company.registry}.</p>
-      <p>© {year} Viktorious Global · No tracking cookies</p>
+      <p>© {year} Viktorious Global · {f.noCookies}</p>
     </div>
   </div>
 </footer>

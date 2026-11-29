@@ -2,39 +2,41 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { langs, langFromUrl, swapLang, htmlLang, hreflang, ogLocale, t } from '../i18n';
 
 interface Props {
   title: string;
   description: string;
-  lang?: 'en' | 'no' | 'sr';
+  // Set false for pages that exist in one language only (e.g. the 404 page).
+  alternates?: boolean;
 }
-const { title, description, lang = 'en' } = Astro.props;
+const { title, description, alternates = true } = Astro.props;
+const lang = langFromUrl(Astro.url);
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site);
 const fullTitle = title === 'Viktorious Global' ? title : `${title} | Viktorious Global`;
-// hreflang: only English exists in Phase 1. Norwegian (/no) and Serbian (/sr)
-// alternates are added in Phase 2 when those pages exist.
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={htmlLang[lang]}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="en" href={canonical} />
-    <link rel="alternate" hreflang="x-default" href={canonical} />
+    {alternates && langs.map((l) => <link rel="alternate" hreflang={hreflang[l]} href={new URL(swapLang(path, l), Astro.site)} />)}
+    {alternates && <link rel="alternate" hreflang="x-default" href={new URL(swapLang(path, 'en'), Astro.site)} />}
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content={ogLocale[lang]} />
     <meta property="og:url" content={canonical} />
     <meta name="theme-color" content="#1F3A5F" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="robots" content="noindex" />
   </head>
   <body class="min-h-screen flex flex-col">
-    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-3 focus:py-2">Skip to content</a>
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-3 focus:py-2">{t(lang).skip}</a>
     <Header />
     <main id="main" class="flex-1">
       <slot />
