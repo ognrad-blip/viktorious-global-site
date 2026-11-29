@@ -35,6 +35,9 @@ const cta = d.cta;
         </li>
       ))}
     </ol>
+    {d.guarantee && (
+      <p class="mt-12 max-w-3xl border-l-2 border-fjord bg-stone px-5 py-4 leading-relaxed text-ink"><span class="font-semibold text-fjord">No guarantees. </span>{d.guarantee}</p>
+    )}
   </section>
 
   {d.timeline && (

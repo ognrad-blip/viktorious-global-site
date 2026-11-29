@@ -20,6 +20,7 @@ const pages = defineCollection({
     cta: z.object({ label: z.string(), href: z.string(), note: z.string().optional() }).optional(),
     status: z.string().optional(),
     cadence: z.string().optional(),
+    guarantee: z.string().optional(),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
     timeline: z.array(z.object({ when: z.string(), title: z.string(), text: z.string() })).optional(),
     compare: z
