@@ -2,30 +2,34 @@
 import { getEntry, render } from 'astro:content';
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
+import { langPaths, t, type Lang } from '../../i18n';
 import PageHead from '../../components/PageHead.astro';
 import photo from '../../assets/photos/ognjen-window.jpg';
 import { rich } from '../../lib/text';
 import Faq from '../../components/Faq.astro';
 import Steps from '../../components/Steps.astro';
 
-const page = (await getEntry('pages', 'en/manufacturers'))!;
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const ui = t(lang).makers;
+const page = (await getEntry('pages', `${lang}/manufacturers`))!;
 const d = page.data;
 const { Content } = await render(page);
 const cta = d.cta;
 ---
 <Base title={d.title} description={d.description}>
-  <PageHead dark eyebrow="For Serbian manufacturers" heading={d.heading} lead={d.lead}>
+  <PageHead dark eyebrow={ui.eyebrow} heading={d.heading} lead={d.lead}>
     {cta && (
       <div class="mt-10">
         <a href={cta.href} class="btn btn-copper">{cta.label} <span class="arr" aria-hidden="true">→</span></a>
-        {cta.note && <p class="mt-3 text-sm text-fjord-100/75" lang="sr">{cta.note}</p>}
+        {cta.note && <p class="mt-3 text-sm text-fjord-100/75" lang="sr-Latn">{cta.note}</p>}
       </div>
     )}
   </PageHead>
 
   <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="stages">
-    <p class="eyebrow"><span class="n">01</span>Three stages</p>
-    <h2 id="stages" class="h-section mt-4 max-w-2xl">You decide after each stage whether to continue.</h2>
+    <p class="eyebrow"><span class="n">01</span>{ui.stagesEyebrow}</p>
+    <h2 id="stages" class="h-section mt-4 max-w-2xl">{ui.stagesHeading}</h2>
     <ol class="mt-16 md:mt-20 grid gap-px bg-line md:grid-cols-3">
       {d.steps?.map((s, i) => (
         <li class="flex flex-col bg-paper p-8 md:px-10">
@@ -36,18 +40,18 @@ const cta = d.cta;
       ))}
     </ol>
     {d.confidential && (
-      <p class="mt-12 max-w-3xl border-l-2 border-fjord bg-stone px-5 py-4 leading-relaxed text-ink"><span class="font-semibold text-fjord">Everything stays confidential. </span>{d.confidential}</p>
+      <p class="mt-12 max-w-3xl border-l-2 border-fjord bg-stone px-5 py-4 leading-relaxed text-ink"><span class="font-semibold text-fjord">{t(lang).confidential}</span>{d.confidential}</p>
     )}
     {d.guarantee && (
-      <p class="mt-4 max-w-3xl border-l-2 border-fjord bg-stone px-5 py-4 leading-relaxed text-ink"><span class="font-semibold text-fjord">No guarantees. </span>{d.guarantee}</p>
+      <p class="mt-4 max-w-3xl border-l-2 border-fjord bg-stone px-5 py-4 leading-relaxed text-ink"><span class="font-semibold text-fjord">{t(lang).noGuarantee}</span>{d.guarantee}</p>
     )}
   </section>
 
   {d.timeline && (
     <section class="border-y border-line bg-white" aria-labelledby="when">
       <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
-        <p class="eyebrow"><span class="n">02</span>What you get and when</p>
-        <h2 id="when" class="h-section mt-4 max-w-2xl">A clear answer before you commit.</h2>
+        <p class="eyebrow"><span class="n">02</span>{ui.whenEyebrow}</p>
+        <h2 id="when" class="h-section mt-4 max-w-2xl">{ui.whenHeading}</h2>
         <div class="relative mt-16 md:mt-20">
         <div aria-hidden="true" class="absolute top-[0.45rem] right-0 left-0 hidden h-px bg-line md:block"></div>
         <ol class="relative grid gap-10 md:grid-cols-4 md:gap-8">
@@ -67,8 +71,8 @@ const cta = d.cta;
 
   {d.items && (
     <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="sell">
-      <p class="eyebrow"><span class="n">03</span>How I sell for you</p>
-      <h2 id="sell" class="h-section mt-4 max-w-2xl">Once you decide to go ahead.</h2>
+      <p class="eyebrow"><span class="n">03</span>{ui.sellEyebrow}</p>
+      <h2 id="sell" class="h-section mt-4 max-w-2xl">{ui.sellHeading}</h2>
       <div class="mt-16 md:mt-20"><Steps steps={d.items} /></div>
       {d.cadence && (
         <p class="mt-14 max-w-3xl border-l-2 border-copper pl-5 text-lg leading-relaxed text-fjord">{d.cadence}</p>
@@ -78,7 +82,7 @@ const cta = d.cta;
 
   {d.compare && (
     <section class="border-y border-line bg-white" aria-labelledby="compare"><div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
-      <p class="eyebrow"><span class="n">04</span>Compare</p>
+      <p class="eyebrow"><span class="n">04</span>{ui.compareEyebrow}</p>
       <h2 id="compare" class="h-section mt-4 max-w-3xl">{d.compare.heading}</h2>
       {d.compare.intro && <p class="mt-4 max-w-xl text-muted">{d.compare.intro}</p>}
       <div class="mt-12 overflow-hidden border-t-2 border-fjord">
@@ -108,8 +112,8 @@ const cta = d.cta;
     <div class="mx-auto grid max-w-7xl gap-14 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40">
       <figure class="md:col-span-4">
         <div class="md:sticky md:top-24">
-          <Image src={photo} alt="Ognjen Radaković in a meeting" widths={[400, 640]} sizes="(min-width: 768px) 30vw, 92vw" format="webp" quality={76} class="aspect-[4/5] w-full object-cover object-[45%_30%]" />
-          <figcaption class="mt-4 text-sm text-muted"><span class="font-semibold text-fjord">Ognjen Radaković</span><br />Your contact in Serbia and Scandinavia</figcaption>
+          <Image src={photo} alt={ui.photoAlt} widths={[400, 640]} sizes="(min-width: 768px) 30vw, 92vw" format="webp" quality={76} class="aspect-[4/5] w-full object-cover object-[45%_30%]" />
+          <figcaption class="mt-4 text-sm text-muted"><span class="font-semibold text-fjord">Ognjen Radaković</span><br />{ui.caption}</figcaption>
         </div>
       </figure>
       <div class="prose-vg md:col-span-7 md:col-start-6"><Content /></div>
@@ -122,8 +126,8 @@ const cta = d.cta;
     <div class="mx-auto max-w-7xl px-4 sm:px-8">
       <div class="flex flex-col gap-6 border-t-2 border-fjord pt-10 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <p class="h-section">The first meeting is free.</p>
-          {cta.note && <p class="mt-2 text-muted" lang="sr">{cta.note}</p>}
+          <p class="h-section">{ui.free}</p>
+          {cta.note && <p class="mt-2 text-muted" lang="sr-Latn">{cta.note}</p>}
         </div>
         <a href={cta.href} class="btn btn-copper">{cta.label} <span class="arr" aria-hidden="true">→</span></a>
       </div>

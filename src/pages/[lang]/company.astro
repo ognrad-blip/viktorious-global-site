@@ -1,26 +1,31 @@
 ---
 import { getEntry, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import { langPaths, t, type Lang } from '../../i18n';
 import PageHead from '../../components/PageHead.astro';
-import { company } from '../../data/site';
+import { companyFor } from '../../data/site';
 import { rich } from '../../lib/text';
 
-const page = (await getEntry('pages', 'en/company'))!;
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const ui = t(lang).company.rows;
+const page = (await getEntry('pages', `${lang}/company`))!;
 const d = page.data;
 const { Content } = await render(page);
+const company = companyFor(lang);
 const rows: [string, string][] = [
-  ['Trading name', company.brand],
-  ['Legal name', company.legalName],
-  ['Legal form', company.legalForm],
-  ['Seat address', company.seatAddress],
-  ['Registration number (matični broj)', company.maticniBroj],
-  ['Tax number (PIB)', company.pib],
-  ['VAT', company.vat],
-  ['Register', company.registry],
-  ['Email', company.email],
-  ['Phone, Norway', company.phoneNo],
-  ['Phone, Serbia', company.phoneRs],
-  ['Website', company.domain],
+  [ui.brand, company.brand],
+  [ui.legalName, company.legalName],
+  [ui.legalForm, company.legalForm],
+  [ui.seat, company.seatAddress],
+  [ui.mb, company.maticniBroj],
+  [ui.pib, company.pib],
+  [ui.vat, company.vat],
+  [ui.register, company.registry],
+  [ui.email, company.email],
+  [ui.phoneNo, company.phoneNo],
+  [ui.phoneRs, company.phoneRs],
+  [ui.web, company.domain],
 ];
 ---
 <Base title={d.title} description={d.description}>

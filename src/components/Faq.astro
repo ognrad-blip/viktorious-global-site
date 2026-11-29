@@ -1,12 +1,14 @@
 ---
 import { rich } from '../lib/text';
+import { langFromUrl, t } from '../i18n';
 interface Props { items: { q: string; a: string }[]; n?: string }
 const { items, n } = Astro.props;
+const ui = t(langFromUrl(Astro.url)).faq;
 ---
 <section class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40" aria-labelledby="faq">
   <div class="md:col-span-4">
-    <p class="eyebrow">{n && <span class="n">{n}</span>}Questions</p>
-    <h2 id="faq" class="h-section mt-4">Straight answers.</h2>
+    <p class="eyebrow">{n && <span class="n">{n}</span>}{ui.eyebrow}</p>
+    <h2 id="faq" class="h-section mt-4">{ui.heading}</h2>
   </div>
   <div class="border-t-2 border-fjord md:col-span-8">
     {items.map((f) => (

@@ -12,6 +12,8 @@ const banned = [
   [/victorious/i, 'brand is spelled Viktorious, with a K'],
   [/\bpallets?\b|wood(en)? packaging/i, 'never offer pallets or wood packaging'],
   [/\badvis[eo]r/i, 'in M&A I am intermediary and coordinator, never adviser'],
+  [/rådgiv|savetni|savjetni/i, 'never adviser (NO: rådgiver, SR: savetnik); say mellomledd og koordinator / posrednik i koordinator'],
+  [/\bNorden\b|\bnordisk/i, 'say Skandinavia/skandinavisk, never Norden/nordisk'],
   [/(€|\bEUR\b|\bNOK\b|\bRSD\b|\bkr\b)\s?\d|\d\s?(€|EUR|NOK|RSD)\b|\d+\s?%/, 'no prices, fees or commission rates'],
 ];
 const skip = new Set(['node_modules', '.git', '.astro', '.vercel']);
@@ -27,11 +29,15 @@ function* files(dir) {
   }
 }
 
+// In Norwegian and Serbian text the word is Skandinavia / Skandinavija.
+banned.push([/Scandinav/, 'NO/SR text: write Skandinavia (NO) or Skandinavija (SR)', /pages[\\/](no|sr)[\\/]/]);
+
 let problems = 0;
 for (const f of files('.')) {
   const lines = readFileSync(f, 'utf8').split('\n');
   lines.forEach((line, i) => {
-    for (const [re, why] of banned) {
+    for (const [re, why, only] of banned) {
+      if (only && !only.test(f)) continue;
       if (f.startsWith('dist') && f.endsWith('.css')) continue;
       // Prices/percentages only matter in visible text, not in CSS or markup sizes.
       if (why.startsWith('no prices') && !(f.endsWith('.md') || f.endsWith('site.ts'))) continue;

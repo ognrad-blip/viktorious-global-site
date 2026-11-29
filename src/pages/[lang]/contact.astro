@@ -1,0 +1,52 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { langPaths, t, type Lang } from '../../i18n';
+import PageHead from '../../components/PageHead.astro';
+import TallyForm from '../../components/TallyForm.astro';
+import { company, forms } from '../../data/site';
+import { rich } from '../../lib/text';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const ui = t(lang).contact;
+const page = (await getEntry('pages', `${lang}/contact`))!;
+const d = page.data;
+---
+<Base title={d.title} description={d.description}>
+  <PageHead heading={d.heading} lead={d.lead} />
+
+  <div class="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-8 md:py-24 lg:grid-cols-2">
+    <section id="buyer" class="scroll-mt-24 border-t-2 border-fjord bg-white p-6 sm:p-8" aria-labelledby="buyer-h">
+      <p class="eyebrow">{ui.buyerEyebrow}</p>
+      <h2 id="buyer-h" class="mt-1 text-2xl font-semibold tracking-tight text-fjord">{ui.buyerHeading}</h2>
+      <p class="mt-2 text-sm text-muted">{ui.buyerNote}</p>
+      <div class="mt-5"><TallyForm formId={forms.buyerRfq} title={ui.buyerTitle} fields={ui.buyerFields} /></div>
+    </section>
+
+    <section id="manufacturer" class="scroll-mt-24 border-t-2 border-fjord bg-white p-6 sm:p-8" aria-labelledby="maker-h">
+      <p class="eyebrow">{ui.makerEyebrow}</p>
+      <h2 id="maker-h" class="mt-1 text-2xl font-semibold tracking-tight text-fjord">{ui.makerHeading}</h2>
+      {ui.makerNote && <p class="mt-2 text-sm text-muted" lang="sr-Latn">{ui.makerNote}</p>}
+      <div class="mt-5"><TallyForm formId={forms.manufacturer} title={ui.makerTitle} fields={ui.makerFields} /></div>
+    </section>
+  </div>
+
+  <section class="mx-auto max-w-7xl px-4 sm:px-8" aria-labelledby="direct">
+    <h2 id="direct" class="h-section">{ui.direct}</h2>
+    <dl class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
+      <div class="border-t border-line pt-4"><dt class="text-sm text-muted">{ui.email}</dt><dd class="mt-1 font-medium" set:html={rich(company.email)} /></div>
+      <div class="border-t border-line pt-4"><dt class="text-sm text-muted">{ui.norway}</dt><dd class="mt-1 font-medium"><a class="text-fjord underline" href={`tel:${company.phoneNo.replace(/\s/g, '')}`}>{company.phoneNo}</a></dd></div>
+      <div class="border-t border-line pt-4"><dt class="text-sm text-muted">{ui.serbia}</dt><dd class="mt-1 font-medium"><a class="text-fjord underline" href={`tel:${company.phoneRs.replace(/\s/g, '')}`}>{company.phoneRs}</a></dd></div>
+      <div class="border-t border-line pt-4"><dt class="text-sm text-muted">{ui.linkedin}</dt><dd class="mt-1 font-medium"><a class="text-fjord underline" href={company.linkedinUrl} rel="noopener">Ognjen Radaković</a></dd></div>
+      <div class="border-t border-line pt-4"><dt class="text-sm text-muted">{ui.call}</dt>
+        <dd class="mt-1 font-medium">
+          {company.calendarUrl
+            ? <a class="text-fjord underline" href={company.calendarUrl} rel="noopener">{ui.calendar}</a>
+            : <mark class="ph">{ui.calendarPh}</mark>}
+        </dd>
+      </div>
+    </dl>
+    <p class="mt-6 text-sm text-muted">{ui.reply} <a class="underline" href={`/${lang}/privacy/`}>{ui.privacy}</a>.</p>
+  </section>
+</Base>

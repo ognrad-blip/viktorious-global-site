@@ -1,29 +1,33 @@
 ---
 import { getEntry, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import { langPaths, t, type Lang } from '../../i18n';
 import PageHead from '../../components/PageHead.astro';
 import Steps from '../../components/Steps.astro';
 import Faq from '../../components/Faq.astro';
 import { rich } from '../../lib/text';
 
-const page = (await getEntry('pages', 'en/buyers'))!;
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const ui = t(lang).buyers;
+const page = (await getEntry('pages', `${lang}/buyers`))!;
 const d = page.data;
 const { Content } = await render(page);
 ---
 <Base title={d.title} description={d.description}>
-  <PageHead dark eyebrow="For Scandinavian buyers" heading={d.heading} lead={d.lead}>
+  <PageHead dark eyebrow={ui.eyebrow} heading={d.heading} lead={d.lead}>
     {d.cta && <a href={d.cta.href} class="btn btn-copper mt-10">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>}
   </PageHead>
 
   <section class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40" aria-labelledby="get">
     <div class="md:col-span-4">
-      <p class="eyebrow"><span class="n">01</span>What you get</p>
-      <h2 id="get" class="h-section mt-4">Checked suppliers and a real landed cost.</h2>
+      <p class="eyebrow"><span class="n">01</span>{ui.getEyebrow}</p>
+      <h2 id="get" class="h-section mt-4">{ui.getHeading}</h2>
       <div class="mt-8 border-l-2 border-copper pl-5">
-        <p class="font-semibold text-fjord">The factory sells and invoices you directly.</p>
-        <p class="mt-1 text-[0.95rem] text-muted">Compare every offer with your current supplier. I never ask you for exclusivity.</p>
+        <p class="font-semibold text-fjord">{ui.direct}</p>
+        <p class="mt-1 text-[0.95rem] text-muted">{ui.directNote}</p>
       </div>
-      {d.confidential && <p class="mt-8 border-l-2 border-fjord bg-stone px-5 py-4 text-[0.95rem] leading-relaxed text-ink"><span class="font-semibold text-fjord">Everything stays confidential. </span>{d.confidential}</p>}
+      {d.confidential && <p class="mt-8 border-l-2 border-fjord bg-stone px-5 py-4 text-[0.95rem] leading-relaxed text-ink"><span class="font-semibold text-fjord">{t(lang).confidential}</span>{d.confidential}</p>}
     </div>
     <ol class="border-t border-line md:col-span-8">
       {d.items?.map((it, i) => (
@@ -39,8 +43,8 @@ const { Content } = await render(page);
   {d.options && (
     <section class="border-t border-line bg-white" aria-labelledby="ways">
       <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-32">
-        <p class="eyebrow"><span class="n">02</span>Who pays</p>
-        <h2 id="ways" class="h-section mt-4 max-w-2xl">Two ways to work with me. Who asked decides who pays.</h2>
+        <p class="eyebrow"><span class="n">02</span>{ui.paysEyebrow}</p>
+        <h2 id="ways" class="h-section mt-4 max-w-2xl">{ui.paysHeading}</h2>
         <ul class="mt-14 grid gap-px bg-line md:grid-cols-2">
           {d.options.map((o, i) => (
             <li class="flex flex-col bg-paper p-8 sm:p-10">
@@ -56,15 +60,15 @@ const { Content } = await render(page);
 
   <section class="border-y border-line bg-white" aria-labelledby="how">
     <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
-      <p class="eyebrow"><span class="n">03</span>How it works</p>
-      <h2 id="how" class="h-section mt-4 max-w-2xl">From your drawing to repeat orders.</h2>
+      <p class="eyebrow"><span class="n">03</span>{ui.howEyebrow}</p>
+      <h2 id="how" class="h-section mt-4 max-w-2xl">{ui.howHeading}</h2>
       <div class="mt-16 md:mt-20"><Steps steps={d.steps ?? []} /></div>
     </div>
   </section>
 
   <section class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40">
     <div class="md:col-span-4">
-      <p class="eyebrow"><span class="n">04</span>Details</p>
+      <p class="eyebrow"><span class="n">04</span>{ui.details}</p>
     </div>
     <div class="prose-vg md:col-span-8 max-w-3xl"><Content /></div>
   </section>
@@ -74,7 +78,7 @@ const { Content } = await render(page);
   {d.cta && (
     <div class="mx-auto max-w-7xl px-4 pt-24 sm:px-8 md:pt-32">
       <div class="flex flex-col gap-6 border-t-2 border-fjord pt-10 sm:flex-row sm:items-center sm:justify-between">
-        <p class="h-section">Have a drawing ready?</p>
+        <p class="h-section">{ui.ready}</p>
         <a href={d.cta.href} class="btn btn-copper">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>
       </div>
     </div>

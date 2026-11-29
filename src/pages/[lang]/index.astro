@@ -2,11 +2,16 @@
 import { getEntry } from 'astro:content';
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
+import { langPaths, t, type Lang } from '../../i18n';
 import MapLine from '../../components/MapLine.astro';
 import portrait from '../../assets/photos/ognjen-office.jpg';
 import { rich } from '../../lib/text';
 
-const page = (await getEntry('pages', 'en/home'))!;
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const ui = t(lang).home;
+const cities = t(lang).map.cities;
+const page = (await getEntry('pages', `${lang}/home`))!;
 const d = page.data;
 const pad = (i: number) => String(i + 1).padStart(2, '0');
 ---
@@ -16,21 +21,21 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
     <div aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-[0.07]" style="background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:56px 56px;"></div>
     <div class="relative mx-auto grid max-w-7xl gap-12 px-4 pt-20 pb-24 sm:px-8 md:grid-cols-12 md:items-end md:pt-32 md:pb-36">
       <div class="md:col-span-7">
-        <p class="eyebrow">Serbia <span aria-hidden="true">⇄</span> Norway · Sweden · Denmark · Finland</p>
+        <p class="eyebrow">{ui.route}</p>
         <h1 class="display mt-6 text-[2.6rem] sm:text-6xl lg:text-[4.6rem]">{d.heading}</h1>
         <p class="mt-7 max-w-xl text-lg leading-relaxed text-fjord-100 sm:text-xl">{d.lead}</p>
         <div class="mt-10 flex flex-col gap-3 sm:flex-row">
-          <a href="/en/buyers/" class="btn btn-copper">I buy in Scandinavia <span class="arr" aria-hidden="true">→</span></a>
-          <a href="/en/manufacturers/" class="btn btn-ghost-light">I manufacture in Serbia <span class="arr" aria-hidden="true">→</span></a>
+          <a href={`/${lang}/buyers/`} class="btn btn-copper">{ui.buyBtn} <span class="arr" aria-hidden="true">→</span></a>
+          <a href={`/${lang}/manufacturers/`} class="btn btn-ghost-light">{ui.makeBtn} <span class="arr" aria-hidden="true">→</span></a>
         </div>
       </div>
       <figure class="md:col-span-5">
         <div class="relative">
           <div aria-hidden="true" class="absolute -right-3 -bottom-3 hidden h-full w-full border border-white/20 md:block"></div>
-          <Image src={portrait} alt="Ognjen Radaković, founder of Viktorious Global" widths={[400, 640, 900]} sizes="(min-width: 768px) 38vw, 92vw" format="webp" quality={78} loading="eager" fetchpriority="high" class="relative aspect-[4/5] w-full object-cover object-[50%_25%]" />
+          <Image src={portrait} alt={ui.portraitAlt} widths={[400, 640, 900]} sizes="(min-width: 768px) 38vw, 92vw" format="webp" quality={78} loading="eager" fetchpriority="high" class="relative aspect-[4/5] w-full object-cover object-[50%_25%]" />
         </div>
         <figcaption class="mt-4 flex items-baseline justify-between text-sm text-fjord-100/70">
-          <span><span class="font-semibold text-white">Ognjen Radaković</span> · Founder</span>
+          <span><span class="font-semibold text-white">Ognjen Radaković</span> · {ui.founder}</span>
           <span>NO · SR · EN</span>
         </figcaption>
       </figure>
@@ -39,8 +44,8 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
 
   <!-- Proofs -->
   <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="why">
-    <p class="eyebrow"><span class="n">01</span>Why work with me</p>
-    <h2 id="why" class="h-section mt-4 max-w-2xl">One person who knows both sides, in their own languages.</h2>
+    <p class="eyebrow"><span class="n">01</span>{ui.whyEyebrow}</p>
+    <h2 id="why" class="h-section mt-4 max-w-2xl">{ui.whyHeading}</h2>
     <ol class="mt-16 md:mt-20 grid gap-10 md:grid-cols-2 md:gap-12 lg:grid-cols-4 lg:gap-10">
       {d.proofs?.map((p, i) => (
         <li class="border-t-2 border-fjord pt-6">
@@ -48,7 +53,7 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
           <h3 class="mt-3 text-xl font-semibold tracking-tight text-fjord">{p.title}</h3>
           <p class="mt-3 leading-relaxed text-muted" set:html={rich(p.text)} />
           {p.sources && (
-            <p class="mt-4 text-xs text-muted">Sources: {p.sources.map((s, j) => (
+            <p class="mt-4 text-xs text-muted">{ui.sources} {p.sources.map((s, j) => (
               <>{j > 0 && ' · '}<a href={s.href} class="underline decoration-line underline-offset-4 hover:text-fjord hover:decoration-fjord" rel="noopener">{s.label}</a></>
             ))}</p>
           )}
@@ -61,9 +66,9 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
   <section class="border-y border-line bg-white" aria-labelledby="areas">
     <div class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40">
       <div class="md:col-span-4">
-        <p class="eyebrow"><span class="n">02</span>What I work with</p>
-        <h2 id="areas" class="h-section mt-4">Five areas, both directions.</h2>
-        <p class="mt-5 max-w-sm leading-relaxed text-muted">Not sure your product fits? Ask anyway. I will tell you plainly if I am not the right person.</p>
+        <p class="eyebrow"><span class="n">02</span>{ui.areasEyebrow}</p>
+        <h2 id="areas" class="h-section mt-4">{ui.areasHeading}</h2>
+        <p class="mt-5 max-w-sm leading-relaxed text-muted">{ui.areasNote}</p>
       </div>
       <ol class="border-t border-line md:col-span-8">
         {d.categories?.map((c, i) => (
@@ -76,7 +81,7 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
       </ol>
       {d.also && (
         <div class="md:col-span-8 md:col-start-5">
-          <p class="eyebrow">Also</p>
+          <p class="eyebrow">{ui.also}</p>
           <ul class="mt-5 grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
             {d.also.map((c) => (
               <li class="border-t border-line pt-4">
@@ -93,14 +98,14 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
   <!-- Corridor -->
   <section class="mx-auto grid max-w-7xl items-center gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40" aria-labelledby="road">
     <div class="md:col-span-6">
-      <p class="eyebrow"><span class="n">03</span>The corridor</p>
-      <h2 id="road" class="h-section mt-4">Serbia to Scandinavia by road.</h2>
+      <p class="eyebrow"><span class="n">03</span>{ui.roadEyebrow}</p>
+      <h2 id="road" class="h-section mt-4">{ui.roadHeading}</h2>
       <p class="mt-8 flex items-baseline gap-4">
         <span class="display text-7xl text-fjord sm:text-8xl">4–5</span>
-        <span class="text-lg leading-snug text-muted">days by truck from<br />Serbian factories</span>
+        <span class="text-lg leading-snug text-muted" set:html={ui.roadDays} />
       </p>
       <ul class="mt-10 grid grid-cols-2 border-t border-line text-[0.95rem] sm:grid-cols-4">
-        {['Oslo', 'Gothenburg', 'Copenhagen', 'Helsinki'].map((c) => (
+        {cities.map((c) => (
           <li class="border-b border-line py-3 font-medium text-fjord">{c}</li>
         ))}
       </ul>
@@ -113,14 +118,14 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
   <!-- Paths -->
   <section class="bg-stone" aria-labelledby="paths">
     <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
-      <p class="eyebrow"><span class="n">04</span>How I can help</p>
-      <h2 id="paths" class="h-section mt-4 max-w-2xl">Whichever side you are on, you deal with one person.</h2>
+      <p class="eyebrow"><span class="n">04</span>{ui.helpEyebrow}</p>
+      <h2 id="paths" class="h-section mt-4 max-w-2xl">{ui.helpHeading}</h2>
       <ul class="mt-16 md:mt-20 grid gap-px bg-line md:grid-cols-3">
         {d.items?.map((it) => (
           <li class="flex flex-col bg-paper p-8">
             <h3 class="text-xl font-semibold tracking-tight text-fjord">{it.title}</h3>
             <p class="mt-4 flex-1 leading-relaxed text-muted" set:html={rich(it.text)} />
-            {it.href && <a href={it.href} class="link-arrow mt-8">{it.href.includes('contact') ? 'Get in touch' : 'Read more'} <span aria-hidden="true">→</span></a>}
+            {it.href && <a href={it.href} class="link-arrow mt-8">{it.href.includes('contact') ? ui.getInTouch : ui.readMore} <span aria-hidden="true">→</span></a>}
           </li>
         ))}
       </ul>
@@ -130,10 +135,10 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
   <!-- CTA -->
   <section class="mx-auto max-w-7xl px-4 pt-24 sm:px-8 md:pt-40">
     <div class="grid gap-8 border-t-2 border-fjord pt-10 md:grid-cols-12 md:items-end">
-      <h2 class="h-section md:col-span-7">Start with a conversation.</h2>
+      <h2 class="h-section md:col-span-7">{ui.ctaHeading}</h2>
       <div class="md:col-span-5">
-        <p class="leading-relaxed text-muted">Buyers send a request for quote. Manufacturers book a free first meeting. I reply within 1 working day.</p>
-        <a href="/en/contact/" class="btn btn-copper mt-6">Contact me <span class="arr" aria-hidden="true">→</span></a>
+        <p class="leading-relaxed text-muted">{ui.ctaText}</p>
+        <a href={`/${lang}/contact/`} class="btn btn-copper mt-6">{ui.ctaBtn} <span class="arr" aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>

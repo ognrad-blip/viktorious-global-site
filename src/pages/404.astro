@@ -1,9 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
+import { ui } from '../i18n';
+const others = [
+  { lang: 'nb', href: '/no/', u: ui.no.notFound },
+  { lang: 'sr-Latn', href: '/sr/', u: ui.sr.notFound },
+];
 ---
-<Base title="Page not found" description="This page does not exist.">
+<Base title={ui.en.notFound.title} description={ui.en.notFound.desc} alternates={false}>
   <div class="mx-auto max-w-3xl px-4 py-24 sm:px-8">
-    <h1 class="text-3xl font-semibold text-fjord">Page not found</h1>
-    <p class="mt-4 text-muted">The page you asked for does not exist. <a class="text-fjord underline" href="/en/">Go to the home page</a>.</p>
+    <h1 class="text-3xl font-semibold text-fjord">{ui.en.notFound.title}</h1>
+    <p class="mt-4 text-muted">{ui.en.notFound.text} <a class="text-fjord underline" href="/en/">{ui.en.notFound.link}</a>.</p>
+    {others.map((o) => (
+      <p class="mt-3 text-muted" lang={o.lang}>{o.u.text} <a class="text-fjord underline" href={o.href}>{o.u.link}</a>.</p>
+    ))}
   </div>
 </Base>
