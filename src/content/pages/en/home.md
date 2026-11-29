@@ -5,7 +5,7 @@ heading: Serbian manufacturing for Scandinavian industry.
 lead: One Norwegian-speaking contact, from first drawing to delivery.
 proofs:
   - title: Native in Norwegian and Serbian
-    text: I am a Norwegian and Serbian citizen, native in both languages and fluent in English, with almost two years of B2B sales to Norwegian companies.
+    text: I am a Norwegian and Serbian citizen, native in both languages and fluent in English, with 5 years in sales and management, including B2B sales to Norwegian companies.
   - title: In person, in both countries
     text: I meet production partners and buyers face to face on your behalf, or travel with you and interpret both ways between Norwegian, Serbian and English.
   - title: A wide network, used when it counts
