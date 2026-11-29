@@ -1,14 +1,15 @@
 ---
 import { rich } from '../lib/text';
-interface Props { eyebrow?: string; heading: string; lead?: string; status?: string }
-const { eyebrow, heading, lead, status } = Astro.props;
+interface Props { eyebrow?: string; heading: string; lead?: string; status?: string; dark?: boolean }
+const { eyebrow, heading, lead, status, dark = false } = Astro.props;
 ---
-<section class="border-b border-line">
-  <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-    {eyebrow && <p class="text-sm font-semibold uppercase tracking-wider text-muted">{eyebrow}</p>}
-    <h1 class="mt-2 max-w-3xl text-3xl font-semibold tracking-tight text-fjord sm:text-4xl" set:html={rich(heading)} />
-    {lead && <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted" set:html={rich(lead)} />}
-    {status && <p class="mt-5 inline-block rounded-md border border-[#C9A100] bg-[#FFF8D6] px-3 py-1.5 text-sm font-medium text-[#5A4300]">{status}</p>}
+<section class:list={['relative overflow-hidden', dark ? 'on-dark bg-fjord-950 text-white' : 'border-b border-line']}>
+  {dark && <div aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-[0.07]" style="background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:56px 56px;"></div>}
+  <div class="relative mx-auto max-w-7xl px-4 pt-16 pb-16 sm:px-8 md:pt-24 md:pb-24">
+    {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+    <h1 class:list={['display mt-5 max-w-4xl text-[2.4rem] sm:text-5xl lg:text-[3.6rem]', dark ? 'text-white' : 'text-fjord']} set:html={rich(heading)} />
+    {lead && <p class:list={['mt-7 max-w-2xl text-lg leading-relaxed sm:text-xl', dark ? 'text-fjord-100' : 'text-muted']} set:html={rich(lead)} />}
+    {status && <p class="mt-7 inline-flex items-center gap-2 border border-[#C9A100] bg-[#FFF8D6] px-3 py-1.5 text-sm font-medium text-[#5A4300]"><span aria-hidden="true">●</span>{status}</p>}
     <slot />
   </div>
 </section>

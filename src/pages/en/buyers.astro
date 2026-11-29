@@ -10,32 +10,51 @@ const d = page.data;
 const { Content } = await render(page);
 ---
 <Base title={d.title} description={d.description}>
-  <PageHead eyebrow="For Scandinavian buyers" heading={d.heading} lead={d.lead}>
-    {d.cta && <a href={d.cta.href} class="btn btn-copper mt-8">{d.cta.label}</a>}
+  <PageHead dark eyebrow="For Scandinavian buyers" heading={d.heading} lead={d.lead}>
+    {d.cta && <a href={d.cta.href} class="btn btn-copper mt-10">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>}
   </PageHead>
 
-  <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6" aria-labelledby="get">
-    <h2 id="get" class="text-2xl font-semibold tracking-tight text-fjord">What you get</h2>
-    <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-      {d.items?.map((i) => (
-        <li class="rounded-lg border border-line bg-white p-6">
-          <h3 class="font-semibold text-fjord">{i.title}</h3>
-          <p class="mt-2 leading-relaxed text-muted" set:html={rich(i.text)} />
+  <section class="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-8 md:grid-cols-12 md:py-28" aria-labelledby="get">
+    <div class="md:col-span-4">
+      <p class="eyebrow"><span class="n">01</span>What you get</p>
+      <h2 id="get" class="h-section mt-4">Checked suppliers and a real landed cost.</h2>
+      <div class="mt-8 border-l-2 border-copper pl-5">
+        <p class="font-semibold text-fjord">The factory sells and invoices directly.</p>
+        <p class="font-semibold text-fjord">Buyers pay me nothing.</p>
+      </div>
+    </div>
+    <ol class="border-t border-line md:col-span-8">
+      {d.items?.map((it, i) => (
+        <li class="grid grid-cols-[3rem_1fr] gap-x-4 border-b border-line py-7 sm:grid-cols-[4rem_minmax(0,15rem)_1fr] sm:gap-x-8">
+          <span class="num pt-0.5 text-sm font-semibold text-muted">{String(i + 1).padStart(2, '0')}</span>
+          <h3 class="text-lg font-semibold tracking-tight text-fjord">{it.title}</h3>
+          <p class="col-start-2 mt-2 leading-relaxed text-muted sm:col-start-3 sm:mt-0" set:html={rich(it.text)} />
         </li>
       ))}
-    </ul>
+    </ol>
   </section>
 
   <section class="border-y border-line bg-white" aria-labelledby="how">
-    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <h2 id="how" class="text-2xl font-semibold tracking-tight text-fjord">How it works</h2>
-      <div class="mt-8"><Steps steps={d.steps ?? []} /></div>
+    <div class="mx-auto max-w-7xl px-4 py-20 sm:px-8 md:py-28">
+      <p class="eyebrow"><span class="n">02</span>How it works</p>
+      <h2 id="how" class="h-section mt-4 max-w-2xl">From your drawing to repeat orders.</h2>
+      <div class="mt-14"><Steps steps={d.steps ?? []} /></div>
     </div>
   </section>
 
-  <div class="prose-vg mx-auto max-w-3xl px-4 py-6 sm:px-6"><Content /></div>
+  <section class="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-8 md:grid-cols-12 md:py-28">
+    <div class="md:col-span-4">
+      <p class="eyebrow"><span class="n">03</span>Details</p>
+    </div>
+    <div class="prose-vg md:col-span-8 max-w-3xl"><Content /></div>
+  </section>
 
   {d.cta && (
-    <div class="mx-auto max-w-3xl px-4 sm:px-6"><a href={d.cta.href} class="btn btn-copper">{d.cta.label}</a></div>
+    <div class="mx-auto max-w-7xl px-4 sm:px-8">
+      <div class="flex flex-col gap-6 border-t-2 border-fjord pt-10 sm:flex-row sm:items-center sm:justify-between">
+        <p class="h-section">Have a drawing ready?</p>
+        <a href={d.cta.href} class="btn btn-copper">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+    </div>
   )}
 </Base>

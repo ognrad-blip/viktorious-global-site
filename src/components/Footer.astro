@@ -1,6 +1,7 @@
 ---
-import { company } from '../data/site';
+import { company, nav } from '../data/site';
 import { rich } from '../lib/text';
+import Logo from './Logo.astro';
 const year = new Date().getFullYear();
 const rows: [string, string][] = [
   ['Company', company.legalName],
@@ -9,34 +10,43 @@ const rows: [string, string][] = [
   ['PIB', company.pib],
   ['VAT', company.vat],
 ];
+const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
 ---
-<footer class="mt-20 bg-fjord text-fjord-100">
-  <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-3">
-    <div>
-      <p class="text-lg font-semibold text-white">Viktorious Global</p>
-      <p class="mt-2 text-sm leading-relaxed">Serbian manufacturing for Scandinavian industry, and Scandinavian and EU companies into Serbia.</p>
-      <ul class="mt-4 space-y-1 text-sm">
-        <li><a class="underline underline-offset-2 hover:text-white" href="/en/company/">Company details</a></li>
-        <li><a class="underline underline-offset-2 hover:text-white" href="/en/privacy/">Privacy notice</a></li>
-        <li><a class="underline underline-offset-2 hover:text-white" href="/en/contact/">Contact</a></li>
-      </ul>
+<footer class="on-dark mt-28 bg-fjord-950 text-fjord-100">
+  <div class="mx-auto max-w-7xl px-4 pt-16 pb-10 sm:px-8">
+    <div class="grid gap-12 md:grid-cols-12">
+      <div class="md:col-span-4">
+        <Logo light />
+        <p class="mt-5 max-w-xs text-sm leading-relaxed text-fjord-100/75">Serbian manufacturing for Scandinavian industry, and Scandinavian and EU companies into Serbia.</p>
+      </div>
+      <div class="md:col-span-2">
+        <p class="eyebrow">Site</p>
+        <ul class="mt-4 space-y-2 text-sm">
+          {nav.map((n) => <li><a class="hover:text-white" href={n.href}>{n.label}</a></li>)}
+          <li><a class="hover:text-white" href="/en/privacy/">Privacy</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-3">
+        <p class="eyebrow">Contact</p>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li set:html={rich(company.email)} />
+          <li><a class="num hover:text-white" href={tel(company.phoneNo)}>{company.phoneNo}</a> <span class="text-fjord-100/55">Norway</span></li>
+          <li><a class="num hover:text-white" href={tel(company.phoneRs)}>{company.phoneRs}</a> <span class="text-fjord-100/55">Serbia</span></li>
+          <li><a class="hover:text-white" href={company.linkedinUrl} rel="noopener">LinkedIn ↗</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-3">
+        <p class="eyebrow">Company</p>
+        <dl class="mt-4 space-y-1.5 text-sm">
+          {rows.map(([k, v]) => (
+            <div class="flex gap-3"><dt class="w-24 shrink-0 text-fjord-100/55">{k}</dt><dd set:html={rich(v)} /></div>
+          ))}
+        </dl>
+      </div>
     </div>
-    <dl class="text-sm md:col-span-1">
-      {rows.map(([k, v]) => (
-        <div class="flex gap-2 py-0.5"><dt class="w-28 shrink-0 text-fjord-100/70">{k}</dt><dd set:html={rich(v)} /></div>
-      ))}
-      <p class="mt-3">{company.registry}</p>
-    </dl>
-    <div class="text-sm">
-      <p class="text-fjord-100/70">Email</p>
-      <p set:html={rich(company.email)} />
-      <p class="mt-3 text-fjord-100/70">Phone</p>
-      <p><a class="hover:text-white" href={`tel:${company.phoneNo.replace(/\s/g, '')}`}>{company.phoneNo}</a> (Norway)</p>
-      <p><a class="hover:text-white" href={`tel:${company.phoneRs.replace(/\s/g, '')}`}>{company.phoneRs}</a> (Serbia)</p>
-      <p class="mt-3"><a class="underline underline-offset-2 hover:text-white" href={company.linkedinUrl} rel="noopener">LinkedIn</a></p>
+    <div class="mt-14 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-fjord-100/55 sm:flex-row sm:justify-between">
+      <p>{company.registry}.</p>
+      <p>© {year} Viktorious Global · No tracking cookies</p>
     </div>
-  </div>
-  <div class="border-t border-white/10">
-    <p class="mx-auto max-w-6xl px-4 py-4 text-xs text-fjord-100/70 sm:px-6">© {year} Viktorious Global. No tracking cookies on this site.</p>
   </div>
 </footer>

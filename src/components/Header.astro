@@ -1,38 +1,38 @@
 ---
 import { nav } from '../data/site';
+import Logo from './Logo.astro';
 const path = Astro.url.pathname;
 ---
-<header class="border-b border-line bg-paper/95">
-  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
-    <a href="/en/" class="flex items-baseline gap-1 text-fjord" aria-label="Viktorious Global, home">
-      <span class="text-lg font-bold tracking-tight">Viktorious</span>
-      <span class="text-lg font-light tracking-tight">Global</span>
-    </a>
-    <div class="flex items-center gap-4">
-      <nav aria-label="Language" class="text-sm font-medium text-muted">
+<header class="sticky top-0 z-30 border-b border-line/80 bg-paper/90 backdrop-blur supports-[backdrop-filter]:bg-paper/75">
+  <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-4 sm:px-8">
+    <a href="/en/" aria-label="Viktorious Global, home"><Logo /></a>
+    <nav aria-label="Main" class="hidden md:block">
+      <ul class="flex items-center gap-8 text-[0.9rem]">
+        {nav.map((n) => (
+          <li>
+            <a href={n.href} class:list={['transition-colors hover:text-fjord', path === n.href ? 'text-fjord font-semibold' : 'text-muted']} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+    <div class="flex items-center gap-5">
+      <nav aria-label="Language" class="text-[0.78rem] font-semibold tracking-[0.08em] text-muted">
         <a href="/en/" lang="en" aria-current="true" class="text-fjord">EN</a>
-        <span aria-hidden="true"> / </span>
-        <span lang="no" title="Norwegian version coming soon" class="opacity-50">NO</span>
-        <span aria-hidden="true"> / </span>
-        <span lang="sr" title="Serbian version coming soon" class="opacity-50">SR</span>
+        <span aria-hidden="true" class="mx-1 text-line">/</span>
+        <span lang="no" title="Norwegian version coming soon" class="opacity-45">NO</span>
+        <span aria-hidden="true" class="mx-1 text-line">/</span>
+        <span lang="sr" title="Serbian version coming soon" class="opacity-45">SR</span>
       </nav>
       <details class="relative md:hidden">
-        <summary class="cursor-pointer list-none rounded-md border border-line px-3 py-1.5 text-sm font-medium text-fjord">Menu</summary>
-        <ul class="absolute right-0 z-20 mt-2 w-56 rounded-md border border-line bg-white p-2 shadow-sm">
+        <summary class="flex h-9 w-9 cursor-pointer list-none items-center justify-center rounded-[3px] border border-line text-fjord" aria-label="Menu">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.5"/></svg>
+        </summary>
+        <ul class="absolute right-0 z-20 mt-2 w-60 border border-line bg-white py-2 shadow-[0_12px_30px_-12px_rgba(15,31,51,.25)]">
           {nav.map((n) => (
-            <li><a href={n.href} class="block rounded px-3 py-2 text-ink hover:bg-paper" aria-current={path === n.href ? 'page' : undefined}>{n.label}</a></li>
+            <li><a href={n.href} class="block px-4 py-2.5 text-ink hover:bg-paper" aria-current={path === n.href ? 'page' : undefined}>{n.label}</a></li>
           ))}
         </ul>
       </details>
     </div>
   </div>
-  <nav aria-label="Main" class="mx-auto hidden max-w-6xl px-6 pb-3 md:block">
-    <ul class="flex gap-6 text-sm font-medium">
-      {nav.map((n) => (
-        <li>
-          <a href={n.href} class:list={['hover:text-fjord', path === n.href ? 'text-fjord underline underline-offset-8 decoration-2' : 'text-muted']} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a>
-        </li>
-      ))}
-    </ul>
-  </nav>
 </header>

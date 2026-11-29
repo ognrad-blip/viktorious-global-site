@@ -26,12 +26,14 @@ categories:
     text: The other direction. I help Scandinavian and EU companies find buyers and partners in Serbia.
   - title: Mergers and acquisitions
     text: Buyouts and mergers in both directions. I act as intermediary and coordinator.
+items:
+  - title: For buyers in Scandinavia
+    text: A shortlist of qualified Serbian production partners, documents and certificates checked, landed cost and samples. The factory sells and invoices you directly. Buyers pay me nothing.
+    href: /en/buyers/
+  - title: For manufacturers in Serbia
+    text: A free first meeting, then a market report built on real calls to buyers in the market you choose. Sales representation only if you decide to go ahead.
+    href: /en/manufacturers/
+  - title: Into Serbia, and mergers both ways
+    text: I help Scandinavian and EU companies find buyers and partners in Serbia. In buyouts and mergers I act as intermediary and coordinator, finding the other side and coordinating lawyers and other professionals on your behalf.
+    href: /en/contact/
 ---
-
-## Both directions
-
-I connect Serbian manufacturers with buyers in Scandinavia, and Scandinavian and EU companies with Serbia. Whichever side you are on, you deal with one person who speaks your language and knows both markets.
-
-## Mergers and buyouts
-
-For companies that want to buy, sell or merge across the corridor, I act as intermediary and coordinator. I find and approach the other side, gather the paperwork, and hire and coordinate lawyers and other professionals on your behalf.
