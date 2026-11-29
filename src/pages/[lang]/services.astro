@@ -1,0 +1,57 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { langPaths, t, type Lang } from '../../i18n';
+import PageHead from '../../components/PageHead.astro';
+import { rich } from '../../lib/text';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const ui = t(lang).services;
+const page = (await getEntry('pages', `${lang}/services`))!;
+const d = page.data;
+const pad = (i: number) => String(i + 1).padStart(2, '0');
+---
+<Base title={d.title} description={d.description}>
+  <PageHead dark eyebrow={ui.eyebrow} heading={d.heading} lead={d.lead}>
+    <ul class="mt-10 flex flex-col gap-3 sm:flex-row">
+      {d.services?.map((s) => (
+        <li><a href={`#${s.id}`} class="btn btn-ghost-light">{s.tag} <span class="arr" aria-hidden="true">↓</span></a></li>
+      ))}
+    </ul>
+  </PageHead>
+
+  {d.services?.map((s, i) => (
+    <section id={s.id} class:list={['scroll-mt-20', i % 2 === 1 && 'border-y border-line bg-white']} aria-labelledby={`${s.id}-h`}>
+      <div class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40">
+        <div class="md:col-span-5">
+          <p class="eyebrow"><span class="n">{pad(i)}</span>{s.tag}</p>
+          <h2 id={`${s.id}-h`} class="h-section mt-4">{s.title}</h2>
+          <p class="mt-6 leading-relaxed text-muted" set:html={rich(s.lead)} />
+          {s.note && <p class="mt-8 border-l-2 border-copper pl-5 text-[0.95rem] leading-relaxed text-ink" set:html={rich(s.note)} />}
+        </div>
+        <div class="md:col-span-7">
+          <p class="eyebrow">{ui.howEyebrow}</p>
+          <ol class="mt-5 border-t border-line">
+            {s.points.map((p, j) => (
+              <li class="grid grid-cols-[3rem_1fr] gap-x-4 border-b border-line py-6 sm:grid-cols-[3.5rem_minmax(0,13rem)_1fr] sm:gap-x-6">
+                <span class="num pt-0.5 text-sm font-semibold text-muted">{pad(j)}</span>
+                <h3 class="text-lg font-semibold tracking-tight text-fjord">{p.title}</h3>
+                <p class="col-start-2 mt-2 leading-relaxed text-muted sm:col-start-3 sm:mt-0" set:html={rich(p.text)} />
+              </li>
+            ))}
+          </ol>
+        </div>
+      </div>
+    </section>
+  ))}
+
+  {d.cta && (
+    <div class="mx-auto max-w-7xl px-4 pt-24 sm:px-8 md:pt-32">
+      <div class="flex flex-col gap-6 border-t-2 border-fjord pt-10 sm:flex-row sm:items-center sm:justify-between">
+        <p class="h-section">{ui.ready}</p>
+        <a href={d.cta.href} class="btn btn-copper">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  )}
+</Base>

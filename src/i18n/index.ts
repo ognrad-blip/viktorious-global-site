@@ -36,7 +36,7 @@ const en = {
   menu: 'Menu',
   mainNav: 'Main',
   homeAria: 'Viktorious Global, home',
-  nav: { buyers: 'For buyers', manufacturers: 'For manufacturers', company: 'Company', contact: 'Contact', privacy: 'Privacy' },
+  nav: { buyers: 'For buyers', manufacturers: 'For manufacturers', services: 'More services', company: 'Company', contact: 'Contact', privacy: 'Privacy' },
   book: 'Book a meeting',
   placeholder: 'Placeholder: to be supplied',
   footer: {
@@ -85,6 +85,14 @@ const en = {
     ctaHeading: 'Start with a conversation.',
     ctaText: 'Buyers send a request for quote. Manufacturers book a free first meeting. I reply within 1 working day.',
     ctaBtn: 'Contact me',
+    moreEyebrow: 'Also',
+    moreHeading: 'Two more services, same one contact.',
+    moreNote: 'Beyond trade between Serbia and Scandinavia.',
+  },
+  services: {
+    eyebrow: 'More services',
+    howEyebrow: 'How it works',
+    ready: 'Want to talk it through?',
   },
   buyers: {
     eyebrow: 'For Scandinavian buyers',
@@ -184,7 +192,7 @@ const no: Ui = {
   menu: 'Meny',
   mainNav: 'Hovedmeny',
   homeAria: 'Viktorious Global, forsiden',
-  nav: { buyers: 'For innkjøpere', manufacturers: 'For produsenter', company: 'Selskapet', contact: 'Kontakt', privacy: 'Personvern' },
+  nav: { buyers: 'For innkjøpere', manufacturers: 'For produsenter', services: 'Flere tjenester', company: 'Selskapet', contact: 'Kontakt', privacy: 'Personvern' },
   book: 'Book et møte',
   placeholder: 'Plassholder: kommer',
   footer: {
@@ -233,6 +241,14 @@ const no: Ui = {
     ctaHeading: 'Det starter med en samtale.',
     ctaText: 'Innkjøpere sender en tilbudsforespørsel. Produsenter booker et gratis første møte. Jeg svarer innen 1 virkedag.',
     ctaBtn: 'Kontakt meg',
+    moreEyebrow: 'I tillegg',
+    moreHeading: 'To tjenester til, samme kontaktperson.',
+    moreNote: 'I tillegg til handelen mellom Serbia og Skandinavia.',
+  },
+  services: {
+    eyebrow: 'Flere tjenester',
+    howEyebrow: 'Slik fungerer det',
+    ready: 'Vil du snakke om det?',
   },
   buyers: {
     eyebrow: 'For skandinaviske innkjøpere',
@@ -330,7 +346,7 @@ const sr: Ui = {
   menu: 'Meni',
   mainNav: 'Glavni meni',
   homeAria: 'Viktorious Global, početna strana',
-  nav: { buyers: 'Za kupce', manufacturers: 'Za proizvođače', company: 'O firmi', contact: 'Kontakt', privacy: 'Privatnost' },
+  nav: { buyers: 'Za kupce', manufacturers: 'Za proizvođače', services: 'Ostale usluge', company: 'O firmi', contact: 'Kontakt', privacy: 'Privatnost' },
   book: 'Zakažite sastanak',
   placeholder: 'Privremeno: biće dopunjeno',
   footer: {
@@ -379,6 +395,14 @@ const sr: Ui = {
     ctaHeading: 'Sve počinje razgovorom.',
     ctaText: 'Kupci šalju upit za ponudu. Proizvođači zakazuju besplatan prvi sastanak. Odgovaram u roku od 1 radnog dana.',
     ctaBtn: 'Kontaktirajte me',
+    moreEyebrow: 'Takođe',
+    moreHeading: 'Još dve usluge, ista kontakt osoba.',
+    moreNote: 'Pored trgovine između Srbije i Skandinavije.',
+  },
+  services: {
+    eyebrow: 'Ostale usluge',
+    howEyebrow: 'Kako to funkcioniše',
+    ready: 'Želite da razgovaramo o tome?',
   },
   buyers: {
     eyebrow: 'Za kupce iz Skandinavije',
@@ -478,6 +502,7 @@ export function navFor(lang: Lang) {
   return [
     { href: `/${lang}/buyers/`, label: n.buyers },
     { href: `/${lang}/manufacturers/`, label: n.manufacturers },
+    { href: `/${lang}/services/`, label: n.services },
     { href: `/${lang}/company/`, label: n.company },
     { href: `/${lang}/contact/`, label: n.contact },
   ];

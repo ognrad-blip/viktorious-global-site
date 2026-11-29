@@ -24,6 +24,19 @@ const pages = defineCollection({
     cadence: z.string().optional(),
     guarantee: z.string().optional(),
     confidential: z.string().optional(),
+    services: z
+      .array(
+        z.object({
+          id: z.string(),
+          tag: z.string(),
+          title: z.string(),
+          summary: z.string(),
+          lead: z.string(),
+          points: z.array(item),
+          note: z.string().optional(),
+        }),
+      )
+      .optional(),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
     timeline: z.array(z.object({ when: z.string(), title: z.string(), text: z.string() })).optional(),
     compare: z
