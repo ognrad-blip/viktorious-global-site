@@ -58,9 +58,9 @@ faq:
   - q: Do I have to continue after the report?
     a: No. Further cooperation happens only if you decide to pursue Scandinavia.
   - q: Do you work with my competitors?
-    a: "[Your policy: do you offer exclusivity per product and market, and do you take on competing manufacturers?]"
+    a: No. I never take on competing manufacturers. Once we decide to work together, you are with me and I am with you.
   - q: How is the commission tracked?
-    a: "The buyers I bring in are named in our agreement. You invoice them directly, and commission is calculated on the sales revenue from those buyers. [Confirm how sales are reported to you, e.g. a monthly statement.]"
+    a: The buyers I bring in are named in our agreement. You invoice them directly and send me a monthly statement of sales to those buyers. Commission is calculated on that sales revenue.
   - q: Which certificates do Scandinavian buyers ask for?
     a: It depends on the product. For food-contact packaging, buyers expect compliance with the EU rules on food-contact materials, such as [Regulation (EC) 1935/2004](https://eur-lex.europa.eu/eli/reg/2004/1935/oj) and, for plastics, [Regulation (EU) 10/2011](https://eur-lex.europa.eu/eli/reg/2011/10/oj), with a declaration of compliance. Many industrial buyers also ask for ISO 9001. The report lists what buyers in your target market actually asked for.
   - q: How long until the first orders?

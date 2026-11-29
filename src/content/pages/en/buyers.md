@@ -33,7 +33,7 @@ faq:
   - q: Why Serbia rather than Asia or Poland?
     a: Serbia is 4–5 days by road from Scandinavia and in the same time zone as Norway, Sweden and Denmark. Goods that qualify as Serbian origin can enter Norway, Sweden, Denmark and Finland without customs duty when they travel with valid proof of origin. You can visit a factory, or I can, without long-haul travel.
   - q: How do you check a factory before it reaches my shortlist?
-    a: "I check company registration, the certificates you require, capacity and equipment for your part, and experience with export customers. [Confirm: do you visit every factory in person before shortlisting?]"
+    a: I visit every factory in person before I introduce it to a buyer. I check company registration, the certificates you require, capacity and equipment for your part, and experience with export customers. A factory that does not pass my screening never reaches your shortlist. My reputation depends on it.
   - q: Who is responsible for quality?
     a: The factory, under your purchase agreement with it. I check documents before you see a factory and arrange samples or first articles for your approval before any order, so you judge the quality yourself.
   - q: What are the minimum order quantities?
