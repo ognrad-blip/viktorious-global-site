@@ -1,0 +1,72 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { langPaths, t, type Lang } from '../../i18n';
+import PageHead from '../../components/PageHead.astro';
+import { rich } from '../../lib/text';
+import { Image } from 'astro:assets';
+import ognjenOffice from '../../assets/photos/ognjen-office.jpg';
+const photos: Record<string, ImageMetadata> = { 'ognjen-office': ognjenOffice };
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const ui = t(lang).team;
+const page = (await getEntry('pages', `${lang}/team`))!;
+const d = page.data;
+const { Content } = await render(page);
+const pad = (i: number) => String(i + 1).padStart(2, '0');
+---
+<Base title={d.title} description={d.description}>
+  <PageHead dark eyebrow={ui.eyebrow} heading={d.heading} lead={d.lead} />
+
+  <!-- People. Photos: add files to src/assets/photos/ and swap the initials tile for an <Image>. -->
+  <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="people">
+    <p class="eyebrow"><span class="n">01</span>{ui.peopleEyebrow}</p>
+    <h2 id="people" class="h-section mt-4 max-w-2xl">{ui.peopleHeading}</h2>
+    <ul class="mt-16 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4 md:mt-20">
+      {d.members?.map((m) => (
+        <li class="flex flex-col bg-paper p-6 sm:p-8">
+          {m.photo && photos[m.photo] ? (
+            <Image src={photos[m.photo]} alt={m.name} widths={[320, 480, 640]} sizes="(min-width: 1024px) 22vw, (min-width: 640px) 45vw, 92vw" format="webp" quality={76} class="aspect-[4/5] w-full object-cover object-[50%_25%]" />
+          ) : (
+            <div class="flex aspect-[4/5] w-full flex-col items-center justify-center border border-line bg-stone text-fjord">
+              <span class="display text-5xl text-fjord/40">{m.initials}</span>
+              <span class="mt-3 text-xs text-muted">{ui.photoSoon}</span>
+            </div>
+          )}
+          <h3 class="mt-6 text-xl font-semibold tracking-tight text-fjord">{m.name}</h3>
+          <p class="eyebrow mt-1">{m.role}</p>
+          <p class="mt-4 leading-relaxed text-muted" set:html={rich(m.text)} />
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="border-y border-line bg-white" aria-labelledby="how">
+    <div class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40">
+      <div class="md:col-span-4">
+        <p class="eyebrow"><span class="n">02</span>{ui.howEyebrow}</p>
+        <h2 id="how" class="h-section mt-4">{ui.howHeading}</h2>
+        <div class="prose-vg mt-8"><Content /></div>
+      </div>
+      <ol class="border-t border-line md:col-span-8">
+        {d.items?.map((it, i) => (
+          <li class="grid grid-cols-[3rem_1fr] gap-x-4 border-b border-line py-7 sm:grid-cols-[4rem_minmax(0,15rem)_1fr] sm:gap-x-8">
+            <span class="num pt-0.5 text-sm font-semibold text-muted">{pad(i)}</span>
+            <h3 class="text-lg font-semibold tracking-tight text-fjord">{it.title}</h3>
+            <p class="col-start-2 mt-2 leading-relaxed text-muted sm:col-start-3 sm:mt-0" set:html={rich(it.text)} />
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  {d.cta && (
+    <div class="mx-auto max-w-7xl px-4 pt-24 sm:px-8 md:pt-32">
+      <div class="flex flex-col gap-6 border-t-2 border-fjord pt-10 sm:flex-row sm:items-center sm:justify-between">
+        <p class="h-section">{ui.ready}</p>
+        <a href={d.cta.href} class="btn btn-copper">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  )}
+</Base>

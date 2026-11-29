@@ -1,10 +1,8 @@
 ---
 import { getEntry } from 'astro:content';
-import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import { langPaths, t, type Lang } from '../../i18n';
 import MapLine from '../../components/MapLine.astro';
-import portrait from '../../assets/photos/ognjen-office.jpg';
 import { rich } from '../../lib/text';
 
 export const getStaticPaths = langPaths;
@@ -12,7 +10,6 @@ const lang = Astro.params.lang as Lang;
 const ui = t(lang).home;
 const cities = t(lang).map.cities;
 const page = (await getEntry('pages', `${lang}/home`))!;
-const more = (await getEntry('pages', `${lang}/services`))?.data.services ?? [];
 const d = page.data;
 const pad = (i: number) => String(i + 1).padStart(2, '0');
 ---
@@ -21,7 +18,7 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
   <section class="on-dark relative overflow-hidden bg-fjord-950 text-white">
     <div aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-[0.07]" style="background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:56px 56px;"></div>
     <div class="relative mx-auto grid max-w-7xl gap-12 px-4 pt-20 pb-24 sm:px-8 md:grid-cols-12 md:items-end md:pt-32 md:pb-36">
-      <div class="md:col-span-7">
+      <div class="md:col-span-10">
         <p class="eyebrow">{ui.route}</p>
         <h1 class="display mt-6 text-[2.6rem] sm:text-6xl lg:text-[4.6rem]">{d.heading}</h1>
         <p class="mt-7 max-w-xl text-lg leading-relaxed text-fjord-100 sm:text-xl">{d.lead}</p>
@@ -30,16 +27,6 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
           <a href={`/${lang}/manufacturers/`} class="btn btn-ghost-light">{ui.makeBtn} <span class="arr" aria-hidden="true">→</span></a>
         </div>
       </div>
-      <figure class="md:col-span-5">
-        <div class="relative">
-          <div aria-hidden="true" class="absolute -right-3 -bottom-3 hidden h-full w-full border border-white/20 md:block"></div>
-          <Image src={portrait} alt={ui.portraitAlt} widths={[400, 640, 900]} sizes="(min-width: 768px) 38vw, 92vw" format="webp" quality={78} loading="eager" fetchpriority="high" class="relative aspect-[4/5] w-full object-cover object-[50%_25%]" />
-        </div>
-        <figcaption class="mt-4 flex items-baseline justify-between text-sm text-fjord-100/70">
-          <span><span class="font-semibold text-white">Ognjen Radaković</span> · {ui.founder}</span>
-          <span>NO · SR · EN</span>
-        </figcaption>
-      </figure>
     </div>
   </section>
 
@@ -132,28 +119,6 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
       </ul>
     </div>
   </section>
-
-  <!-- More services -->
-  {more.length > 0 && (
-    <section class="mx-auto max-w-7xl px-4 pt-24 sm:px-8 md:pt-32" aria-labelledby="more">
-      <div class="grid gap-10 md:grid-cols-12">
-        <div class="md:col-span-4">
-          <p class="eyebrow"><span class="n">05</span>{ui.moreEyebrow}</p>
-          <h2 id="more" class="mt-4 text-2xl font-semibold tracking-tight text-fjord sm:text-3xl">{ui.moreHeading}</h2>
-          <p class="mt-4 max-w-sm leading-relaxed text-muted">{ui.moreNote}</p>
-        </div>
-        <ul class="grid gap-8 md:col-span-8 sm:grid-cols-2 lg:grid-cols-3">
-          {more.map((s) => (
-            <li class="flex flex-col border-t border-line pt-5">
-              <h3 class="text-lg font-semibold tracking-tight text-fjord">{s.tag}</h3>
-              <p class="mt-2 flex-1 leading-relaxed text-muted" set:html={rich(s.summary)} />
-              <a href={`/${lang}/services/#${s.id}`} class="link-arrow mt-5">{ui.readMore} <span aria-hidden="true">→</span></a>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )}
 
   <!-- CTA -->
   <section class="mx-auto max-w-7xl px-4 pt-24 sm:px-8 md:pt-40">

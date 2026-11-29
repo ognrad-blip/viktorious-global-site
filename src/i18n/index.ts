@@ -36,7 +36,7 @@ const en = {
   menu: 'Menu',
   mainNav: 'Main',
   homeAria: 'Viktorious Global, home',
-  nav: { buyers: 'For buyers', manufacturers: 'For manufacturers', services: 'More services', company: 'Company', contact: 'Contact', privacy: 'Privacy' },
+  nav: { buyers: 'For buyers', manufacturers: 'For manufacturers', services: 'More services', team: 'Team', company: 'Company', contact: 'Contact', privacy: 'Privacy' },
   book: 'Book a meeting',
   placeholder: 'Placeholder: to be supplied',
   footer: {
@@ -93,6 +93,15 @@ const en = {
     eyebrow: 'More services',
     howEyebrow: 'How it works',
     ready: 'Want to talk it through?',
+  },
+  team: {
+    eyebrow: 'Team and how we work',
+    peopleEyebrow: 'The team',
+    peopleHeading: 'Who does the work.',
+    howEyebrow: 'How we work',
+    howHeading: 'The rules we work by.',
+    ready: 'Want to meet us?',
+    photoSoon: 'Photo coming soon',
   },
   buyers: {
     eyebrow: 'For Scandinavian buyers',
@@ -192,7 +201,7 @@ const no: Ui = {
   menu: 'Meny',
   mainNav: 'Hovedmeny',
   homeAria: 'Viktorious Global, forsiden',
-  nav: { buyers: 'For innkjøpere', manufacturers: 'For produsenter', services: 'Flere tjenester', company: 'Selskapet', contact: 'Kontakt', privacy: 'Personvern' },
+  nav: { buyers: 'For innkjøpere', manufacturers: 'For produsenter', services: 'Flere tjenester', team: 'Teamet', company: 'Selskapet', contact: 'Kontakt', privacy: 'Personvern' },
   book: 'Book et møte',
   placeholder: 'Plassholder: kommer',
   footer: {
@@ -249,6 +258,15 @@ const no: Ui = {
     eyebrow: 'Flere tjenester',
     howEyebrow: 'Slik fungerer det',
     ready: 'Vil du snakke om det?',
+  },
+  team: {
+    eyebrow: 'Teamet og slik jobber vi',
+    peopleEyebrow: 'Teamet',
+    peopleHeading: 'Hvem som gjør jobben.',
+    howEyebrow: 'Slik jobber vi',
+    howHeading: 'Reglene vi jobber etter.',
+    ready: 'Vil du møte oss?',
+    photoSoon: 'Bilde kommer',
   },
   buyers: {
     eyebrow: 'For skandinaviske innkjøpere',
@@ -346,7 +364,7 @@ const sr: Ui = {
   menu: 'Meni',
   mainNav: 'Glavni meni',
   homeAria: 'Viktorious Global, početna strana',
-  nav: { buyers: 'Za kupce', manufacturers: 'Za proizvođače', services: 'Ostale usluge', company: 'O firmi', contact: 'Kontakt', privacy: 'Privatnost' },
+  nav: { buyers: 'Za kupce', manufacturers: 'Za proizvođače', services: 'Ostale usluge', team: 'Tim', company: 'O firmi', contact: 'Kontakt', privacy: 'Privatnost' },
   book: 'Zakažite sastanak',
   placeholder: 'Privremeno: biće dopunjeno',
   footer: {
@@ -403,6 +421,15 @@ const sr: Ui = {
     eyebrow: 'Ostale usluge',
     howEyebrow: 'Kako to funkcioniše',
     ready: 'Želite da razgovaramo o tome?',
+  },
+  team: {
+    eyebrow: 'Tim i kako radimo',
+    peopleEyebrow: 'Tim',
+    peopleHeading: 'Ko radi posao.',
+    howEyebrow: 'Kako radimo',
+    howHeading: 'Pravila po kojima radimo.',
+    ready: 'Želite da se upoznamo?',
+    photoSoon: 'Fotografija uskoro',
   },
   buyers: {
     eyebrow: 'Za kupce iz Skandinavije',
@@ -503,6 +530,7 @@ export function navFor(lang: Lang) {
     { href: `/${lang}/buyers/`, label: n.buyers },
     { href: `/${lang}/manufacturers/`, label: n.manufacturers },
     { href: `/${lang}/services/`, label: n.services },
+    { href: `/${lang}/team/`, label: n.team },
     { href: `/${lang}/company/`, label: n.company },
     { href: `/${lang}/contact/`, label: n.contact },
   ];
