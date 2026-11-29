@@ -6,14 +6,15 @@ lead: Bak Viktorious Global står et lite team av folk jeg stoler på. Hver av o
 members:
   - name: Ognjen Radaković
     initials: OR
+    photo: ognjen-office
     role: Grunnlegger · strategi og din kontakt
     text: Jeg leder strategien og handelen mellom Serbia og Skandinavia, besøker fabrikkene og møter innkjøperne. Jeg er din eneste kontaktperson, på norsk, serbisk eller engelsk.
   - name: Milica Miljus
     initials: MM
-    role: Kundeservice
+    role: Spesialist i kundeservice og kunderelasjoner
     text: Milica leder kundeservice og salgsdrift i Serbia, fra opplæring av teamet til kvaliteten i arbeidet hver dag.
-  - name: Srdjan [etternavn]
-    initials: S
+  - name: Srdjan Mijušković
+    initials: SM
     role: IT og AI
     text: Srdjan jobber sammen med meg med IT, leadgenerering og optimalisering av salgspipeline, og leder teamet av AI-produktledere og utviklere som bygger AI-produkter, drifter DevOps og integrerer løsningene med systemene deres.
   - name: Norsktalende medarbeidere

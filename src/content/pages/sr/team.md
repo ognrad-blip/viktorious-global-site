@@ -6,14 +6,15 @@ lead: Iza firme Viktorious Global stoji mali tim ljudi kojima verujem. Svako od 
 members:
   - name: Ognjen Radaković
     initials: OR
+    photo: ognjen-office
     role: Osnivač · strategija i vaš kontakt
     text: Vodim strategiju i trgovinu između Srbije i Skandinavije, obilazim fabrike i sastajem se sa kupcima. Ja sam vaša jedina kontakt osoba, na srpskom, norveškom ili engleskom.
   - name: Milica Miljus
     initials: MM
-    role: Korisnička podrška
+    role: Specijalista za korisničku podršku i odnose sa klijentima
     text: Milica vodi korisničku podršku i prodajne operacije u Srbiji, od obuke tima do kvaliteta svakodnevnog rada.
-  - name: Srđan [prezime]
-    initials: S
+  - name: Srđan Mijušković
+    initials: SM
     role: IT i AI
     text: Srđan sa mnom radi na IT-u, generisanju potencijalnih kupaca i optimizaciji prodajnog toka, i vodi tim AI produkt menadžera i programera koji razvija AI proizvode, vodi DevOps i integriše rešenja sa vašim sistemima.
   - name: Saradnici koji govore norveški

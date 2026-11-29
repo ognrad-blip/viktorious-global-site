@@ -18,7 +18,7 @@ const pages = defineCollection({
     categories: z.array(item).optional(),
     also: z.array(item).optional(),
     options: z.array(item.extend({ tag: z.string() })).optional(),
-    members: z.array(z.object({ name: z.string(), role: z.string(), text: z.string(), initials: z.string() })).optional(),
+    members: z.array(z.object({ name: z.string(), role: z.string(), text: z.string(), initials: z.string(), photo: z.string().optional() })).optional(),
     steps: z.array(item).optional(),
     cta: z.object({ label: z.string(), href: z.string(), note: z.string().optional() }).optional(),
     status: z.string().optional(),
