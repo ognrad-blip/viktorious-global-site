@@ -7,7 +7,7 @@ steps:
   - title: Free first meeting
     text: We meet and I hear you out. What you make, your capacity, your certificates, and the market you have in mind. There is no cost and no obligation.
   - title: Market assessment and research
-    text: A paid report on the target market you suggest. I spend 10 days on discovery, including calling potential buyers to test real interest. In a second meeting I present the report, with potential buyers, landed cost (freight and customs), competitors and the likelihood of success.
+    text: A paid report on the target market you suggest. I spend about a month on discovery, including calling potential buyers to test real interest. In a second meeting I present the report, with potential buyers, landed cost (freight and customs), competitors and the likelihood of success.
   - title: Market entry, only if you want to go ahead
     text: Entry strategy and execution, including lead generation and building, moving and improving your sales pipeline. If you decide to pursue Scandinavia, we continue on a monthly retainer, plus a percentage of the sales revenue I bring in once that commission exceeds the retainer.
 items:
@@ -27,7 +27,7 @@ timeline:
   - when: Start
     title: Free first meeting
     text: We meet, I hear you out, and we agree the product and the target market.
-  - when: Days 1–10
+  - when: About one month
     title: Discovery
     text: I research the market and call potential buyers to test real interest in your product.
   - when: After discovery
@@ -43,7 +43,7 @@ compare:
   rows:
     - label: Getting started
       hire: You recruit, contract and train someone before the first call is made.
-      me: Calls to potential buyers start during the 10-day discovery.
+      me: Calls to potential buyers start during the month of discovery.
     - label: Fixed cost
       hire: Salary, employer costs and travel from the first day.
       me: A paid report first. A monthly retainer only if you decide to continue.
@@ -63,7 +63,7 @@ faq:
   - q: What does the first meeting cost?
     a: Nothing, and there is no obligation.
   - q: Why should I pay for a market report?
-    a: The report is 10 days of work, including real calls to potential buyers in the market you choose. You get evidence of demand, landed cost and competitors before you spend money on a sales effort that might not work.
+    a: The report is about a month of work, including real calls to potential buyers in the market you choose. You get evidence of demand, landed cost and competitors before you spend money on a sales effort that might not work.
   - q: What if the report shows there is no interest?
     a: Then the report tells you so, and why. That answer has value too, because it saves you a sales effort in the wrong market. You have no obligation to continue.
   - q: What does the market report cost?
