@@ -49,16 +49,24 @@ compare:
 faq:
   - q: What does the first meeting cost?
     a: Nothing, and there is no obligation.
+  - q: Why should I pay for a market report?
+    a: The report is 10 days of work, including real calls to potential buyers in the market you choose. You get evidence of demand, landed cost and competitors before you spend money on a sales effort that might not work.
+  - q: What if the report shows there is no interest?
+    a: Then the report tells you so, and why. That answer has value too, because it saves you a sales effort in the wrong market. You have no obligation to continue.
   - q: What does the market report cost?
     a: I quote it after the first meeting, based on your product and the target market.
   - q: Do I have to continue after the report?
     a: No. Further cooperation happens only if you decide to pursue Scandinavia.
+  - q: Do you work with my competitors?
+    a: "[Your policy: do you offer exclusivity per product and market, and do you take on competing manufacturers?]"
+  - q: How is the commission tracked?
+    a: "The buyers I bring in are named in our agreement. You invoice them directly, and commission is calculated on the sales revenue from those buyers. [Confirm how sales are reported to you, e.g. a monthly statement.]"
+  - q: Which certificates do Scandinavian buyers ask for?
+    a: It depends on the product. For food-contact packaging, buyers expect compliance with the EU rules on food-contact materials, such as [Regulation (EC) 1935/2004](https://eur-lex.europa.eu/eli/reg/2004/1935/oj) and, for plastics, [Regulation (EU) 10/2011](https://eur-lex.europa.eu/eli/reg/2011/10/oj), with a declaration of compliance. Many industrial buyers also ask for ISO 9001. The report lists what buyers in your target market actually asked for.
+  - q: How long until the first orders?
+    a: It depends on the product and on each buyer's approval process, which often includes samples and supplier approval. I do not promise a timeline. The report gives you a realistic estimate for your product and market.
   - q: Who invoices the buyer?
     a: You do. You sell and invoice directly to the buyer.
-  - q: Which countries?
-    a: Norway, Sweden, Denmark and Finland. You suggest the target market and the report tests it.
-  - q: Which language do we work in?
-    a: With you in Serbian. With buyers in Norwegian or English.
 cta:
   label: Book a free first meeting
   href: /en/contact/#manufacturer

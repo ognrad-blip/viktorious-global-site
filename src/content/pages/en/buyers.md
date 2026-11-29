@@ -26,18 +26,26 @@ steps:
   - title: Orders and follow-up
     text: You order from the factory directly. I stay your contact.
 faq:
-  - q: Who invoices?
-    a: The factory. You sign your purchase agreement with the factory and pay the factory directly.
   - q: What does it cost me as a buyer?
     a: Nothing. Buyers pay me nothing. My work is paid by the manufacturers I represent.
-  - q: Which countries do you work with?
-    a: Buyers in Norway, Sweden, Denmark and Finland, and production partners in Serbia.
+  - q: Who invoices, and who do I sign with?
+    a: The factory. You sign your purchase agreement with the factory, it invoices you, and you pay it directly.
+  - q: Why Serbia rather than Asia or Poland?
+    a: Serbia is 4–5 days by road from Scandinavia and in the same time zone as Norway, Sweden and Denmark. Goods that qualify as Serbian origin can enter Norway, Sweden, Denmark and Finland without customs duty when they travel with valid proof of origin. You can visit a factory, or I can, without long-haul travel.
+  - q: How do you check a factory before it reaches my shortlist?
+    a: "I check company registration, the certificates you require, capacity and equipment for your part, and experience with export customers. [Confirm: do you visit every factory in person before shortlisting?]"
+  - q: Who is responsible for quality?
+    a: The factory, under your purchase agreement with it. I check documents before you see a factory and arrange samples or first articles for your approval before any order, so you judge the quality yourself.
+  - q: What are the minimum order quantities?
+    a: They depend on the factory and the product. Each quote states the factory's minimum order, so you can compare.
+  - q: What lead times should I expect?
+    a: Production lead time depends on the product and the factory's capacity, and each quote states it. Transport by road to Scandinavia is 4–5 days.
+  - q: What payment terms and Incoterms apply?
+    a: You agree them directly with the factory, and each quote states them. The landed cost I show you includes freight and customs to your site, so offers are comparable whatever the Incoterm.
   - q: Can we agree an NDA before I send drawings?
-    a: Yes. Tick the NDA option in the request form and we agree it before you share drawings.
-  - q: What about customs duty and VAT?
-    a: Goods that qualify as Serbian origin can enter without customs duty when they travel with valid proof of origin. Import VAT still applies. Both are part of the landed cost I show you.
-  - q: How quickly do you reply?
-    a: Within 1 working day.
+    a: Yes. Tick the NDA option in the request form and we agree it before you share drawings. Your drawings go only to factories that are asked to quote.
+  - q: What happens if something goes wrong after delivery?
+    a: I stay your contact after delivery. I take the issue up with the factory in its own language and follow it until it is resolved. Claims are handled under your purchase agreement with the factory.
 cta:
   label: Send a request for quote
   href: /en/contact/#buyer

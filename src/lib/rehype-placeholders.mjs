@@ -1,7 +1,7 @@
 // Wraps any text like [X years] or [Legal name] in <mark class="ph"> so
 // unfinished details stand out on the preview. Remove the brackets in the
 // Markdown/data files once the real value is known.
-const RE = /\[[^\]\n]{1,80}\]/g;
+const RE = /\[[^\]\n]{1,200}\]/g;
 
 function split(value) {
   const out = [];
