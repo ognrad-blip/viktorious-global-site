@@ -8,6 +8,8 @@ proofs:
     text: I am a Norwegian and Serbian citizen, native in both languages and fluent in English, with almost two years of B2B sales to Norwegian companies.
   - title: In person, in both countries
     text: I meet production partners and buyers face to face on your behalf, or travel with you and interpret both ways between Norwegian, Serbian and English.
+  - title: A wide network, used when it counts
+    text: My network in Norway and Serbia is wide and varied, and it is one of my biggest assets. When it helps, I am not afraid to use it to open doors for you.
   - title: Duty-free trade with proof of origin
     text: Industrial goods that qualify as Serbian origin enter Norway under the EFTA–Serbia Free Trade Agreement, and Sweden, Denmark and Finland under the EU–Serbia Stabilisation and Association Agreement, without customs duty when they travel with valid proof of origin.
     sources:

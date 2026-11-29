@@ -59,6 +59,8 @@ cta:
 
 I can visit factories on your behalf and report back, or travel with you to meet them and interpret both ways between Norwegian, Serbian and English. I can also meet you at your site in Scandinavia.
 
+My network in Serbia and Norway is wide and varied, and it is one of my biggest assets. I use it to find the right factory for your part, including ones that are hard to find online.
+
 ## What I source
 
 - Food-contact packaging and labels

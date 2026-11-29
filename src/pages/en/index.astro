@@ -41,7 +41,7 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
   <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="why">
     <p class="eyebrow"><span class="n">01</span>Why work with me</p>
     <h2 id="why" class="h-section mt-4 max-w-2xl">One person who knows both sides, in their own languages.</h2>
-    <ol class="mt-16 md:mt-20 grid gap-10 md:grid-cols-3 md:gap-12">
+    <ol class="mt-16 md:mt-20 grid gap-10 md:grid-cols-2 md:gap-12 lg:grid-cols-4 lg:gap-10">
       {d.proofs?.map((p, i) => (
         <li class="border-t-2 border-fjord pt-6">
           <span class="num text-sm font-semibold text-copper">{pad(i)}</span>

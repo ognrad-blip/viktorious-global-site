@@ -12,7 +12,7 @@ steps:
     text: Entry strategy and execution, including lead generation and building, moving and improving your sales pipeline. If you decide to pursue Scandinavia, we continue on a monthly retainer, plus a percentage of the sales revenue I bring in once that commission exceeds the retainer.
 items:
   - title: Lead generation
-    text: We agree which types of buyers and which countries to go after. I find the companies that fit, and the people in them who decide on purchasing.
+    text: We agree which types of buyers and which countries to go after. I find the companies that fit, and the people in them who decide on purchasing. My network is wide and varied, and one of my biggest assets. When it helps, I am not afraid to use it.
   - title: Pipeline generation
     text: I call and email those buyers in Norwegian or English, and turn real interest into conversations and requests for quotes.
   - title: Moving the pipeline
