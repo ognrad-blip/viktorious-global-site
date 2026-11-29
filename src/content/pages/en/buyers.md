@@ -4,10 +4,10 @@ description: Qualified Serbian production partners, checked documents, landed co
 heading: Qualified Serbian suppliers, with one contact who speaks your language.
 lead: You send me what you need. I find and check the factories, show you the landed cost and arrange samples. The factory sells and invoices you directly, and you pay me nothing.
 items:
-  - title: A shortlist of qualified production partners
-    text: Serbian factories that can make your part or product, chosen for capability, capacity and fit, not just price.
+  - title: A factory that fits your part
+    text: A Serbian factory that can make your part or product, or more than one where I have them, chosen for capability, capacity and fit, not just price. If none of the factories I work with fits, I tell you, or I look further.
   - title: Documents and certificates checked
-    text: I check company registration, the certificates you require and other paperwork before a factory reaches your shortlist.
+    text: I check company registration, the certificates you require and other paperwork before I introduce a factory to you.
   - title: Landed cost
     text: A price you can compare with your current supplier, including freight and customs to your site.
   - title: Samples before you commit
@@ -17,8 +17,8 @@ items:
 steps:
   - title: Request
     text: Send drawings, specifications and volumes. Tell me if you need an NDA first.
-  - title: Shortlist and checks
-    text: I find suitable factories and check their documents and certificates.
+  - title: Matching and checks
+    text: I match your request with a factory that fits and check its documents and certificates.
   - title: Quote with landed cost
     text: You get quotes with freight and customs included.
   - title: Samples and approval
@@ -28,13 +28,17 @@ steps:
 confidential: I work under strict NDA. How you work, your prices and your procedures stay between us and the parties involved in the deal. I never disclose them to anyone else without your permission, and I name you as a reference only if you say so.
 faq:
   - q: What does it cost me as a buyer?
-    a: Nothing. Buyers pay me nothing. My work is paid by the manufacturers I represent.
+    a: Nothing. My work is paid by the manufacturers I represent.
+  - q: If the factories pay you, whose side are you on?
+    a: I represent the factories, and I say so openly. That is why my work is free for you. It also means my income depends on those factories delivering. One bad introduction costs me both the buyer and the factory, so I only introduce factories I have visited and would put my name to. If none of them fits your part, I tell you, or I look further.
   - q: Who invoices, and who do I sign with?
     a: The factory. You sign your purchase agreement with the factory, it invoices you, and you pay it directly.
   - q: Why Serbia rather than Asia or Poland?
     a: Serbia is 4–5 days by road from Scandinavia and in the same time zone as Norway, Sweden and Denmark. Goods that qualify as Serbian origin can enter Norway, Sweden, Denmark and Finland without customs duty when they travel with valid proof of origin. You can visit a factory, or I can, without long-haul travel.
-  - q: How do you check a factory before it reaches my shortlist?
-    a: I visit every factory in person before I introduce it to a buyer. I check company registration, the certificates you require, capacity and equipment for your part, and experience with export customers. A factory that does not pass my screening never reaches your shortlist. My reputation depends on it.
+  - q: How do you check a factory before you introduce it?
+    a: I visit every factory in person before I introduce it to a buyer. I check company registration, the certificates you require, capacity and equipment for your part, and experience with export customers. A factory that does not pass my screening is never introduced to you. My reputation depends on it.
+  - q: Do I have to buy through you, or only from your factories?
+    a: No. I never ask a buyer for exclusivity. The landed cost I show you lets you compare the offer with your current supplier or anyone else, and the decision is yours.
   - q: Who is responsible for quality?
     a: The factory, under your purchase agreement with it. I check documents before you see a factory and arrange samples or first articles for your approval before any order, so you judge the quality yourself.
   - q: What are the minimum order quantities?
@@ -56,7 +60,7 @@ cta:
 
 ## Who pays
 
-**The factory sells and invoices directly. Buyers pay me nothing.** You sign your purchase agreement with the factory and pay the factory. My work is paid by the manufacturers I represent.
+**The factory sells and invoices directly. Buyers pay me nothing.** You sign your purchase agreement with the factory and pay the factory. My work is paid by the manufacturers I represent, and I say so openly. My income depends on them delivering, so I only introduce factories I have visited and would put my name to. You are free to compare every offer with your current supplier, and I never ask you for exclusivity.
 
 ## In person, in both countries
 

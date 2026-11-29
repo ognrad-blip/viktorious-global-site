@@ -30,7 +30,7 @@ categories:
     text: Buyouts and mergers in both directions. I act as intermediary and coordinator.
 items:
   - title: For buyers in Scandinavia
-    text: A shortlist of qualified Serbian production partners, documents and certificates checked, landed cost and samples. The factory sells and invoices you directly. Buyers pay me nothing.
+    text: Qualified Serbian production partners that fit your part, documents and certificates checked, landed cost and samples. The factory sells and invoices you directly. Buyers pay me nothing.
     href: /en/buyers/
   - title: For manufacturers in Serbia
     text: Market assessment, market research and market entry. A free first meeting, a market report built on real calls to buyers, then entry strategy and execution, with lead generation and a managed sales pipeline, only if you decide to go ahead.
