@@ -1,0 +1,41 @@
+---
+title: Teamet og slik jobber vi
+description: Menneskene bak Viktorious Global og reglene vi jobber etter. Én kontaktperson, fabrikker besøkt på stedet, ærlige beskjeder og streng konfidensialitet.
+heading: Et lite team, én kontaktperson.
+lead: Bak Viktorious Global står et lite team av folk jeg stoler på. Hver av oss gjør det vi er best på, og du forholder deg alltid til én person.
+members:
+  - name: Ognjen Radaković
+    initials: OR
+    role: Grunnlegger · strategi og din kontakt
+    text: Jeg leder strategien og handelen mellom Serbia og Skandinavia, besøker fabrikkene og møter innkjøperne. Jeg er din eneste kontaktperson, på norsk, serbisk eller engelsk.
+  - name: Milica Miljus
+    initials: MM
+    role: Kundeservice
+    text: Milica leder kundeservice og salgsdrift i Serbia, fra opplæring av teamet til kvaliteten i arbeidet hver dag.
+  - name: Srdjan [etternavn]
+    initials: S
+    role: IT og AI
+    text: Srdjan jobber sammen med meg med IT, leadgenerering og optimalisering av salgspipeline, og leder teamet av AI-produktledere og utviklere som bygger AI-produkter, drifter DevOps og integrerer løsningene med systemene deres.
+  - name: Norsktalende medarbeidere
+    initials: NO
+    role: Prospektering og booking
+    text: Medarbeidere og assistenter som snakker norsk, hjelper med prospektering og med å booke samtaler og møter. Jeg leder arbeidet deres.
+items:
+  - title: Én kontaktperson
+    text: Uansett hvem i teamet som gjør jobben, forholder du deg til meg, fra første møte til oppfølging etter levering.
+  - title: Besøkt på stedet
+    text: Jeg besøker hver fabrikk før jeg introduserer den for en innkjøper. En fabrikk som ikke består, kommer aldri på en kortliste.
+  - title: Ærlige beskjeder
+    text: Vi sier fra med en gang når det er nytt, enten det er godt eller dårlig.
+  - title: Arbeidet, ikke et løfte om resultater
+    text: Vi garanterer ikke resultater, fordi for mange faktorer kan slå begge veier. Vi lover at arbeidet blir gjort skikkelig.
+  - title: Åpent om hvem som betaler
+    text: Vi sier fra på forhånd hvem som betaler oss for hver jobb, så du alltid vet hvem vi jobber for.
+  - title: Konfidensielt
+    text: Vi jobber under streng taushetsplikt (NDA). Prisene, rutinene og planene dine blir mellom oss og partene i avtalen, og vi oppgir deg bare som referanse hvis du sier ja.
+cta:
+  label: Ta kontakt
+  href: /no/contact/
+---
+
+Reglene under gjelder for alle i teamet og for hvert oppdrag, enten det er handel, kundeservice, IT eller AI.

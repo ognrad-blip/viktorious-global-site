@@ -1,0 +1,41 @@
+---
+title: Team and how we work
+description: The people behind Viktorious Global and the rules we work by. One contact, factories seen in person, honest news, strict confidentiality.
+heading: A small team, one contact.
+lead: Behind Viktorious Global is a small team of people I trust. Each of us does what we do best, and you always deal with one person.
+members:
+  - name: Ognjen Radaković
+    initials: OR
+    role: Founder · strategy and your contact
+    text: I lead the strategy and the trade work between Serbia and Scandinavia, visit the factories and meet the buyers. I stay your one contact, in Norwegian, Serbian or English.
+  - name: Milica Miljus
+    initials: MM
+    role: Customer service
+    text: Milica runs our customer service and sales operations in Serbia, from training the team to the quality of the work every day.
+  - name: Srdjan [surname]
+    initials: S
+    role: IT and AI
+    text: Srdjan works with me on IT, lead generation and pipeline optimisation, and leads the team of AI product managers and developers that builds AI products, runs DevOps and integrates them with your systems.
+  - name: Norwegian-speaking co-workers
+    initials: NO
+    role: Prospecting and booking
+    text: Co-workers and assistants who speak Norwegian help with prospecting and with booking calls and meetings. I run their work.
+items:
+  - title: One contact
+    text: Whoever on the team does the work, you deal with me, from the first meeting to follow-up after delivery.
+  - title: Seen in person
+    text: I visit every factory before I introduce it to a buyer. A factory that does not pass never reaches a shortlist.
+  - title: Straight news
+    text: We tell you straight away when there is news, good or bad.
+  - title: The work, not a promise of results
+    text: We do not guarantee outcomes, because too many factors can go either way. We promise the work, done properly.
+  - title: Open about who pays
+    text: We say up front who pays us for each piece of work, so you always know whose side we are on.
+  - title: Confidential
+    text: We work under strict NDA. Your prices, procedures and plans stay between us and the parties in the deal, and we name you as a reference only if you allow it.
+cta:
+  label: Get in touch
+  href: /en/contact/
+---
+
+The rules below apply to everyone on the team and to every piece of work, whether it is trade, customer service, IT or AI.
