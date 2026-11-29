@@ -3,6 +3,8 @@ import { getEntry, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import { rich } from '../../lib/text';
+import { Image } from 'astro:assets';
+import photo from '../../assets/photos/ognjen-window.jpg';
 
 const page = (await getEntry('pages', 'en/manufacturers'))!;
 const d = page.data;
@@ -33,7 +35,13 @@ const cta = d.cta;
     </ol>
   </section>
 
-  <div class="prose-vg mx-auto max-w-3xl px-4 py-6 sm:px-6"><Content /></div>
+  <div class="mx-auto grid max-w-6xl gap-10 px-4 py-6 sm:px-6 md:grid-cols-[2fr_1fr]">
+    <div class="prose-vg"><Content /></div>
+    <figure class="md:pt-12">
+      <Image src={photo} alt="Ognjen in a meeting" widths={[360, 560]} sizes="(min-width: 768px) 30vw, 90vw" format="webp" quality={75} class="w-full rounded-lg object-cover" />
+      <figcaption class="mt-2 text-sm text-muted">Ognjen, your contact in Serbia and Scandinavia.</figcaption>
+    </figure>
+  </div>
 
   {cta && (
     <div class="mx-auto max-w-3xl px-4 sm:px-6">

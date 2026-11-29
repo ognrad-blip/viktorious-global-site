@@ -2,7 +2,8 @@
 import { getEntry, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import MapLine from '../../components/MapLine.astro';
-import PhotoSlot from '../../components/PhotoSlot.astro';
+import { Image } from 'astro:assets';
+import portrait from '../../assets/photos/ognjen-office.jpg';
 import { rich } from '../../lib/text';
 
 const page = (await getEntry('pages', 'en/home'))!;
@@ -20,7 +21,7 @@ const { Content } = await render(page);
           <a href="/en/manufacturers/" class="btn btn-copper">I manufacture in Serbia</a>
         </div>
       </div>
-      <PhotoSlot label="Ognjen at a production site" class="hidden md:flex" />
+      <Image src={portrait} alt="Ognjen, founder of Viktorious Global" widths={[360, 560, 800]} sizes="(min-width: 768px) 40vw, 90vw" format="webp" quality={78} loading="eager" fetchpriority="high" class="mx-auto aspect-square w-full max-w-xs rounded-lg object-cover object-top md:max-w-none" />
     </div>
   </section>
 

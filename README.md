@@ -14,7 +14,7 @@ Website for Viktorious Global. Astro (static) + TypeScript + Tailwind, hosted on
 npm install
 npm run dev          # local preview at http://localhost:4321
 npm run build        # static site in dist/
-npm run check:rules  # checks hard rules (banned names, "Nordic", prices) and page weight
+npm run check:rules  # checks hard rules (banned names, wrong region words, prices) and page weight
 ```
 
 ## Status
