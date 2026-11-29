@@ -31,11 +31,13 @@ options:
     text: When I approach you with a Serbian factory I represent, you pay me nothing. The factory pays me, and I tell you that openly from the start.
   - title: You ask me to find suppliers
     tag: Paid supplier assessment
-    text: "After a free first meeting, you give me all your criteria, needs and specifications, and I work for you. I reach out across the market, check the suppliers and give you an honest view of the best choices, and we go through them together. I never disqualify a supplier on personal preference, only against your criteria. If a supplier I also represent is among the options, I tell you openly. The price is fixed and agreed up front."
+    text: "It starts with a free first meeting. If, from my knowledge and experience, there are no good options in Serbia that could replace your current supplier, I tell you there and then, so you do not pay for an assessment that will not help you. If there are, you give me all your criteria, needs and specifications, and I work for you. I reach out across the market, check the suppliers and give you an honest view of the best choices, and we go through them together. I never disqualify a supplier on personal preference, only against your criteria. If a supplier I also represent is among the options, I tell you openly. The price is fixed and agreed up front."
 confidential: I work under strict NDA. How you work, your prices and your procedures stay between us and the parties involved in the deal. I never disclose them to anyone else without your permission, and I name you as a reference only if you say so.
 faq:
   - q: What does it cost me as a buyer?
     a: Nothing when I bring you a factory I represent. When you ask me to find suppliers for you, it is a paid supplier assessment at a fixed price we agree up front, after a free first meeting.
+  - q: What if there is nothing better than my current supplier?
+    a: Then I tell you in the first meeting, honestly and from my knowledge and experience, before you pay for anything. I would rather lose an assignment than sell you an assessment that will not help you.
   - q: Whose side are you on?
     a: "It depends on who asked. When I bring you a factory I represent, the factory pays me and I tell you so openly. When you ask me to find suppliers, you pay me and I work for you. I reach out across the market and judge every supplier against your criteria. I never disqualify a supplier on personal preference, only against your criteria. If a supplier I also represent is among the options, I tell you openly. Either way, I only introduce factories I have visited and would put my name to, because one bad introduction costs me both the buyer and the factory."
   - q: Who invoices, and who do I sign with?
