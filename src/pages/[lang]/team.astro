@@ -37,6 +37,11 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
           <h3 class="mt-6 text-xl font-semibold tracking-tight text-fjord">{m.name}</h3>
           <p class="eyebrow mt-1">{m.role}</p>
           <p class="mt-4 leading-relaxed text-muted" set:html={rich(m.text)} />
+          {m.links && (
+            <p class="mt-5 flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium">
+              {m.links.map((l) => <a href={l.href} class="text-fjord underline decoration-line underline-offset-4 hover:decoration-fjord" rel="noopener">{l.label} ↗</a>)}
+            </p>
+          )}
         </li>
       ))}
     </ul>
