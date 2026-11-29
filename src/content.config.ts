@@ -1,0 +1,25 @@
+import { defineCollection, z } from 'astro:content';
+import { glob } from 'astro/loaders';
+
+// Each page's text lives in src/content/pages/<lang>/<page>.md.
+// Frontmatter holds short structured text (headlines, tiles, steps);
+// the Markdown body holds the longer prose.
+const item = z.object({ title: z.string(), text: z.string(), href: z.string().optional() });
+
+const pages = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    heading: z.string(),
+    lead: z.string().optional(),
+    items: z.array(item).optional(),
+    proofs: z.array(item.extend({ sources: z.array(z.object({ label: z.string(), href: z.string() })).optional() })).optional(),
+    categories: z.array(item).optional(),
+    steps: z.array(item).optional(),
+    cta: z.object({ label: z.string(), href: z.string(), note: z.string().optional() }).optional(),
+    status: z.string().optional(),
+  }),
+});
+
+export const collections = { pages };

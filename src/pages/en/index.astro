@@ -1,0 +1,77 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import MapLine from '../../components/MapLine.astro';
+import PhotoSlot from '../../components/PhotoSlot.astro';
+import { rich } from '../../lib/text';
+
+const page = (await getEntry('pages', 'en/home'))!;
+const d = page.data;
+const { Content } = await render(page);
+---
+<Base title={d.title} description={d.description}>
+  <section class="border-b border-line">
+    <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_1fr] md:py-20">
+      <div>
+        <h1 class="text-4xl font-semibold leading-tight tracking-tight text-fjord sm:text-5xl">{d.heading}</h1>
+        <p class="mt-5 max-w-xl text-xl leading-relaxed text-muted">{d.lead}</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="/en/buyers/" class="btn btn-copper">I buy in Scandinavia</a>
+          <a href="/en/manufacturers/" class="btn btn-copper">I manufacture in Serbia</a>
+        </div>
+      </div>
+      <PhotoSlot label="Ognjen at a production site" class="hidden md:flex" />
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6" aria-labelledby="why">
+    <h2 id="why" class="sr-only">Why work with me</h2>
+    <ul class="grid gap-5 md:grid-cols-3">
+      {d.proofs?.map((p) => (
+        <li class="rounded-lg border border-line bg-white p-6">
+          <h3 class="text-lg font-semibold text-fjord">{p.title}</h3>
+          <p class="mt-2 leading-relaxed text-muted" set:html={rich(p.text)} />
+          {p.sources && (
+            <p class="mt-3 text-xs text-muted">Sources: {p.sources.map((s, i) => (
+              <>{i > 0 && ', '}<a href={s.href} class="underline underline-offset-2 hover:text-fjord" rel="noopener">{s.label}</a></>
+            ))}</p>
+          )}
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="border-y border-line bg-white" aria-labelledby="areas">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <h2 id="areas" class="text-2xl font-semibold tracking-tight text-fjord">What I work with</h2>
+      <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        {d.categories?.map((c) => (
+          <li class="rounded-lg border border-line bg-paper p-5">
+            <h3 class="font-semibold text-fjord">{c.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted" set:html={rich(c.text)} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 md:grid-cols-2" aria-labelledby="road">
+    <div>
+      <h2 id="road" class="text-2xl font-semibold tracking-tight text-fjord">Serbia to Scandinavia: 4–5 days by road</h2>
+      <p class="mt-4 leading-relaxed text-muted">From Serbian factories to Oslo, Gothenburg, Copenhagen and Helsinki by truck.</p>
+    </div>
+    <div class="mx-auto w-full max-w-sm"><MapLine /></div>
+  </section>
+
+  <section class="border-t border-line">
+    <div class="prose-vg mx-auto max-w-3xl px-4 py-6 sm:px-6"><Content /></div>
+  </section>
+
+  <section class="mx-auto mt-8 max-w-6xl px-4 pb-6 sm:px-6">
+    <div class="rounded-lg bg-fjord px-6 py-10 text-white sm:px-10">
+      <h2 class="text-2xl font-semibold">Start with a conversation.</h2>
+      <p class="mt-2 max-w-xl text-fjord-100">Buyers send a request for quote. Manufacturers book a free first meeting. I reply within 1 working day.</p>
+      <a href="/en/contact/" class="btn btn-copper mt-6">Contact me</a>
+    </div>
+  </section>
+</Base>

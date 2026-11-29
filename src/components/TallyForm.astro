@@ -1,0 +1,24 @@
+---
+// Embeds a Tally form once its ID is set in src/data/site.ts. Until then it
+// shows the fields the form will have, so the page layout is final.
+interface Props { formId: string; title: string; fields: string[] }
+const { formId, title, fields } = Astro.props;
+---
+{formId ? (
+  <iframe
+    src={`https://tally.so/embed/${formId}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1`}
+    loading="lazy"
+    width="100%"
+    height="900"
+    title={title}
+    class="w-full border-0"
+  ></iframe>
+) : (
+  <div class="rounded-lg border-2 border-dashed border-line bg-white p-5">
+    <p class="text-sm font-semibold text-fjord"><mark class="ph">[Tally form not connected yet]</mark></p>
+    <p class="mt-2 text-sm text-muted">This form will ask for:</p>
+    <ul class="mt-2 list-disc space-y-1 pl-5 text-sm">
+      {fields.map((f) => <li>{f}</li>)}
+    </ul>
+  </div>
+)}

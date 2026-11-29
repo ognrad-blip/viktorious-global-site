@@ -1,0 +1,37 @@
+---
+title: Viktorious Global
+description: Serbian manufacturing for Scandinavian industry. One Norwegian-speaking contact, from first drawing to delivery.
+heading: Serbian manufacturing for Scandinavian industry.
+lead: One Norwegian-speaking contact, from first drawing to delivery.
+proofs:
+  - title: Native in Norwegian and Serbian
+    text: I am a Norwegian and Serbian citizen, native in both languages and fluent in English, with [X] years selling to Norwegian industry.
+  - title: In person, in both countries
+    text: I meet production partners and buyers face to face on your behalf, or travel with you and interpret both ways between Norwegian, Serbian and English.
+  - title: Duty-free trade with proof of origin
+    text: Industrial goods that qualify as Serbian origin enter Norway under the EFTA–Serbia Free Trade Agreement, and Sweden, Denmark and Finland under the EU–Serbia Stabilisation and Association Agreement, without customs duty when they travel with valid proof of origin.
+    sources:
+      - label: EFTA–Serbia FTA
+        href: https://www.efta.int/trade-relations/free-trade-network/serbia
+      - label: EU–Serbia SAA
+        href: https://europa.rs/serbia-and-the-eu/key-documents/stabilisation-and-association-agreement/?lang=en
+categories:
+  - title: Food-contact packaging and labels
+    text: Packaging, films and labels from Serbian producers that work to food-contact requirements.
+  - title: Metal fabrication and machining
+    text: Sheet metal, welded assemblies and machined parts made to your drawings.
+  - title: Cable harnesses and electrical assembly
+    text: Harnesses, cable assemblies and electrical sub-assemblies built to your specification.
+  - title: Scandinavian and EU products into Serbia
+    text: The other direction. I help Scandinavian and EU companies find buyers and partners in Serbia.
+  - title: Mergers and acquisitions
+    text: Buyouts and mergers in both directions. I act as intermediary and coordinator.
+---
+
+## Both directions
+
+I connect Serbian manufacturers with buyers in Scandinavia, and Scandinavian and EU companies with Serbia. Whichever side you are on, you deal with one person who speaks your language and knows both markets.
+
+## Mergers and buyouts
+
+For companies that want to buy, sell or merge across the corridor, I act as intermediary and coordinator. I find and approach the other side, gather the paperwork, and hire and coordinate lawyers and other professionals on your behalf.

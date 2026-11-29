@@ -1,0 +1,37 @@
+---
+// Schematic route map, not to scale. Equirectangular projection of real
+// coordinates, so the relative directions are right. No base map is loaded.
+const W = 360, H = 300;
+const lon0 = 6, lon1 = 30, lat0 = 42, lat1 = 63;
+const x = (lon: number) => ((lon - lon0) / (lon1 - lon0)) * W;
+const y = (lat: number) => ((lat1 - lat) / (lat1 - lat0)) * H;
+const origin = { name: 'Serbia', lon: 20.46, lat: 44.82 };
+const cities = [
+  { name: 'Oslo', lon: 10.75, lat: 59.91, dx: -8, anchor: 'end' },
+  { name: 'Gothenburg', lon: 11.97, lat: 57.71, dx: -8, anchor: 'end' },
+  { name: 'Copenhagen', lon: 12.57, lat: 55.68, dx: -8, anchor: 'end' },
+  { name: 'Helsinki', lon: 24.94, lat: 60.17, dx: 8, anchor: 'start' },
+];
+const ox = x(origin.lon), oy = y(origin.lat);
+---
+<figure class="w-full">
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="map-title map-desc" class="h-auto w-full">
+    <title id="map-title">Road routes from Serbia to Scandinavia</title>
+    <desc id="map-desc">Lines from Serbia to Oslo, Gothenburg, Copenhagen and Helsinki. About 4 to 5 days by road.</desc>
+    {cities.map((c) => {
+      const cx = x(c.lon), cy = y(c.lat);
+      const mx = (ox + cx) / 2 + (c.anchor === 'end' ? -18 : 18), my = (oy + cy) / 2;
+      return (
+        <g>
+          <path d={`M${ox},${oy} Q${mx},${my} ${cx},${cy}`} fill="none" stroke="#1F3A5F" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7" />
+          <circle cx={cx} cy={cy} r="4.5" fill="#1F3A5F" />
+          <text x={cx + c.dx} y={cy + 4} text-anchor={c.anchor} font-size="12" font-weight="600" fill="#1F3A5F">{c.name}</text>
+        </g>
+      );
+    })}
+    <circle cx={ox} cy={oy} r="9" fill="none" stroke="#1F3A5F" stroke-width="1.5" />
+    <circle cx={ox} cy={oy} r="5" fill="#1F3A5F" />
+    <text x={ox + 14} y={oy + 4} font-size="13" font-weight="700" fill="#1F3A5F">Serbia</text>
+  </svg>
+  <figcaption class="mt-2 text-sm text-muted">Schematic, not to scale.</figcaption>
+</figure>

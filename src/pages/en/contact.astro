@@ -1,0 +1,64 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import TallyForm from '../../components/TallyForm.astro';
+import { company, forms } from '../../data/site';
+import { rich } from '../../lib/text';
+
+const page = (await getEntry('pages', 'en/contact'))!;
+const d = page.data;
+
+const buyerFields = [
+  'Name, company, role, country',
+  'Email and phone',
+  'What you need: part or product, material, volumes, target delivery',
+  'File upload: drawings, specifications (PDF, STEP, DWG and similar)',
+  'Do you need an NDA before sharing drawings? Yes / No',
+  'Consent: my request may be shared with suitable factories so they can quote',
+];
+const makerFields = [
+  'Name, company, role',
+  'PIB',
+  'Email and phone',
+  'Products you make',
+  'Certificates you hold (e.g. ISO, food-contact)',
+  'Target market you have in mind',
+];
+---
+<Base title={d.title} description={d.description}>
+  <PageHead heading={d.heading} lead={d.lead} />
+
+  <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-2">
+    <section id="buyer" class="scroll-mt-6 rounded-lg border border-line bg-white p-6" aria-labelledby="buyer-h">
+      <p class="text-sm font-semibold uppercase tracking-wider text-muted">I buy in Scandinavia</p>
+      <h2 id="buyer-h" class="mt-1 text-xl font-semibold text-fjord">Request for quote</h2>
+      <p class="mt-2 text-sm text-muted">Free for buyers. The factory sells and invoices you directly.</p>
+      <div class="mt-5"><TallyForm formId={forms.buyerRfq} title="Buyer request for quote" fields={buyerFields} /></div>
+    </section>
+
+    <section id="manufacturer" class="scroll-mt-6 rounded-lg border border-line bg-white p-6" aria-labelledby="maker-h">
+      <p class="text-sm font-semibold uppercase tracking-wider text-muted">I manufacture in Serbia</p>
+      <h2 id="maker-h" class="mt-1 text-xl font-semibold text-fjord">Book a free first meeting</h2>
+      <p class="mt-2 text-sm text-muted" lang="sr">Zakažite besplatan prvi sastanak.</p>
+      <div class="mt-5"><TallyForm formId={forms.manufacturer} title="Manufacturer enquiry" fields={makerFields} /></div>
+    </section>
+  </div>
+
+  <section class="mx-auto max-w-6xl px-4 sm:px-6" aria-labelledby="direct">
+    <h2 id="direct" class="text-xl font-semibold text-fjord">Or contact me directly</h2>
+    <dl class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="rounded-lg border border-line bg-white p-5"><dt class="text-sm text-muted">Email</dt><dd class="mt-1 font-medium" set:html={rich(company.email)} /></div>
+      <div class="rounded-lg border border-line bg-white p-5"><dt class="text-sm text-muted">Norway</dt><dd class="mt-1 font-medium" set:html={rich(company.phoneNo)} /></div>
+      <div class="rounded-lg border border-line bg-white p-5"><dt class="text-sm text-muted">Serbia</dt><dd class="mt-1 font-medium" set:html={rich(company.phoneRs)} /></div>
+      <div class="rounded-lg border border-line bg-white p-5"><dt class="text-sm text-muted">Book a call</dt>
+        <dd class="mt-1 font-medium">
+          {company.calendarUrl
+            ? <a class="text-fjord underline" href={company.calendarUrl} rel="noopener">Pick a time in my calendar</a>
+            : <mark class="ph">[calendar link]</mark>}
+        </dd>
+      </div>
+    </dl>
+    <p class="mt-6 text-sm text-muted">I reply within 1 working day. How I handle what you send: <a class="underline" href="/en/privacy/">privacy notice</a>.</p>
+  </section>
+</Base>

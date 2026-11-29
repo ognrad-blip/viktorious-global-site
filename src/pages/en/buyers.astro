@@ -1,0 +1,41 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Steps from '../../components/Steps.astro';
+import { rich } from '../../lib/text';
+
+const page = (await getEntry('pages', 'en/buyers'))!;
+const d = page.data;
+const { Content } = await render(page);
+---
+<Base title={d.title} description={d.description}>
+  <PageHead eyebrow="For Scandinavian buyers" heading={d.heading} lead={d.lead}>
+    {d.cta && <a href={d.cta.href} class="btn btn-copper mt-8">{d.cta.label}</a>}
+  </PageHead>
+
+  <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6" aria-labelledby="get">
+    <h2 id="get" class="text-2xl font-semibold tracking-tight text-fjord">What you get</h2>
+    <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {d.items?.map((i) => (
+        <li class="rounded-lg border border-line bg-white p-6">
+          <h3 class="font-semibold text-fjord">{i.title}</h3>
+          <p class="mt-2 leading-relaxed text-muted" set:html={rich(i.text)} />
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="border-y border-line bg-white" aria-labelledby="how">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <h2 id="how" class="text-2xl font-semibold tracking-tight text-fjord">How it works</h2>
+      <div class="mt-8"><Steps steps={d.steps ?? []} /></div>
+    </div>
+  </section>
+
+  <div class="prose-vg mx-auto max-w-3xl px-4 py-6 sm:px-6"><Content /></div>
+
+  {d.cta && (
+    <div class="mx-auto max-w-3xl px-4 sm:px-6"><a href={d.cta.href} class="btn btn-copper">{d.cta.label}</a></div>
+  )}
+</Base>

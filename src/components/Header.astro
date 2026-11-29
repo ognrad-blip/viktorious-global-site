@@ -1,0 +1,38 @@
+---
+import { nav } from '../data/site';
+const path = Astro.url.pathname;
+---
+<header class="border-b border-line bg-paper/95">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
+    <a href="/en/" class="flex items-baseline gap-1 text-fjord" aria-label="Viktorious Global, home">
+      <span class="text-lg font-bold tracking-tight">Viktorious</span>
+      <span class="text-lg font-light tracking-tight">Global</span>
+    </a>
+    <div class="flex items-center gap-4">
+      <nav aria-label="Language" class="text-sm font-medium text-muted">
+        <a href="/en/" lang="en" aria-current="true" class="text-fjord">EN</a>
+        <span aria-hidden="true"> / </span>
+        <span lang="no" title="Norwegian version coming soon" class="opacity-50">NO</span>
+        <span aria-hidden="true"> / </span>
+        <span lang="sr" title="Serbian version coming soon" class="opacity-50">SR</span>
+      </nav>
+      <details class="relative md:hidden">
+        <summary class="cursor-pointer list-none rounded-md border border-line px-3 py-1.5 text-sm font-medium text-fjord">Menu</summary>
+        <ul class="absolute right-0 z-20 mt-2 w-56 rounded-md border border-line bg-white p-2 shadow-sm">
+          {nav.map((n) => (
+            <li><a href={n.href} class="block rounded px-3 py-2 text-ink hover:bg-paper" aria-current={path === n.href ? 'page' : undefined}>{n.label}</a></li>
+          ))}
+        </ul>
+      </details>
+    </div>
+  </div>
+  <nav aria-label="Main" class="mx-auto hidden max-w-6xl px-6 pb-3 md:block">
+    <ul class="flex gap-6 text-sm font-medium">
+      {nav.map((n) => (
+        <li>
+          <a href={n.href} class:list={['hover:text-fjord', path === n.href ? 'text-fjord underline underline-offset-8 decoration-2' : 'text-muted']} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+</header>
