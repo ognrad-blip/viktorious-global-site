@@ -15,7 +15,7 @@ members:
   - name: Milica Miljus
     initials: MM
     role: Spesialist i kundeservice og kunderelasjoner
-    text: Milica leder kundeservice og salgsdrift i Serbia, fra opplæring av teamet til kvaliteten i arbeidet hver dag.
+    text: Milica leder kundeservice og salgsdrift i Serbia. Hun jobber med kundeservice på norsk og engelsk, leder team, og har bakgrunn fra annotering og transkribering av norsk lyd og som lærer i norsk og engelsk.
     links:
       - label: LinkedIn
         href: https://www.linkedin.com/in/milica-miljus-17111994mc/

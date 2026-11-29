@@ -15,7 +15,7 @@ members:
   - name: Milica Miljus
     initials: MM
     role: Specijalista za korisničku podršku i odnose sa klijentima
-    text: Milica vodi korisničku podršku i prodajne operacije u Srbiji, od obuke tima do kvaliteta svakodnevnog rada.
+    text: Milica vodi korisničku podršku i prodajne operacije u Srbiji. Radi u korisničkoj podršci na norveškom i engleskom, vodi timove, a iskustvo ima i u anotaciji i transkripciji norveškog audio sadržaja i kao predavač norveškog i engleskog jezika.
     links:
       - label: LinkedIn
         href: https://www.linkedin.com/in/milica-miljus-17111994mc/

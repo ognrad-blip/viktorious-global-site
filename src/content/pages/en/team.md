@@ -15,7 +15,7 @@ members:
   - name: Milica Miljus
     initials: MM
     role: Customer service and customer relations specialist
-    text: Milica runs our customer service and sales operations in Serbia, from training the team to the quality of the work every day.
+    text: Milica runs our customer service and sales operations in Serbia. She works in customer care in Norwegian and English, leads teams, and has a background in Norwegian audio annotation and transcription and as a Norwegian and English tutor.
     links:
       - label: LinkedIn
         href: https://www.linkedin.com/in/milica-miljus-17111994mc/
