@@ -86,7 +86,7 @@ const en = {
     ctaText: 'Buyers send a request for quote. Manufacturers book a free first meeting. I reply within 1 working day.',
     ctaBtn: 'Contact me',
     moreEyebrow: 'Also',
-    moreHeading: 'Two more services, same one contact.',
+    moreHeading: 'Three more services, same one contact.',
     moreNote: 'Beyond trade between Serbia and Scandinavia.',
   },
   services: {
@@ -242,7 +242,7 @@ const no: Ui = {
     ctaText: 'Innkjøpere sender en tilbudsforespørsel. Produsenter booker et gratis første møte. Jeg svarer innen 1 virkedag.',
     ctaBtn: 'Kontakt meg',
     moreEyebrow: 'I tillegg',
-    moreHeading: 'To tjenester til, samme kontaktperson.',
+    moreHeading: 'Tre tjenester til, samme kontaktperson.',
     moreNote: 'I tillegg til handelen mellom Serbia og Skandinavia.',
   },
   services: {
@@ -396,7 +396,7 @@ const sr: Ui = {
     ctaText: 'Kupci šalju upit za ponudu. Proizvođači zakazuju besplatan prvi sastanak. Odgovaram u roku od 1 radnog dana.',
     ctaBtn: 'Kontaktirajte me',
     moreEyebrow: 'Takođe',
-    moreHeading: 'Još dve usluge, ista kontakt osoba.',
+    moreHeading: 'Još tri usluge, ista kontakt osoba.',
     moreNote: 'Pored trgovine između Srbije i Skandinavije.',
   },
   services: {

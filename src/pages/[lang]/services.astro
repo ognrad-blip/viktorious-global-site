@@ -14,7 +14,7 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
 ---
 <Base title={d.title} description={d.description}>
   <PageHead dark eyebrow={ui.eyebrow} heading={d.heading} lead={d.lead}>
-    <ul class="mt-10 flex flex-col gap-3 sm:flex-row">
+    <ul class="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
       {d.services?.map((s) => (
         <li><a href={`#${s.id}`} class="btn btn-ghost-light">{s.tag} <span class="arr" aria-hidden="true">↓</span></a></li>
       ))}
