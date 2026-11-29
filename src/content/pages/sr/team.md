@@ -21,8 +21,8 @@ members:
         href: https://www.linkedin.com/in/milica-miljus-17111994mc/
   - name: Srđan Mijušković
     initials: SM
-    role: IT i AI
-    text: Srđan sa mnom radi na IT-u, generisanju potencijalnih kupaca i optimizaciji prodajnog toka, i vodi tim AI produkt menadžera i programera koji razvija AI proizvode, vodi DevOps i integriše rešenja sa vašim sistemima.
+    role: IT i AI · tehnički produkt menadžer za AI sisteme
+    text: Srđan je tehnički produkt menadžer za AI sisteme. AI proizvode razvija od 2021. godine, oformio je i vodio AI tim od devet ljudi i radio na proizvodima sa više od 5 miliona korisnika mesečno. Pre AI-ja je vodio sopstveni posao, pa polazi od poslovnog problema, a ne od tehnologije. Sa mnom radi na IT-u, generisanju potencijalnih kupaca i optimizaciji prodajnog toka, a njegov tim razvija AI proizvode, vodi DevOps i integriše rešenja sa vašim sistemima.
     links:
       - label: LinkedIn
         href: https://www.linkedin.com/in/srdjanmijuskovic/

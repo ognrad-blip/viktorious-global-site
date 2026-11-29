@@ -21,8 +21,8 @@ members:
         href: https://www.linkedin.com/in/milica-miljus-17111994mc/
   - name: Srdjan Mijušković
     initials: SM
-    role: IT og AI
-    text: Srdjan jobber sammen med meg med IT, leadgenerering og optimalisering av salgspipeline, og leder teamet av AI-produktledere og utviklere som bygger AI-produkter, drifter DevOps og integrerer løsningene med systemene deres.
+    role: IT og AI · teknisk produktleder for AI-systemer
+    text: Srdjan er teknisk produktleder for AI-systemer. Han har bygget AI-produkter siden 2021, bygget opp og ledet et AI-team på ni personer, og jobbet med produkter med mer enn 5 millioner brukere i måneden. Han drev egen bedrift før AI, så han starter med forretningsproblemet, ikke teknologien. Sammen med meg jobber han med IT, leadgenerering og optimalisering av salgspipeline, og teamet hans bygger AI-produkter, drifter DevOps og integrerer løsningene med systemene deres.
     links:
       - label: LinkedIn
         href: https://www.linkedin.com/in/srdjanmijuskovic/
