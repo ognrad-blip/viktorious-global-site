@@ -6,6 +6,7 @@ import PageHead from '../../components/PageHead.astro';
 import photo from '../../assets/photos/ognjen-window.jpg';
 import { rich } from '../../lib/text';
 import Faq from '../../components/Faq.astro';
+import Steps from '../../components/Steps.astro';
 
 const page = (await getEntry('pages', 'en/manufacturers'))!;
 const d = page.data;
@@ -58,9 +59,20 @@ const cta = d.cta;
     </section>
   )}
 
+  {d.items && (
+    <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="sell">
+      <p class="eyebrow"><span class="n">03</span>How I sell for you</p>
+      <h2 id="sell" class="h-section mt-4 max-w-2xl">Once you decide to go ahead.</h2>
+      <div class="mt-16 md:mt-20"><Steps steps={d.items} /></div>
+      {d.cadence && (
+        <p class="mt-14 max-w-3xl border-l-2 border-copper pl-5 text-lg leading-relaxed text-fjord">{d.cadence}</p>
+      )}
+    </section>
+  )}
+
   {d.compare && (
-    <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="compare">
-      <p class="eyebrow"><span class="n">03</span>Compare</p>
+    <section class="border-y border-line bg-white" aria-labelledby="compare"><div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
+      <p class="eyebrow"><span class="n">04</span>Compare</p>
       <h2 id="compare" class="h-section mt-4 max-w-3xl">{d.compare.heading}</h2>
       {d.compare.intro && <p class="mt-4 max-w-xl text-muted">{d.compare.intro}</p>}
       <div class="mt-12 overflow-hidden border-t-2 border-fjord">
@@ -76,17 +88,17 @@ const cta = d.cta;
               <p class="text-xs font-semibold uppercase tracking-wider text-muted md:hidden">{d.compare!.columns[0]}</p>
               <p class="mt-1 leading-relaxed text-muted md:mt-0">{r.hire}</p>
             </div>
-            <div class="mb-4 bg-white p-4 md:mb-0 md:bg-fjord-100/50 md:px-6 md:py-5">
+            <div class="mb-4 bg-paper p-4 md:mb-0 md:bg-fjord-100/50 md:px-6 md:py-5">
               <p class="text-xs font-semibold uppercase tracking-wider text-fjord md:hidden">{d.compare!.columns[1]}</p>
               <p class="mt-1 leading-relaxed text-ink md:mt-0">{r.me}</p>
             </div>
           </div>
         ))}
       </div>
-    </section>
+    </div></section>
   )}
 
-  <section class="border-t border-line bg-white">
+  <section>
     <div class="mx-auto grid max-w-7xl gap-14 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40">
       <figure class="md:col-span-4">
         <div class="md:sticky md:top-24">
@@ -98,7 +110,7 @@ const cta = d.cta;
     </div>
   </section>
 
-  {d.faq && <Faq items={d.faq} n="04" />}
+  {d.faq && <div class="border-t border-line bg-white"><Faq items={d.faq} n="05" /></div>}
 
   {cta && (
     <div class="mx-auto max-w-7xl px-4 sm:px-8">

@@ -10,6 +10,18 @@ steps:
     text: A paid report on the target market you suggest. I spend 10 days on discovery, including calling potential buyers to test real interest. In a second meeting I present the report, with potential buyers, landed cost (freight and customs), competitors and the likelihood of success.
   - title: Sales representation, only if you want to go ahead
     text: If you decide to pursue Scandinavia, we continue on a monthly retainer, plus a percentage of the sales revenue I bring in once that commission exceeds the retainer.
+items:
+  - title: Target list
+    text: We agree together which types of buyers and which countries to go after.
+  - title: Outreach
+    text: I call and email potential buyers, in Norwegian or English.
+  - title: Meetings
+    text: I visit buyers in Scandinavia, with you there or on your behalf.
+  - title: Quotes and samples
+    text: Quotes with landed cost, the documents buyers ask for, and samples for their approval.
+  - title: Orders and follow-up
+    text: You invoice the buyer directly. I stay the buyer's contact after delivery.
+cadence: You get a short update by email every week, and a monthly report on contacts, meetings and quotes.
 timeline:
   - when: Start
     title: Free first meeting
@@ -21,8 +33,8 @@ timeline:
     title: Report meeting
     text: I present the report in a second meeting, with potential buyers, landed cost (freight and customs), competitors and the likelihood of success.
   - when: Every month, if you continue
-    title: Sales work and a monthly update
-    text: I work the market on your behalf and send you a monthly update on contacts, meetings, quotes and orders.
+    title: Sales work, with weekly and monthly updates
+    text: I sell on your behalf, step by step as shown below, and keep you updated every week and every month.
 compare:
   heading: Working with me, or hiring your own export salesperson
   intro: Both can work. This is how they differ.
@@ -77,14 +89,9 @@ cta:
 
 Scandinavian buyers are careful and loyal to suppliers that deliver. A report built on real conversations with potential buyers tells you whether there is demand for your product, at what landed cost, and against which competitors, before you commit to a sales effort.
 
-## What I do for you in Scandinavia
+## Buyers pay me nothing
 
-- Find and contact potential buyers, in their language
-- Meet buyers in person on your behalf, or bring you to them and interpret
-- Prepare quotes with landed cost to the buyer's site
-- Follow up on samples, approvals, orders and deliveries
-
-You sell and invoice directly to the buyer. Buyers pay me nothing.
+You sell and invoice directly to the buyer, and buyers pay me nothing. That keeps the relationship between you and your customer.
 
 ## Fees
 
