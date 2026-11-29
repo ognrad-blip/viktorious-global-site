@@ -21,7 +21,7 @@ items:
     text: Quotes with landed cost, the documents buyers ask for, and samples for their approval.
   - title: Orders and follow-up
     text: You invoice the buyer directly. I stay the buyer's contact after delivery.
-cadence: You get a short update by email every week, and a monthly report on contacts, meetings and quotes.
+cadence: I am not a miracle worker. I am a hard worker with a strategy, experience and knowledge. I work autonomously, on my own schedule, and I tell you straight away when there is news, good or bad. Always direct, and I tell it how it is.
 timeline:
   - when: Start
     title: Free first meeting
@@ -32,9 +32,9 @@ timeline:
   - when: After discovery
     title: Report meeting
     text: I present the report in a second meeting, with potential buyers, landed cost (freight and customs), competitors and the likelihood of success.
-  - when: Every month, if you continue
-    title: Sales work, with weekly and monthly updates
-    text: I sell on your behalf, step by step as shown below, and keep you updated every week and every month.
+  - when: If you continue
+    title: Sales work
+    text: I sell on your behalf, step by step as shown below, and tell you straight away when there is news, good or bad.
 compare:
   heading: Working with me, or hiring your own export salesperson
   intro: Both can work. This is how they differ.
