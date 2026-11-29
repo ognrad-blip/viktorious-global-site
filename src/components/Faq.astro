@@ -3,7 +3,7 @@ import { rich } from '../lib/text';
 interface Props { items: { q: string; a: string }[]; n?: string }
 const { items, n } = Astro.props;
 ---
-<section class="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-8 md:grid-cols-12 md:py-28" aria-labelledby="faq">
+<section class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40" aria-labelledby="faq">
   <div class="md:col-span-4">
     <p class="eyebrow">{n && <span class="n">{n}</span>}Questions</p>
     <h2 id="faq" class="h-section mt-4">Straight answers.</h2>

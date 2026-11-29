@@ -55,7 +55,7 @@ mark.ph {
 /* Long-form text */
 .prose-vg { @apply text-[1.0625rem] leading-[1.7] text-ink; }
 .prose-vg > :first-child { margin-top: 0; }
-.prose-vg h2 { @apply mt-14 mb-4 text-[1.6rem] text-fjord; font-weight: 580; letter-spacing: -0.025em; line-height: 1.2; }
+.prose-vg h2 { @apply mt-16 mb-5 text-[1.6rem] text-fjord; font-weight: 580; letter-spacing: -0.025em; line-height: 1.2; }
 .prose-vg h3 { @apply mt-8 mb-2 text-lg font-semibold text-fjord; }
 .prose-vg p { @apply my-4; }
 .prose-vg ul { @apply my-5 border-t border-line; list-style: none; padding: 0; }

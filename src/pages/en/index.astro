@@ -14,7 +14,7 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
   <!-- Hero -->
   <section class="on-dark relative overflow-hidden bg-fjord-950 text-white">
     <div aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-[0.07]" style="background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:56px 56px;"></div>
-    <div class="relative mx-auto grid max-w-7xl gap-12 px-4 pt-16 pb-20 sm:px-8 md:grid-cols-12 md:items-end md:pt-24 md:pb-28">
+    <div class="relative mx-auto grid max-w-7xl gap-12 px-4 pt-20 pb-24 sm:px-8 md:grid-cols-12 md:items-end md:pt-32 md:pb-36">
       <div class="md:col-span-7">
         <p class="eyebrow">Serbia <span aria-hidden="true">⇄</span> Norway · Sweden · Denmark · Finland</p>
         <h1 class="display mt-6 text-[2.6rem] sm:text-6xl lg:text-[4.6rem]">{d.heading}</h1>
@@ -38,10 +38,10 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
   </section>
 
   <!-- Proofs -->
-  <section class="mx-auto max-w-7xl px-4 py-20 sm:px-8 md:py-28" aria-labelledby="why">
+  <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="why">
     <p class="eyebrow"><span class="n">01</span>Why work with me</p>
     <h2 id="why" class="h-section mt-4 max-w-2xl">One person who knows both sides, in their own languages.</h2>
-    <ol class="mt-14 grid gap-10 md:grid-cols-3 md:gap-12">
+    <ol class="mt-16 md:mt-20 grid gap-10 md:grid-cols-3 md:gap-12">
       {d.proofs?.map((p, i) => (
         <li class="border-t-2 border-fjord pt-6">
           <span class="num text-sm font-semibold text-copper">{pad(i)}</span>
@@ -59,7 +59,7 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
 
   <!-- Categories -->
   <section class="border-y border-line bg-white" aria-labelledby="areas">
-    <div class="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-8 md:grid-cols-12 md:py-28">
+    <div class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40">
       <div class="md:col-span-4">
         <p class="eyebrow"><span class="n">02</span>What I work with</p>
         <h2 id="areas" class="h-section mt-4">Five areas, both directions.</h2>
@@ -78,7 +78,7 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
   </section>
 
   <!-- Corridor -->
-  <section class="mx-auto grid max-w-7xl items-center gap-12 px-4 py-20 sm:px-8 md:grid-cols-12 md:py-28" aria-labelledby="road">
+  <section class="mx-auto grid max-w-7xl items-center gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40" aria-labelledby="road">
     <div class="md:col-span-6">
       <p class="eyebrow"><span class="n">03</span>The corridor</p>
       <h2 id="road" class="h-section mt-4">Serbia to Scandinavia by road.</h2>
@@ -99,10 +99,10 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
 
   <!-- Paths -->
   <section class="bg-stone" aria-labelledby="paths">
-    <div class="mx-auto max-w-7xl px-4 py-20 sm:px-8 md:py-28">
+    <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
       <p class="eyebrow"><span class="n">04</span>How I can help</p>
       <h2 id="paths" class="h-section mt-4 max-w-2xl">Whichever side you are on, you deal with one person.</h2>
-      <ul class="mt-14 grid gap-px bg-line md:grid-cols-3">
+      <ul class="mt-16 md:mt-20 grid gap-px bg-line md:grid-cols-3">
         {d.items?.map((it) => (
           <li class="flex flex-col bg-paper p-8">
             <h3 class="text-xl font-semibold tracking-tight text-fjord">{it.title}</h3>
@@ -115,7 +115,7 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
   </section>
 
   <!-- CTA -->
-  <section class="mx-auto max-w-7xl px-4 pt-20 sm:px-8 md:pt-28">
+  <section class="mx-auto max-w-7xl px-4 pt-24 sm:px-8 md:pt-40">
     <div class="grid gap-8 border-t-2 border-fjord pt-10 md:grid-cols-12 md:items-end">
       <h2 class="h-section md:col-span-7">Start with a conversation.</h2>
       <div class="md:col-span-5">

@@ -12,7 +12,7 @@ const rows: [string, string][] = [
 ];
 const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
 ---
-<footer class="on-dark mt-28 bg-fjord-950 text-fjord-100">
+<footer class="on-dark mt-32 md:mt-44 bg-fjord-950 text-fjord-100">
   <div class="mx-auto max-w-7xl px-4 pt-16 pb-10 sm:px-8">
     <div class="grid gap-12 md:grid-cols-12">
       <div class="md:col-span-4">
@@ -44,7 +44,7 @@ const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
         </dl>
       </div>
     </div>
-    <div class="mt-14 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-fjord-100/55 sm:flex-row sm:justify-between">
+    <div class="mt-16 md:mt-20 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-fjord-100/55 sm:flex-row sm:justify-between">
       <p>{company.registry}.</p>
       <p>© {year} Viktorious Global · No tracking cookies</p>
     </div>

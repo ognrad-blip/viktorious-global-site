@@ -22,10 +22,10 @@ const cta = d.cta;
     )}
   </PageHead>
 
-  <section class="mx-auto max-w-7xl px-4 py-20 sm:px-8 md:py-28" aria-labelledby="stages">
+  <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="stages">
     <p class="eyebrow"><span class="n">01</span>Three stages</p>
     <h2 id="stages" class="h-section mt-4 max-w-2xl">You decide after each stage whether to continue.</h2>
-    <ol class="mt-14 grid gap-px bg-line md:grid-cols-3">
+    <ol class="mt-16 md:mt-20 grid gap-px bg-line md:grid-cols-3">
       {d.steps?.map((s, i) => (
         <li class="flex flex-col bg-paper p-8 md:px-10">
           <span class="display text-6xl text-fjord/15">{String(i + 1).padStart(2, '0')}</span>
@@ -38,10 +38,10 @@ const cta = d.cta;
 
   {d.timeline && (
     <section class="border-y border-line bg-white" aria-labelledby="when">
-      <div class="mx-auto max-w-7xl px-4 py-20 sm:px-8 md:py-28">
+      <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
         <p class="eyebrow"><span class="n">02</span>What you get and when</p>
         <h2 id="when" class="h-section mt-4 max-w-2xl">A clear answer before you commit.</h2>
-        <div class="relative mt-14">
+        <div class="relative mt-16 md:mt-20">
         <div aria-hidden="true" class="absolute top-[0.45rem] right-0 left-0 hidden h-px bg-line md:block"></div>
         <ol class="relative grid gap-10 md:grid-cols-4 md:gap-8">
           {d.timeline.map((t, i) => (
@@ -59,7 +59,7 @@ const cta = d.cta;
   )}
 
   {d.compare && (
-    <section class="mx-auto max-w-7xl px-4 py-20 sm:px-8 md:py-28" aria-labelledby="compare">
+    <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="compare">
       <p class="eyebrow"><span class="n">03</span>Compare</p>
       <h2 id="compare" class="h-section mt-4 max-w-3xl">{d.compare.heading}</h2>
       {d.compare.intro && <p class="mt-4 max-w-xl text-muted">{d.compare.intro}</p>}
@@ -87,7 +87,7 @@ const cta = d.cta;
   )}
 
   <section class="border-t border-line bg-white">
-    <div class="mx-auto grid max-w-7xl gap-14 px-4 py-20 sm:px-8 md:grid-cols-12 md:py-28">
+    <div class="mx-auto grid max-w-7xl gap-14 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40">
       <figure class="md:col-span-4">
         <div class="md:sticky md:top-24">
           <Image src={photo} alt="Ognjen Radaković in a meeting" widths={[400, 640]} sizes="(min-width: 768px) 30vw, 92vw" format="webp" quality={76} class="aspect-[4/5] w-full object-cover object-[45%_30%]" />

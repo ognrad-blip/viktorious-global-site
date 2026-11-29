@@ -15,7 +15,7 @@ const { Content } = await render(page);
     {d.cta && <a href={d.cta.href} class="btn btn-copper mt-10">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>}
   </PageHead>
 
-  <section class="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-8 md:grid-cols-12 md:py-28" aria-labelledby="get">
+  <section class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40" aria-labelledby="get">
     <div class="md:col-span-4">
       <p class="eyebrow"><span class="n">01</span>What you get</p>
       <h2 id="get" class="h-section mt-4">Checked suppliers and a real landed cost.</h2>
@@ -36,14 +36,14 @@ const { Content } = await render(page);
   </section>
 
   <section class="border-y border-line bg-white" aria-labelledby="how">
-    <div class="mx-auto max-w-7xl px-4 py-20 sm:px-8 md:py-28">
+    <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
       <p class="eyebrow"><span class="n">02</span>How it works</p>
       <h2 id="how" class="h-section mt-4 max-w-2xl">From your drawing to repeat orders.</h2>
-      <div class="mt-14"><Steps steps={d.steps ?? []} /></div>
+      <div class="mt-16 md:mt-20"><Steps steps={d.steps ?? []} /></div>
     </div>
   </section>
 
-  <section class="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-8 md:grid-cols-12 md:py-28">
+  <section class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40">
     <div class="md:col-span-4">
       <p class="eyebrow"><span class="n">03</span>Details</p>
     </div>
@@ -53,7 +53,7 @@ const { Content } = await render(page);
   {d.faq && <div class="border-t border-line bg-white"><Faq items={d.faq} n="04" /></div>}
 
   {d.cta && (
-    <div class="mx-auto max-w-7xl px-4 pt-20 sm:px-8">
+    <div class="mx-auto max-w-7xl px-4 pt-24 sm:px-8 md:pt-32">
       <div class="flex flex-col gap-6 border-t-2 border-fjord pt-10 sm:flex-row sm:items-center sm:justify-between">
         <p class="h-section">Have a drawing ready?</p>
         <a href={d.cta.href} class="btn btn-copper">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>
