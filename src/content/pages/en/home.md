@@ -36,6 +36,6 @@ items:
     text: Market assessment, market research and market entry. A free first meeting, a market report built on real calls to buyers, then entry strategy and execution, with lead generation and a managed sales pipeline, only if you decide to go ahead.
     href: /en/manufacturers/
   - title: Into Serbia, and mergers both ways
-    text: I help Scandinavian and EU companies find buyers, suppliers and partners in Serbia, the same way: outreach across the market, then the best options. In buyouts and mergers I act as intermediary and coordinator, finding the other side and coordinating lawyers and other professionals on your behalf.
+    text: I help Scandinavian and EU companies find buyers, suppliers and partners in Serbia the same way, with outreach across the market and then the best options. In buyouts and mergers I act as intermediary and coordinator, finding the other side and coordinating lawyers and other professionals on your behalf.
     href: /en/contact/
 ---
