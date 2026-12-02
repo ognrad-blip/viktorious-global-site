@@ -5,7 +5,7 @@ heading: Prodajte skandinavskoj industriji, uz nekoga ko svakog dana prodaje nor
 lead: Norvežanin sam i Srbin, oba jezika su mi maternja. Prvo utvrđujemo da li se skandinavsko tržište isplati za vaš proizvod. Zatim, ako odlučite da idemo dalje, uvodim vas na to tržište.
 steps:
   - title: Besplatan prvi sastanak
-    text: Sastajemo se i saslušam vas. Šta proizvodite, kakav vam je kapacitet, koje sertifikate imate i koje tržište imate na umu. Ništa ne košta i ništa ne obavezuje.
+    text: Sastajemo se i ja vas saslušam. Šta proizvodite, kakav vam je kapacitet, koje sertifikate imate i koje tržište imate na umu. Ništa ne košta i ništa ne obavezuje.
   - title: Procena i istraživanje tržišta
     text: Plaćeni izveštaj o ciljnom tržištu koje predložite. Oko mesec dana posvećujem istraživanju, uključujući pozive potencijalnim kupcima da proverim stvarno interesovanje. Na drugom sastanku predstavljam izveštaj, sa potencijalnim kupcima, cenom franko kupac (prevoz i carina), konkurencijom i verovatnoćom uspeha. Cena je fiksna i dogovara se pismeno pre nego što počnem, a ako nastavimo saradnju, uračunava se u mesečni paušal.
   - title: Izlazak na tržište, samo ako želite da idemo dalje
@@ -21,11 +21,11 @@ items:
     text: Kupcu fakturišete direktno. Ja ostajem kontakt osoba kupca i posle isporuke, kako bi posle prve porudžbine došla i sledeća.
   - title: Unapređenje prodajnog procesa
     text: Pratim šta funkcioniše a šta ne, odustajem od pravaca koji ne vode nikuda i usmeravam trud tamo gde će kupci najverovatnije naručiti.
-guarantee: Ne obećavam rezultate, jer previše faktora može da ode na jednu ili drugu stranu. Obećavam naporan rad sa jasnom strategijom, i da ću vam odmah javiti kada ima vesti, dobrih ili loših.
+guarantee: Ne obećavam rezultate, jer previše toga može da krene na jednu ili na drugu stranu. Obećavam naporan rad sa jasnom strategijom, i da ću vam odmah javiti kada ima vesti, dobrih ili loših.
 timeline:
   - when: Početak
     title: Besplatan prvi sastanak
-    text: Sastajemo se, saslušam vas, i dogovaramo proizvod i ciljno tržište.
+    text: Sastajemo se, ja vas saslušam i dogovaramo proizvod i ciljno tržište.
   - when: Oko mesec dana
     title: Istraživanje
     text: Istražujem tržište i zovem potencijalne kupce da proverim stvarno interesovanje za vaš proizvod.
@@ -37,7 +37,7 @@ timeline:
     text: Prodajem u vaše ime, korak po korak kao što je prikazano ispod, i odmah vam javljam kada ima vesti, dobrih ili loših.
 compare:
   heading: Saradnja sa mnom, ili zapošljavanje sopstvenog komercijaliste za izvoz
-  intro: Oba načina mogu da funkcionišu. Ovo je razlika.
+  intro: Oba načina mogu da funkcionišu. Evo u čemu je razlika.
   columns: [Sopstveni komercijalista za izvoz, Saradnja sa mnom]
   rows:
     - label: Početak

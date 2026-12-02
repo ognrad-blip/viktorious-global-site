@@ -2,7 +2,7 @@
 title: Podaci o firmi
 description: Pravni i registracioni podaci firme Viktorious Global, registrovane u Srbiji.
 heading: Podaci o firmi
-lead: Viktorious Global je firma za konsalting, posredovanje i zastupanje u prodaji, registrovana u Srbiji.
+lead: Viktorious Global je firma iz Srbije koja se bavi B2B prodajom, korisničkom podrškom, konsaltingom i posredovanjem u trgovini.
 status: Registracioni podaci su privremeni dok se firma ne registruje u APR-u.
 ---
 
@@ -15,8 +15,22 @@ Zakon u Srbiji propisuje da veb-sajt privrednog društva mora da sadrži poslovn
 
 ## Čime se firma bavi
 
+### B2B prodaja na norveškom
+
+Prodajna strategija i konsalting, pronalaženje kupaca, pozivi i zakazani sastanci za firme u Norveškoj. Idemo na sastanke sa klijentom ili posao dovodimo do potpisa u njegovo ime.
+
+### Korisnička podrška na norveškom
+
+Telefon, imejl, čet i društvene mreže za firme u Norveškoj, a posao radi naš tim u Srbiji.
+
+### Trgovina između Srbije i Skandinavije
+
 - Povezuje proizvođače iz Srbije sa kupcima u Skandinaviji, i firme iz Skandinavije i EU sa Srbijom
 - Izveštaji o tržištu i zastupanje u prodaji za proizvođače
 - Podrška kupcima u nabavci: besplatno kada ja predstavim fabriku, ili plaćena procena dobavljača kada kupac traži da pronađem dobavljače
-- Sastanci uživo i prevođenje na norveški, srpski i engleski
+- Sastanci uživo i prevođenje sa i na norveški, srpski i engleski
 - Posrednik i koordinator kod spajanja i preuzimanja firmi
+
+### AI rešenja
+
+Razvoj AI proizvoda, DevOps i integracija, koje radi Srđanov tim.

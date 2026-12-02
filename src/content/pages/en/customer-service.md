@@ -4,7 +4,7 @@ description: Customer service for Norwegian companies on phone, email, chat and 
 heading: Customer service in Norwegian, run from Serbia.
 lead: We answer your customers on phone, email, chat and social media, as part of your company. The work is done by our team in Serbia, at Serbian cost levels, and I stay your contact in Norwegian.
 whatHeading: What we handle for you.
-startHeading: Four steps, and you decide after the second.
+startHeading: Four steps. You meet us before you decide.
 items:
   - title: Phone
     text: We answer and call your customers in Norwegian and English.
@@ -21,20 +21,22 @@ items:
 steps:
   - title: A free first meeting
     text: You tell me what your customers ask about, on which channels and how much.
+  - title: Meet the team
+    text: You meet the people who will answer your customers, one by one or together, and interview us in Norwegian.
   - title: A written proposal
-    text: What we will handle, who does it, opening hours and how you pay, set out for your case before you commit to anything.
-  - title: Set-up and training
-    text: We learn your products, your systems and your tone of voice before we answer a single customer.
-  - title: Running and follow-up
-    text: We do the work, and I tell you straight away when there is news, good or bad.
-guarantee: You pay Serbian cost levels. I do not publish prices. After the first meeting you get a written proposal for your case.
+    text: What we will handle, who does it, opening hours and how you pay, made for your company. You commit to nothing until you say yes.
+  - title: Set-up and start
+    text: We learn your products, your systems and your tone of voice before we answer a single customer. Then we start, and I stay your contact.
+guarantee: You pay prices at Serbian cost levels. Prices are not on the website. After the first meeting you get a written proposal made for your company.
 faq:
   - q: Which languages do you cover?
     a: On the phone, Norwegian and English. In writing, Norwegian, Swedish, Danish and English.
+  - q: How good is your Norwegian?
+    a: Judge for yourself. Before you decide, you can meet each of us, one by one or together, and interview us in Norwegian.
   - q: What are your opening hours?
     a: We agree them with you and put them in the proposal, so they match when your customers get in touch.
   - q: How do you handle our customers' personal data?
-    a: Your company stays responsible for your customers' data, and we handle it only on your instructions, under a written data processing agreement. Serbia is outside the EEA, so the agreement also has to cover the transfer of data. We settle that with you before we start.
+    a: Your company stays responsible for your customers' data, and we handle it only on your instructions, under a written data processing agreement. Serbia is outside the EEA, so the agreement also has to cover the transfer of data under [chapter V of the GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj). We settle that with you before we start.
   - q: Will our customers notice the work is done from Serbia?
     a: They meet people who speak their language and know your products. How we present ourselves to your customers is your decision.
   - q: Can you also do sales?

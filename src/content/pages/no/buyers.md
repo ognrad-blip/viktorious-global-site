@@ -5,7 +5,7 @@ heading: Kvalifiserte serbiske leverandører, med én kontaktperson som snakker 
 lead: Du sender meg tegninger og krav. Jeg finner og kontrollerer serbiske fabrikker på stedet, viser deg levert pris og ordner prøver. Fabrikken selger og fakturerer direkte til deg.
 items:
   - title: En kortliste over de beste alternativene
-    text: Jeg går bredt ut i markedet, ikke bare til fabrikker jeg allerede jobber med, og snevrer det inn til de serbiske fabrikkene som passer best for din del når det gjelder kompetanse, kapasitet og pris.
+    text: Jeg går bredt ut i markedet, ikke bare til fabrikker jeg allerede jobber med, og snevrer det inn til de serbiske fabrikkene som passer best for din del, ut fra kompetanse, kapasitet og pris.
   - title: Dokumenter og sertifikater kontrollert
     text: Jeg kontrollerer foretaksregistrering, sertifikatene du krever og annen dokumentasjon før en fabrikk kommer på kortlisten din.
   - title: Levert pris
@@ -40,7 +40,7 @@ faq:
     a: Ingenting når jeg kommer til deg med en fabrikk jeg representerer. Når du ber meg finne leverandører for deg, er det en betalt leverandørvurdering til en fast pris vi avtaler på forhånd, etter et gratis første møte.
   - q: Hva om det ikke finnes noe bedre enn dagens leverandør?
     a: Da sier jeg det i det første møtet, ærlig og ut fra min kunnskap og erfaring, før du betaler for noe. Jeg mister heller et oppdrag enn å selge deg en vurdering som ikke hjelper deg.
-  - q: Hvem sin side er du på?
+  - q: Hvem jobber du for?
     a: Det kommer an på hvem som spurte. Når jeg kommer til deg med en fabrikk jeg representerer, betaler fabrikken meg, og det sier jeg til deg. Når du ber meg finne leverandører, betaler du meg, og jeg jobber for deg. Jeg vurderer hver leverandør opp mot kriteriene dine, aldri ut fra personlige preferanser, og jeg sier fra hvis en av dem er en fabrikk jeg også representerer. Uansett introduserer jeg bare fabrikker jeg har besøkt og kan gå god for, fordi én dårlig introduksjon koster meg både innkjøperen og fabrikken.
   - q: Hvem fakturerer, og hvem signerer jeg med?
     a: Fabrikken. Du inngår innkjøpsavtalen med fabrikken, den fakturerer deg, og du betaler den direkte.
@@ -49,7 +49,7 @@ faq:
   - q: Hvordan kontrollerer du en fabrikk før den kommer på kortlisten min?
     a: Jeg besøker hver fabrikk personlig før jeg introduserer den for en innkjøper. Jeg kontrollerer foretaksregistrering, sertifikatene du krever, kapasitet og utstyr for din del, og erfaring med eksportkunder. En fabrikk som ikke består kontrollen min, kommer aldri på kortlisten din. Ryktet mitt avhenger av det.
   - q: Må jeg kjøpe gjennom deg, eller bare fra dine fabrikker?
-    a: Nei. Jeg ber aldri en innkjøper om eksklusivitet. Med den leverte prisen jeg viser deg, kan du sammenligne tilbudet med dagens leverandør eller hvem som helst andre, og beslutningen er din.
+    a: Nei. Jeg ber aldri en innkjøper om eksklusivitet. Med den leverte prisen jeg viser deg, kan du sammenligne tilbudet med dagens leverandør eller hvem som helst annen, og beslutningen er din.
   - q: Hvem har ansvaret for kvaliteten?
     a: Fabrikken, under innkjøpsavtalen dere har. Jeg kontrollerer dokumenter før du ser en fabrikk, og ordner prøver eller førsteartikler til godkjenning før noen bestilling, slik at du selv vurderer kvaliteten.
   - q: Hva er minste bestillingsmengde?
