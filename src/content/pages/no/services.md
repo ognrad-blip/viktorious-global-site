@@ -1,23 +1,23 @@
 ---
 title: AI-løsninger
-description: AI-produktutvikling, DevOps og integrasjon for bedriften din, bygget av Srdjans team, med én kontaktperson på norsk, serbisk eller engelsk.
-heading: AI-produktutvikling, DevOps og integrasjon.
-lead: Ved siden av salg og kundeservice bygger vi AI-løsninger. Srdjans team står for utviklingen, og dere forholder dere fortsatt til én person, meg.
+description: Utvikling av AI-produkter, DevOps og integrasjon for bedriften deres, levert av Srdjans team, med én kontaktperson på norsk, serbisk eller engelsk.
+heading: Utvikling av AI-produkter, DevOps og integrasjon.
+lead: I tillegg til salg og kundeservice lager vi AI-løsninger. Srdjans team står for utviklingen, og dere har fortsatt bare én person å forholde dere til, meg.
 services:
   - id: ai
-    tag: Utvikling av AI-produkter
+    tag: AI-produktutvikling
     title: Utvikling av AI-produkter, DevOps og integrasjon.
-    summary: Srdjans team av svært erfarne AI-produktledere og utviklere lager AI-produkter, tar seg av DevOps og integrerer løsningene med systemene deres. Jeg er bindeleddet mellom teamet ditt og deres.
-    lead: Srdjans team av svært erfarne AI-produktledere og utviklere lager AI-produkter, tar seg av DevOps og integrerer løsningene med systemene du allerede bruker. Jeg er bindeleddet. Jeg kobler teamet ditt med deres, holder begge sider samkjørt og er kontaktpersonen din.
+    summary: Srdjans team av svært erfarne AI-produktledere og utviklere lager AI-produkter, tar seg av DevOps og kobler løsningene til systemene deres. Jeg er bindeleddet mellom teamet deres og teamet hans.
+    lead: Srdjans team av svært erfarne AI-produktledere og utviklere lager AI-produkter, tar seg av DevOps og kobler løsningene til systemene dere allerede bruker. Jeg er bindeleddet. Jeg kobler teamet deres med hans, sørger for at begge sider trekker i samme retning, og er kontaktpersonen deres.
     points:
       - title: Vi starter med problemet
-        text: Vi begynner med hva du vil løse eller forbedre, ikke med teknologien. Hvis AI ikke er riktig svar, sier jeg det.
+        text: Vi begynner med det dere vil løse eller forbedre, ikke med teknologien. Er ikke AI riktig svar, sier jeg det.
       - title: Et tydelig tilbud
-        text: Du får et skriftlig tilbud med hva som kan lages, hvem som jobber med det, tidsplan og pris, før du forplikter deg til noe.
+        text: Dere får et skriftlig tilbud med hva som kan lages, hvem som jobber med det, tidsplan og pris, før dere binder dere til noe.
       - title: Utvikling, DevOps og integrasjon
-        text: Srdjans team utvikler produktet, setter opp DevOps og integrerer det med systemene du har.
+        text: Srdjans team utvikler løsningen, setter opp DevOps og kobler den til systemene dere har.
       - title: Bindeleddet mellom teamene
-        text: Jeg er bindeleddet mellom teamet ditt og Srdjans, på norsk, serbisk eller engelsk, og følger opp etter lansering.
+        text: Jeg er bindeleddet mellom teamet deres og Srdjans, på norsk, serbisk eller engelsk, og følger opp etter lansering.
 cta:
   label: Snakk med meg om dette
   href: /no/contact/#direct

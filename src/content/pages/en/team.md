@@ -2,7 +2,7 @@
 title: Team and how we work
 description: The people behind Viktorious Global and the rules we work by. One contact, factories seen in person, honest news, strict confidentiality.
 heading: A small team, one contact.
-lead: Behind Viktorious Global is a small team of people I trust. Each of us does what we do best, and you always deal with one person.
+lead: Behind Viktorious Global is a small team of people I trust. Each of us does what we do best, and you always deal with one person. You are welcome to meet us, one by one or together, before you decide.
 members:
   - name: Ognjen Radaković
     initials: OR
@@ -40,7 +40,7 @@ items:
   - title: Straight news
     text: We tell you straight away when there is news, good or bad.
   - title: The work, not a promise of results
-    text: We do not guarantee outcomes, because too many factors can go either way. We promise the work, done properly.
+    text: We do not guarantee outcomes, because too many factors can go either way. We promise to do the work properly.
   - title: Open about who pays
     text: We say up front who pays us for each piece of work, so you always know whose side we are on.
   - title: Confidential

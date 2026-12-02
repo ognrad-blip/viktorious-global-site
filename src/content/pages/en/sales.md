@@ -4,7 +4,7 @@ description: Sales strategy, prospecting, calls and booked meetings in Norwegian
 heading: B2B sales in Norwegian, from strategy to signed deal.
 lead: We plan the sales work with you, find the right companies, call them and book the meetings. After that you choose. You take the meetings yourself, we sit in with you, or we close the deal for you.
 whatHeading: What we do for your sales.
-startHeading: Four steps, and you decide after the second.
+startHeading: Four steps. You meet us before you decide.
 items:
   - title: Sales strategy and consulting
     text: We look at what you sell, who buys it and how you sell today, and agree a plan for which companies to go after and how.
@@ -23,16 +23,18 @@ items:
 steps:
   - title: A free first meeting
     text: You tell me what you sell, who your customers are and where the sales work stops today.
+  - title: Meet the team
+    text: You meet the people who will call your prospects, one by one or together, and interview us in Norwegian.
   - title: A written proposal
-    text: What we will do, who does it and how you pay, set out for your case before you commit to anything.
-  - title: Set-up and training
-    text: We learn your product well enough to talk about it properly, and agree who we call and what we say.
-  - title: Selling and follow-up
-    text: We do the work, and I tell you straight away when there is news, good or bad.
-guarantee: How you pay is a mix that depends on your company and the job. I do not publish prices. After the first meeting you get a written proposal for your case.
+    text: What we will do, who does it and how you pay, made for your company. You commit to nothing until you say yes.
+  - title: Set-up and selling
+    text: We learn your product well enough to talk about it properly, agree who we call and what we say, and start. When something happens, good or bad, I tell you straight away.
+guarantee: How you pay is a mix that depends on your company and the job. Prices are not on the website. After the first meeting you get a written proposal made for your company.
 faq:
   - q: Who speaks to our customers?
-    a: Norwegian-speaking people on our team. I am native in Norwegian, I lead the sales work, and I stay your contact.
+    a: Norwegian-speaking people on our team, led by me. I am native in Norwegian and I stay your contact.
+  - q: How good is your Norwegian?
+    a: Judge for yourself. Before you decide, you can meet each of us, one by one or together, and interview us in Norwegian.
   - q: Do you know our industry?
     a: We have experience from different industries and adapt quickly. Before we call anyone, we learn your product well enough to talk about it properly. If I think we are the wrong people for it, I will tell you.
   - q: Can we keep the contact with the customers ourselves?
@@ -40,7 +42,11 @@ faq:
   - q: Which markets do you sell in?
     a: For now, Norway.
   - q: Do you guarantee results?
-    a: No. Too many factors can go either way. We promise the work, done properly, and straight news along the way.
+    a: No. Too many factors can go either way. We promise to do the work properly, and to give you straight news along the way.
+  - q: Do you follow the Norwegian rules for phone and email marketing?
+    a: Yes. Calls and emails to your prospects follow the Norwegian Marketing Control Act ([markedsføringsloven](https://lovdata.no/dokument/NL/lov/2009-01-09-2)). We contact businesses, not private consumers, and we agree the contact lists and the approach with you before we start, because the outreach goes out in your name.
+  - q: How do you handle personal data?
+    a: Prospect lists and your CRM hold personal data. Your company stays responsible for it, and we handle it only on your instructions, under a written data processing agreement. Serbia is outside the EEA, so the agreement also has to cover the transfer of data under [chapter V of the GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj). We settle that with you before we start.
   - q: Is it confidential?
     a: Yes. We work under strict NDA. Your prices, customers and plans stay between us, and we name you as a reference only if you allow it.
 cta:

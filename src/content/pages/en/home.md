@@ -2,30 +2,30 @@
 title: Viktorious Global
 description: B2B sales and customer service in Norwegian, run from Serbia. Prospecting, booked meetings, follow-up and customer care by a Norwegian-speaking team, with one contact.
 heading: B2B sales and customer service in Norwegian. Run from Serbia.
-lead: Prospecting, booked meetings, follow-up and customer care, handled by a Norwegian-speaking team, with me as your one contact.
+lead: We find new customers, book meetings, follow up and look after the customers you already have. A Norwegian-speaking team does the work, and I am your one contact throughout.
 items:
   - title: B2B sales in Norwegian
-    text: Sales strategy and consulting, prospecting, calls and booked meetings. After that you choose. You take the meetings yourself, we sit in with you, or we close the deal for you.
+    text: Sales strategy, prospecting, calls and booked meetings. Then it is your choice. You take the meetings yourself, we join you, or we take the deal all the way to signature.
     href: /en/sales/
   - title: Customer service in Norwegian
-    text: Phone, email, chat and social media, handled for your company by our team in Serbia. On the phone in Norwegian and English. In writing in Norwegian, Swedish, Danish and English.
+    text: Phone, email, chat and social media, handled by our team in Serbia. Phone in Norwegian and English. Written replies in Norwegian, Swedish, Danish and English.
     href: /en/customer-service/
 proofs:
-  - title: Native in Norwegian
-    text: I am a Norwegian and Serbian citizen, native in both languages and fluent in English, with 5 years in sales and management, including B2B sales to Norwegian companies.
-  - title: A team with range
-    text: We are a core team of three, with experience in sales, customer care and IT from different industries. We adapt quickly to yours, and when the work needs more people, we recruit them.
+  - title: A native Norwegian in charge
+    text: I lead the work. I am a Norwegian and Serbian citizen, native in both languages and fluent in English, with 5 years in sales and management, including B2B sales to Norwegian companies.
+  - title: A team you can meet
+    text: We are a core team of three, with experience in sales, customer care and IT across many industries, and we recruit when the work needs more people. Before you decide, you can meet each of us, one by one or together, and interview us in Norwegian.
   - title: Serbian cost levels
-    text: The work is done in Serbia, at Serbian cost levels. I do not publish prices. After the first meeting you get a written proposal for your case.
+    text: The work is done in Serbia, at Serbian cost levels. Prices are not on the website. After the first meeting you get a written proposal made for your company.
   - title: One contact, straight news
-    text: Whoever does the work, you deal with me, in Norwegian. I tell you straight away when there is news, good or bad. We do not promise results. We promise the work, done properly.
+    text: Whoever does the work, you deal with me, in Norwegian. When something happens, good or bad, I tell you straight away. We do not promise results. We promise to do the work properly.
 steps:
   - title: A free first meeting
-    text: You tell me what you sell, who your customers are and what you need help with.
+    text: You tell me what you sell, who your customers are and where you need help.
+  - title: Meet the team
+    text: You meet the people who will do the work, one by one or together, and interview us in Norwegian.
   - title: A written proposal
-    text: What we will do, who does it and how you pay, set out for your case before you commit to anything.
-  - title: Set-up and training
-    text: We learn your products, your systems and your tone of voice before we speak to a single customer.
-  - title: Running and follow-up
-    text: We do the work, and I stay your contact for as long as we work together.
+    text: What we will do, who does it and how you pay, made for your company. You commit to nothing until you say yes.
+  - title: Set-up and start
+    text: We learn your products, your systems and your tone of voice before we speak to a single customer. Then we start, and I stay your contact.
 ---

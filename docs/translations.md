@@ -38,12 +38,12 @@ the English, change the other two as well.
 | sales strategy and consulting | salgsstrategi og konsulentbistand | prodajna strategija i konsalting |
 | prospecting | prospektering | pronalaženje kupaca |
 | booked meetings | bookede møter | zakazani sastanci |
-| close the deal | lukke salget | zaključiti posao |
+| close the deal | ta salget i mål (not "lukke salget") | dovesti posao do potpisa |
 | customer service | kundeservice | korisnička podrška |
 | data processing agreement | databehandleravtale | ugovor o obradi podataka |
 | AI product managers and developers | AI-produktledere og utviklere | AI produkt menadžeri i programeri |
 | customer service centre | kundesenter | centar za korisničku podršku |
-| at Serbian cost levels | til serbisk kostnadsnivå | po troškovima na srpskom nivou |
+| at Serbian cost levels | med serbisk kostnadsnivå | po srpskim cenama |
 
 Serbian addresses the reader with lowercase *vi* (web copy to many readers).
 Norwegian uses *du*, and *dere* where a company is meant.
@@ -59,3 +59,8 @@ Norwegian uses *du*, and *dere* where a company is meant.
   (čl. 12 st. 1 ZZPL) next to each GDPR legal basis. Still marked for lawyer review.
 - City names: Göteborg and København in Norwegian, Geteborg and Kopenhagen in Serbian.
 - `/` redirects to `/no/` since 2 Dec 2026: Norwegian is the main language, because the main offers (B2B sales and customer service in Norwegian) are for Norwegian companies. English and Serbian are the side versions.
+
+## Address rules (from 2 Dec 2026)
+
+- Norwegian: *dere* on the pages for companies (home, sales, customer service, team, contact, AI). *du* only on the trade pages, where I speak to one buyer or manufacturer.
+- Each language is written to read naturally on its own. The message must match across languages; the wording does not have to.

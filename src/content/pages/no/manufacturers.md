@@ -2,14 +2,14 @@
 title: For serbiske produsenter
 description: Markedsvurdering, markedsundersøkelse og markedsinngang i Skandinavia for serbiske produsenter. Gratis første møte, en markedsrapport basert på faktiske samtaler med innkjøpere, og deretter leadgenerering og en salgspipeline jeg følger opp, hvis du bestemmer deg for å gå videre.
 heading: Selg til skandinavisk industri, med en som selger til norske bedrifter hver dag.
-lead: Jeg er norsk og serbisk, med begge språkene som morsmål. Først finner vi ut om et skandinavisk marked er verdt det for produktet ditt. Deretter, hvis du bestemmer deg for å gå videre, tar jeg deg inn i det.
+lead: Jeg er norsk og serbisk, med begge språkene som morsmål. Først finner vi ut om et skandinavisk marked er verdt det for produktet ditt. Bestemmer du deg for å gå videre, hjelper jeg deg inn i markedet.
 steps:
   - title: Gratis første møte
     text: Vi møtes, og jeg hører på deg. Hva du lager, kapasiteten din, sertifikatene dine og markedet du ser for deg. Det koster ingenting og forplikter ingenting.
   - title: Markedsvurdering og markedsundersøkelse
-    text: En betalt rapport om målmarkedet du foreslår. Jeg bruker omtrent en måned på kartlegging, blant annet ved å ringe potensielle innkjøpere for å teste reell interesse. I et nytt møte legger jeg frem rapporten, med potensielle innkjøpere, levert pris (frakt og toll), konkurrenter og sannsynligheten for å lykkes. Prisen er fast og avtales skriftlig før jeg starter, og hvis du går videre, trekkes den fra det månedlige honoraret.
+    text: En betalt rapport om målmarkedet du foreslår. Jeg bruker omtrent en måned på kartlegging, blant annet ved å ringe potensielle innkjøpere for å teste reell interesse. I et nytt møte legger jeg frem rapporten, med potensielle innkjøpere, levert pris (frakt og toll), konkurrenter og sannsynligheten for å lykkes. Prisen er fast og avtales skriftlig før jeg starter. Går du videre, trekkes den fra det månedlige honoraret.
   - title: Markedsinngang, bare hvis du vil gå videre
-    text: Strategi og gjennomføring av markedsinngangen, blant annet leadgenerering og å bygge, drive og forbedre salgspipelinen din. Hvis du bestemmer deg for å satse på Skandinavia, fortsetter vi med et fast månedlig honorar, pluss en prosentandel av salgsinntektene jeg skaffer, når den provisjonen blir større enn honoraret.
+    text: Strategi og gjennomføring av markedsinngangen, blant annet leadgenerering og å bygge, drive og forbedre salgspipelinen din. Hvis du bestemmer deg for å satse på Skandinavia, fortsetter vi med et fast månedlig honorar, pluss en prosentandel av salgsinntektene jeg skaffer når provisjonen overstiger honoraret.
 items:
   - title: Leadgenerering
     text: Vi blir enige om hvilke typer innkjøpere og hvilke land vi skal gå etter. Jeg finner bedriftene som passer, og personene i dem som bestemmer over innkjøp. Når det hjelper, bruker jeg nettverket mitt i begge land.
@@ -21,7 +21,7 @@ items:
     text: Du fakturerer innkjøperen direkte. Jeg er fortsatt innkjøperens kontaktperson etter levering, slik at den første bestillingen kan bli til neste.
   - title: Forbedre pipelinen
     text: Jeg ser på hva som fungerer og hva som ikke gjør det, dropper blindveier og legger innsatsen der innkjøperne mest sannsynlig bestiller.
-guarantee: Jeg lover ikke resultater, fordi for mange faktorer kan slå begge veier. Det jeg lover, er hardt arbeid med en klar strategi, og at jeg sier fra med en gang når det er nyheter, gode eller dårlige.
+guarantee: Jeg lover ikke resultater, fordi for mye kan gå begge veier. Det jeg lover, er hardt arbeid med en klar strategi, og at jeg sier fra med en gang når det er nyheter, gode eller dårlige.
 timeline:
   - when: Start
     title: Gratis første møte
@@ -48,7 +48,7 @@ compare:
       me: Først en betalt rapport. Et månedlig honorar bare hvis du bestemmer deg for å fortsette.
     - label: Betaling knyttet til resultater
       hire: Lønnen betales enten salget kommer eller ikke.
-      me: En prosentandel av salgsinntektene jeg skaffer, når den provisjonen blir større enn honoraret.
+      me: En prosentandel av salgsinntektene jeg skaffer, når provisjonen overstiger honoraret.
     - label: Hvis markedet er feil
       hire: Det finner du ut etter at du har ansatt noen.
       me: Rapporten sier deg det før du forplikter deg til noe mer.
