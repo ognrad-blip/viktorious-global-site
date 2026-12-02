@@ -17,7 +17,7 @@ items:
   - title: Sa vama na sastanku
     text: Ako želite direktan kontakt sa kupcem, vi vodite sastanak, a mi pomažemo pre, tokom i posle njega.
   - title: Posao do potpisa
-    text: Ako biste radije prepustili nama, vodimo pregovore sve do potpisanog ugovora.
+    text: Ako biste radije prepustili nama, vodimo pregovore sve do potpisanog ugovora. U Norveškoj se Åsmund lično sastaje sa vašim kupcima.
   - title: Praćenje i prodajni proces
     text: Svaki kontakt ima sledeći korak i nekog ko je za njega zadužen, tako da ništa ne propadne. Radimo u vašem CRM-u ili vam pomažemo da ga uvedete.
 steps:

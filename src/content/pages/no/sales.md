@@ -17,7 +17,7 @@ items:
   - title: Med dere i møtet
     text: Vil dere ha den direkte kundekontakten selv, leder dere møtet og vi hjelper til, før, under og etter.
   - title: Vi tar salget i mål
-    text: Vil dere heller overlate det til oss, fører vi dialogen helt frem til signert avtale.
+    text: Vil dere heller overlate det til oss, fører vi dialogen helt frem til signert avtale. I Norge møter Åsmund kundene deres ansikt til ansikt.
   - title: Oppfølging og salgspipeline
     text: Hvert lead får et neste steg og en ansvarlig, så ingenting faller mellom to stoler. Vi jobber i CRM-systemet deres, eller hjelper dere med å sette opp et.
 steps:
