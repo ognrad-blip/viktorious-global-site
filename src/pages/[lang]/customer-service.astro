@@ -1,0 +1,7 @@
+---
+import OfferPage from '../../components/OfferPage.astro';
+import { langPaths, type Lang } from '../../i18n';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+---
+<OfferPage lang={lang} slug="customer-service" />

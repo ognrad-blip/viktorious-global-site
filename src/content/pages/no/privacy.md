@@ -16,6 +16,8 @@ Erklæringen er skrevet for å oppfylle både EUs personvernforordning ([GDPR, f
 
 ## Hva skjemaene samler inn
 
+**Forespørsel om salg eller kundeservice:** navn, bedrift, stilling, e-post, telefon, hva dere trenger hjelp til, hva dere selger og hvem kundene er, kanaler, omtrentlig volum og når dere ønsker å starte.
+
 **Tilbudsforespørsel fra innkjøper:** navn, bedrift, stilling, e-post, telefon, land, en beskrivelse av hva du trenger, volum, eventuelle filer du laster opp (tegninger, spesifikasjoner), og om du trenger en taushetserklæring (NDA).
 
 **Henvendelse fra produsent:** navn, bedrift, PIB, stilling, e-post, telefon, produkter, sertifikater og markedet du er interessert i.
@@ -41,6 +43,12 @@ Jeg bruker ikke sporingscookies. Hvis det blir lagt til besøksstatistikk, vil d
 - **Tjenesteleverandører** som behandler opplysninger for meg: skjematjenesten ([Tally](https://tally.so/help/privacy-policy)), e-post ([Google Workspace eller Zoho, ikke avgjort]) og nettstedsdrift (Vercel).
 
 Jeg selger ikke personopplysninger og bruker dem ikke til reklame.
+
+## Når vi jobber for en kunde
+
+Denne erklæringen gjelder opplysningene du sender meg via dette nettstedet. Når vi driver salg eller kundeservice for en kunde, behandler vi kundens kundeopplysninger på vegne av kunden og etter kundens instruks, som databehandler, under en skriftlig databehandleravtale. Kundens egen personvernerklæring forteller deres kunder hvordan opplysningene brukes.
+
+> **Til juridisk gjennomgang:** malen for databehandleravtale, og overføringsgrunnlaget for kundeopplysninger som behandles i Serbia, som ligger utenfor EØS.
 
 ## Hvor lenge jeg oppbevarer dem
 

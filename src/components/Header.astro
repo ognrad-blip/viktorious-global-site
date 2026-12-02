@@ -6,7 +6,7 @@ const path = Astro.url.pathname;
 const lang = langFromUrl(Astro.url);
 const ui = t(lang);
 const nav = navFor(lang);
-const bookHref = company.calendarUrl || `/${lang}/contact/#manufacturer`;
+const bookHref = company.calendarUrl || `/${lang}/contact/#sales`;
 const label = { en: 'EN', no: 'NO', sr: 'SR' } as const;
 const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
 ---

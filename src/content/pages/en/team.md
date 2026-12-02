@@ -8,7 +8,7 @@ members:
     initials: OR
     photo: ognjen-office
     role: Founder · strategy and your contact
-    text: I lead the strategy and the trade work between Serbia and Scandinavia, visit the factories and meet the buyers. I stay your one contact, in Norwegian, Serbian or English.
+    text: I lead the strategy and the sales work for our clients in Norway, and the trade between Serbia and Scandinavia. I stay your one contact, in Norwegian, Serbian or English.
     links:
       - label: LinkedIn
         href: https://www.linkedin.com/in/ognjen-radakovic-53067319b/
@@ -50,4 +50,4 @@ cta:
   href: /en/contact/
 ---
 
-The rules below apply to everyone on the team and to every piece of work, whether it is trade, customer service, IT or AI.
+The rules below apply to everyone on the team and to every piece of work, whether it is sales, customer service, trade, IT or AI.

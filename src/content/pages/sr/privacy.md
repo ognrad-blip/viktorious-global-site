@@ -16,6 +16,8 @@ Ovo obaveštenje je sačinjeno tako da ispuni zahteve i Opšte uredbe EU o zašt
 
 ## Šta obrasci prikupljaju
 
+**Upit za prodaju ili korisničku podršku:** ime, firma, funkcija, imejl, telefon, u čemu vam treba pomoć, šta prodajete i ko su vam kupci, kanali, okvirni obim i kada želite da počnete.
+
 **Upit kupca za ponudu:** ime, firma, funkcija, imejl, telefon, zemlja, opis onoga što vam treba, količine, fajlovi koje otpremite (crteži, specifikacije), i da li vam treba ugovor o poverljivosti (NDA).
 
 **Upit proizvođača:** ime, firma, PIB, funkcija, imejl, telefon, proizvodi, sertifikati i tržište koje vas zanima.
@@ -41,6 +43,12 @@ Ne koristim kolačiće za praćenje. Ako se doda analitika posećenosti, biće b
 - **Pružaoci usluga** koji za mene obrađuju podatke: servis za obrasce ([Tally](https://tally.so/help/privacy-policy)), imejl ([Google Workspace ili Zoho, nije još odlučeno]) i hosting sajta (Vercel).
 
 Ne prodajem podatke o ličnosti i ne koristim ih za reklamiranje.
+
+## Kada radimo za klijenta
+
+Ovo obaveštenje se odnosi na podatke koje mi šaljete preko ovog sajta. Kada za klijenta vodimo prodaju ili korisničku podršku, podatke o kupcima tog klijenta obrađujemo u ime klijenta i po njegovim uputstvima, kao obrađivač, na osnovu pisanog ugovora o obradi podataka. Klijentovo obaveštenje o privatnosti govori njegovim kupcima kako se ti podaci koriste.
+
+> **Za pregled advokata:** obrazac ugovora o obradi podataka, i osnov za prenos podataka klijenata koji se obrađuju u Srbiji, koja je van EEP-a.
 
 ## Koliko dugo ih čuvam
 

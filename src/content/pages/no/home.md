@@ -1,41 +1,31 @@
 ---
 title: Viktorious Global
-description: Serbisk produksjon for skandinavisk industri. Én norsktalende kontaktperson, fra første tegning til levering.
-heading: Serbisk produksjon for skandinavisk industri.
-lead: Én norsktalende kontaktperson, fra første tegning til levering.
-proofs:
-  - title: Norsk og serbisk som morsmål
-    text: Jeg er norsk og serbisk statsborger, har begge språkene som morsmål og snakker flytende engelsk. Jeg har 5 års erfaring innen salg og ledelse, blant annet B2B-salg til norske bedrifter.
-  - title: Til stede i begge land
-    text: Jeg møter produsenter og innkjøpere ansikt til ansikt på dine vegne, eller reiser sammen med deg og tolker begge veier mellom norsk, serbisk og engelsk.
-  - title: Et bredt nettverk, brukt når det teller
-    text: Nettverket mitt i Norge og Serbia er bredt og variert. Når det hjelper, bruker jeg det til å åpne dører for deg.
-  - title: Tollfri handel med opprinnelsesbevis
-    text: Industrivarer med serbisk opprinnelse kan føres inn i Norge under frihandelsavtalen mellom EFTA og Serbia, og i Sverige, Danmark og Finland under stabiliserings- og assosieringsavtalen mellom EU og Serbia, uten toll når de har gyldig opprinnelsesbevis.
-    sources:
-      - label: Frihandelsavtalen EFTA–Serbia
-        href: https://www.efta.int/trade-relations/free-trade-network/serbia
-      - label: SAA EU–Serbia
-        href: https://europa.rs/serbia-and-the-eu/key-documents/stabilisation-and-association-agreement/?lang=en
-categories:
-  - title: Emballasje og etiketter for matkontakt
-    text: Emballasje, folie og etiketter fra serbiske produsenter som oppfyller kravene til materialer i kontakt med mat.
-  - title: Metallbearbeiding og maskinering
-    text: Platearbeid, sveiste sammenstillinger og maskinerte deler etter dine tegninger.
-  - title: Kabelsett og elektromontasje
-    text: Kabelsett, kabelmontasjer og elektriske delmontasjer etter din spesifikasjon.
-  - title: Produkter fra Skandinavia og EU til Serbia
-    text: Den andre veien. Jeg hjelper skandinaviske og europeiske bedrifter med å finne kunder og partnere i Serbia.
-  - title: Fusjoner og oppkjøp
-    text: Oppkjøp og fusjoner begge veier. Jeg er mellomledd og koordinator.
+description: B2B-salg og kundeservice på norsk, drevet fra Serbia. Prospektering, bookede møter, oppfølging og kundeservice fra et norsktalende team, med én kontaktperson.
+heading: B2B-salg og kundeservice på norsk. Drevet fra Serbia.
+lead: Prospektering, bookede møter, oppfølging og kundeservice, utført av et norsktalende team, med meg som din ene kontaktperson.
 items:
-  - title: For innkjøpere i Skandinavia
-    text: En kortliste over de beste serbiske produsentene for din del, med dokumenter og sertifikater kontrollert, levert pris og prøver. Gratis når jeg kommer til deg med en fabrikk jeg representerer, eller en betalt leverandørvurdering når du ber meg finne leverandører for deg.
-    href: /no/buyers/
-  - title: For produsenter i Serbia
-    text: Markedsvurdering, markedsundersøkelse og markedsinngang. Et gratis første møte, en markedsrapport basert på faktiske samtaler med innkjøpere, og deretter strategi og gjennomføring av markedsinngangen, med leadgenerering og en salgspipeline jeg bygger og følger opp, men bare hvis du bestemmer deg for å gå videre.
-    href: /no/manufacturers/
-  - title: Inn i Serbia, og fusjoner begge veier
-    text: Jeg hjelper skandinaviske og europeiske bedrifter med å finne kunder, leverandører og partnere i Serbia på samme måte, ved å gå bredt ut i markedet og så velge de beste. Ved oppkjøp og fusjoner er jeg mellomledd og koordinator. Jeg finner motparten og koordinerer advokater og andre fagfolk på dine vegne.
-    href: /no/contact/
+  - title: B2B-salg på norsk
+    text: Salgsstrategi og konsulentbistand, prospektering, samtaler og bookede møter. Deretter velger dere. Dere tar møtene selv, vi sitter med i møtene, eller vi lukker salget for dere.
+    href: /no/sales/
+  - title: Kundeservice på norsk
+    text: Telefon, e-post, chat og sosiale medier, håndtert for bedriften din av teamet vårt i Serbia. På telefon på norsk og engelsk. Skriftlig på norsk, svensk, dansk og engelsk.
+    href: /no/customer-service/
+proofs:
+  - title: Norsk som morsmål
+    text: Jeg er norsk og serbisk statsborger, har begge språk som morsmål og snakker flytende engelsk, med 5 års erfaring fra salg og ledelse, blant annet B2B-salg til norske bedrifter.
+  - title: Et team med bredde
+    text: Vi er et kjerneteam på tre, med erfaring fra salg, kundeservice og IT i ulike bransjer. Vi setter oss raskt inn i din, og når jobben krever flere folk, rekrutterer vi dem.
+  - title: Serbisk kostnadsnivå
+    text: Arbeidet gjøres i Serbia, til serbisk kostnadsnivå. Jeg oppgir ikke priser her. Etter det første møtet får dere et skriftlig tilbud for deres tilfelle.
+  - title: Én kontakt, rett beskjed
+    text: Uansett hvem som gjør jobben, forholder dere dere til meg, på norsk. Jeg sier fra med en gang når det er nytt, godt eller dårlig. Vi lover ikke resultater. Vi lover arbeidet, skikkelig gjort.
+steps:
+  - title: Et gratis første møte
+    text: Du forteller meg hva dere selger, hvem kundene er og hva dere trenger hjelp til.
+  - title: Et skriftlig tilbud
+    text: Hva vi skal gjøre, hvem som gjør det og hvordan dere betaler, satt opp for deres tilfelle før dere forplikter dere til noe.
+  - title: Oppsett og opplæring
+    text: Vi lærer oss produktene, systemene og tonen deres før vi snakker med en eneste kunde.
+  - title: Drift og oppfølging
+    text: Vi gjør jobben, og jeg er kontaktpersonen din så lenge vi samarbeider.
 ---

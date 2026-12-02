@@ -1,41 +1,31 @@
 ---
 title: Viktorious Global
-description: Serbian manufacturing for Scandinavian industry. One Norwegian-speaking contact, from first drawing to delivery.
-heading: Serbian manufacturing for Scandinavian industry.
-lead: One Norwegian-speaking contact, from first drawing to delivery.
-proofs:
-  - title: Native in Norwegian and Serbian
-    text: I am a Norwegian and Serbian citizen, native in both languages and fluent in English, with 5 years in sales and management, including B2B sales to Norwegian companies.
-  - title: In person, in both countries
-    text: I meet production partners and buyers face to face on your behalf, or travel with you and interpret both ways between Norwegian, Serbian and English.
-  - title: A wide network, used when it counts
-    text: My network in Norway and Serbia is wide and varied. When it helps, I use it to open doors for you.
-  - title: Duty-free trade with proof of origin
-    text: Industrial goods that qualify as Serbian origin enter Norway under the EFTA–Serbia Free Trade Agreement, and Sweden, Denmark and Finland under the EU–Serbia Stabilisation and Association Agreement, without customs duty when they travel with valid proof of origin.
-    sources:
-      - label: EFTA–Serbia FTA
-        href: https://www.efta.int/trade-relations/free-trade-network/serbia
-      - label: EU–Serbia SAA
-        href: https://europa.rs/serbia-and-the-eu/key-documents/stabilisation-and-association-agreement/?lang=en
-categories:
-  - title: Food-contact packaging and labels
-    text: Packaging, films and labels from Serbian producers that work to food-contact requirements.
-  - title: Metal fabrication and machining
-    text: Sheet metal, welded assemblies and machined parts made to your drawings.
-  - title: Cable harnesses and electrical assembly
-    text: Harnesses, cable assemblies and electrical sub-assemblies built to your specification.
-  - title: Scandinavian and EU products into Serbia
-    text: The other direction. I help Scandinavian and EU companies find buyers and partners in Serbia.
-  - title: Mergers and acquisitions
-    text: Buyouts and mergers in both directions. I act as intermediary and coordinator.
+description: B2B sales and customer service in Norwegian, run from Serbia. Prospecting, booked meetings, follow-up and customer care by a Norwegian-speaking team, with one contact.
+heading: B2B sales and customer service in Norwegian. Run from Serbia.
+lead: Prospecting, booked meetings, follow-up and customer care, handled by a Norwegian-speaking team, with me as your one contact.
 items:
-  - title: For buyers in Scandinavia
-    text: A shortlist of the best Serbian production partners for your part, documents and certificates checked, landed cost and samples. Free when I bring you a factory I represent, or a paid supplier assessment when you ask me to search for you.
-    href: /en/buyers/
-  - title: For manufacturers in Serbia
-    text: Market assessment, market research and market entry. A free first meeting, a market report built on real calls to buyers, then entry strategy and execution, with lead generation and a managed sales pipeline, only if you decide to go ahead.
-    href: /en/manufacturers/
-  - title: Into Serbia, and mergers both ways
-    text: I help Scandinavian and EU companies find buyers, suppliers and partners in Serbia the same way, with outreach across the market and then the best options. In buyouts and mergers I act as intermediary and coordinator, finding the other side and coordinating lawyers and other professionals on your behalf.
-    href: /en/contact/
+  - title: B2B sales in Norwegian
+    text: Sales strategy and consulting, prospecting, calls and booked meetings. After that you choose. You take the meetings yourself, we sit in with you, or we close the deal for you.
+    href: /en/sales/
+  - title: Customer service in Norwegian
+    text: Phone, email, chat and social media, handled for your company by our team in Serbia. On the phone in Norwegian and English. In writing in Norwegian, Swedish, Danish and English.
+    href: /en/customer-service/
+proofs:
+  - title: Native in Norwegian
+    text: I am a Norwegian and Serbian citizen, native in both languages and fluent in English, with 5 years in sales and management, including B2B sales to Norwegian companies.
+  - title: A team with range
+    text: We are a core team of three, with experience in sales, customer care and IT from different industries. We adapt quickly to yours, and when the work needs more people, we recruit them.
+  - title: Serbian cost levels
+    text: The work is done in Serbia, at Serbian cost levels. I do not publish prices. After the first meeting you get a written proposal for your case.
+  - title: One contact, straight news
+    text: Whoever does the work, you deal with me, in Norwegian. I tell you straight away when there is news, good or bad. We do not promise results. We promise the work, done properly.
+steps:
+  - title: A free first meeting
+    text: You tell me what you sell, who your customers are and what you need help with.
+  - title: A written proposal
+    text: What we will do, who does it and how you pay, set out for your case before you commit to anything.
+  - title: Set-up and training
+    text: We learn your products, your systems and your tone of voice before we speak to a single customer.
+  - title: Running and follow-up
+    text: We do the work, and I stay your contact for as long as we work together.
 ---

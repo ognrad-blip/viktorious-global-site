@@ -1,41 +1,31 @@
 ---
 title: Viktorious Global
-description: Proizvodnja iz Srbije za skandinavsku industriju. Jedna kontakt osoba koja govori norveški, od prvog crteža do isporuke.
-heading: Proizvodnja iz Srbije za skandinavsku industriju.
-lead: Jedna kontakt osoba koja govori norveški, od prvog crteža do isporuke.
-proofs:
-  - title: Norveški i srpski kao maternji
-    text: Državljanin sam Norveške i Srbije, oba jezika su mi maternja, a tečno govorim i engleski. Imam 5 godina iskustva u prodaji i menadžmentu, uključujući B2B prodaju norveškim firmama.
-  - title: Lično, u obe zemlje
-    text: U vaše ime se lično sastajem sa proizvođačima i kupcima, ili putujem sa vama i prevodim u oba smera između norveškog, srpskog i engleskog.
-  - title: Široka mreža kontakata, kada je potrebna
-    text: Moja mreža kontakata u Norveškoj i Srbiji je široka i raznovrsna. Kada to pomaže, koristim je da vam otvorim vrata.
-  - title: Trgovina bez carine uz dokaz o poreklu
-    text: Industrijska roba srpskog porekla ulazi u Norvešku po Sporazumu o slobodnoj trgovini između Srbije i EFTA, a u Švedsku, Dansku i Finsku po Sporazumu o stabilizaciji i pridruživanju između Srbije i EU, bez carine, kada uz nju ide važeći dokaz o poreklu.
-    sources:
-      - label: Sporazum Srbija–EFTA
-        href: https://www.efta.int/trade-relations/free-trade-network/serbia
-      - label: SSP Srbija–EU
-        href: https://europa.rs/serbia-and-the-eu/key-documents/stabilisation-and-association-agreement/?lang=en
-categories:
-  - title: Ambalaža i etikete za kontakt sa hranom
-    text: Ambalaža, folije i etikete srpskih proizvođača koji rade po zahtevima za materijale u kontaktu sa hranom.
-  - title: Metaloprerada i mašinska obrada
-    text: Obrada lima, zavareni sklopovi i mašinski obrađeni delovi po vašim crtežima.
-  - title: Kablovski setovi i elektromontaža
-    text: Kablovski setovi, kablovski sklopovi i električni podsklopovi po vašoj specifikaciji.
-  - title: Proizvodi iz Skandinavije i EU za Srbiju
-    text: Drugi smer. Pomažem firmama iz Skandinavije i EU da pronađu kupce i partnere u Srbiji.
-  - title: Spajanja i preuzimanja
-    text: Preuzimanja i spajanja firmi u oba smera. Radim kao posrednik i koordinator.
+description: B2B prodaja i korisnička podrška na norveškom jeziku, iz Srbije. Pronalaženje kupaca, zakazani sastanci, praćenje i briga o kupcima, uz tim koji govori norveški i jednu kontakt osobu.
+heading: B2B prodaja i korisnička podrška na norveškom. Iz Srbije.
+lead: Pronalaženje kupaca, zakazani sastanci, praćenje i briga o kupcima, uz tim koji govori norveški i mene kao vašu jednu kontakt osobu.
 items:
-  - title: Za kupce u Skandinaviji
-    text: Uži izbor najboljih proizvođača iz Srbije za vaš deo, sa proverenim dokumentima i sertifikatima, cenom franko kupac i uzorcima. Besplatno kada vam ja predstavim fabriku koju zastupam, ili plaćena procena dobavljača kada od mene tražite da pronađem dobavljače za vas.
-    href: /sr/buyers/
-  - title: Za proizvođače u Srbiji
-    text: Procena tržišta, istraživanje tržišta i izlazak na tržište. Besplatan prvi sastanak, izveštaj o tržištu zasnovan na stvarnim razgovorima sa kupcima, a zatim strategija i sprovođenje izlaska na tržište, sa pronalaženjem kupaca i vođenjem prodajnog procesa, samo ako odlučite da idemo dalje.
-    href: /sr/manufacturers/
-  - title: Ulazak u Srbiju, i spajanja u oba smera
-    text: Firmama iz Skandinavije i EU pomažem da na isti način pronađu kupce, dobavljače i partnere u Srbiji, tako što se obratim širokom krugu firmi na tržištu i izdvojim najbolje. Kod preuzimanja i spajanja radim kao posrednik i koordinator. Pronalazim drugu stranu i u vaše ime koordiniram advokate i druge stručnjake.
-    href: /sr/contact/
+  - title: B2B prodaja na norveškom
+    text: Prodajna strategija i konsalting, pronalaženje kupaca, pozivi i zakazani sastanci. Posle toga birate vi. Sastanke vodite sami, mi smo uz vas na sastancima, ili mi zaključujemo posao umesto vas.
+    href: /sr/sales/
+  - title: Korisnička podrška na norveškom
+    text: Telefon, imejl, čet i društvene mreže, koje za vašu firmu vodi naš tim u Srbiji. Telefonom na norveškom i engleskom. Pisano na norveškom, švedskom, danskom i engleskom.
+    href: /sr/customer-service/
+proofs:
+  - title: Norveški kao maternji jezik
+    text: Državljanin sam Norveške i Srbije, oba jezika su mi maternja i tečno govorim engleski, sa 5 godina iskustva u prodaji i menadžmentu, uključujući B2B prodaju norveškim firmama.
+  - title: Tim sa širokim iskustvom
+    text: Mi smo osnovni tim od troje, sa iskustvom u prodaji, korisničkoj podršci i IT-u iz različitih industrija. Brzo se prilagođavamo vašoj, a kada posao traži više ljudi, zapošljavamo ih.
+  - title: Troškovi na srpskom nivou
+    text: Posao se obavlja u Srbiji, po troškovima na srpskom nivou. Cene ne objavljujem. Posle prvog sastanka dobijate pisanu ponudu za vaš slučaj.
+  - title: Jedan kontakt, otvoreno
+    text: Ko god da radi posao, vi komunicirate sa mnom, na norveškom. Javljam odmah kada ima vesti, dobrih ili loših. Ne obećavamo rezultate. Obećavamo posao, urađen kako treba.
+steps:
+  - title: Besplatan prvi sastanak
+    text: Kažete mi šta prodajete, ko su vam kupci i u čemu vam treba pomoć.
+  - title: Pisana ponuda
+    text: Šta ćemo raditi, ko to radi i kako plaćate, napisano za vaš slučaj pre nego što se na bilo šta obavežete.
+  - title: Priprema i obuka
+    text: Učimo vaše proizvode, vaše sisteme i vaš ton pre nego što razgovaramo i sa jednim kupcem.
+  - title: Rad i praćenje
+    text: Mi radimo posao, a ja ostajem vaš kontakt dok god sarađujemo.
 ---

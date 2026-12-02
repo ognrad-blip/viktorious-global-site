@@ -16,6 +16,8 @@ This notice is written to meet both the EU General Data Protection Regulation ([
 
 ## What the forms collect
 
+**Sales or customer service enquiry:** name, company, role, email, phone, what you need help with, what you sell and who your customers are, channels, rough volumes and when you would like to start.
+
 **Buyer request for quote:** name, company, role, email, phone, country, a description of what you need, volumes, any files you upload (drawings, specifications), and whether you need an NDA.
 
 **Manufacturer enquiry:** name, company, PIB, role, email, phone, products, certificates and the market you are interested in.
@@ -41,6 +43,12 @@ I do not use tracking cookies. If analytics are added, they will be cookieless a
 - **Service providers** that process data for me: the form service ([Tally](https://tally.so/help/privacy-policy)), email ([Google Workspace or Zoho, to be decided]) and website hosting (Vercel).
 
 I do not sell personal data or use it for advertising.
+
+## When we work for a client
+
+This notice covers the data you send me through this website. When we run sales or customer service for a client, we handle that client's customer data on the client's behalf and on their instructions, as their data processor, under a written data processing agreement. The client's own privacy notice tells their customers how that data is used.
+
+> **For lawyer review:** the data processing agreement template, and the transfer mechanism for client data handled in Serbia, which is outside the EEA.
 
 ## How long I keep it
 

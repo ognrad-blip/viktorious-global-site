@@ -25,7 +25,7 @@ const fullTitle = title === 'Viktorious Global' ? title : `${title} | Viktorious
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {alternates && langs.map((l) => <link rel="alternate" hreflang={hreflang[l]} href={new URL(swapLang(path, l), Astro.site)} />)}
-    {alternates && <link rel="alternate" hreflang="x-default" href={new URL(swapLang(path, 'en'), Astro.site)} />}
+    {alternates && <link rel="alternate" hreflang="x-default" href={new URL(swapLang(path, 'no'), Astro.site)} />}
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />

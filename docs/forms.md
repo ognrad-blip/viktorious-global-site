@@ -1,6 +1,15 @@
 # Tally forms to create
 
-Create both in Tally (free plan includes file upload). Paste each form ID into `src/data/site.ts` (`forms.buyerRfq`, `forms.manufacturer`). Send notifications to the company email.
+Create all three in Tally (free plan includes file upload). Paste each form ID into `src/data/site.ts` (`forms.sales`, `forms.buyerRfq`, `forms.manufacturer`). Send notifications to the company email.
+
+## 0. Sales or customer service enquiry (main form, shown first)
+- Name (required), Company (required), Role
+- Email (required), Phone
+- What do you need help with? (Sales / Customer service / Both)
+- What do you sell, and who are your customers? (long text)
+- Channels (Phone / Email / Chat / Social media) and rough volumes
+- When would you like to start?
+- Checkbox (required): privacy notice acknowledgement
 
 ## 1. Buyer request for quote
 - Name (required), Company (required), Role, Country (Norway / Sweden / Denmark / Finland / Iceland / Other)
