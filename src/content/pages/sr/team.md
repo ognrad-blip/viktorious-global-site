@@ -19,6 +19,10 @@ members:
     links:
       - label: LinkedIn
         href: https://www.linkedin.com/in/milica-miljus-17111994mc/
+  - name: Åsmund Andreassen
+    initials: ÅA
+    role: Specijalista za korisničku podršku i prodajni navigator
+    text: Åsmund živi u Norveškoj i ima deset godina iskustva u korisničkoj podršci i prodaji. Sa kupcima naših klijenata radi na norveškom, i u korisničkoj podršci i u prodaji.
   - name: Srđan Mijušković
     initials: SM
     role: IT i AI · tehnički produkt menadžer za AI sisteme

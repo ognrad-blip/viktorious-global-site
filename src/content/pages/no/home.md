@@ -14,7 +14,7 @@ proofs:
   - title: Norsk som morsmål
     text: Jeg leder arbeidet. Jeg er norsk og serbisk statsborger, har begge språkene som morsmål og snakker flytende engelsk. Jeg har fem års erfaring fra salg og ledelse, blant annet med B2B-salg til norske bedrifter.
   - title: Et team dere kan møte
-    text: Vi er et kjerneteam på tre med erfaring fra salg, kundeservice og IT i mange bransjer, og vi henter inn flere folk når jobben krever det. Før dere bestemmer dere, kan dere møte hver enkelt av oss, alene eller samlet, og intervjue oss på norsk.
+    text: Vi er et kjerneteam på fire, i Serbia og Norge, med erfaring fra salg, kundeservice og IT i mange bransjer, og vi henter inn flere folk når jobben krever det. Før dere bestemmer dere, kan dere møte hver enkelt av oss, alene eller samlet, og intervjue oss på norsk.
   - title: Serbisk kostnadsnivå
     text: Arbeidet gjøres i Serbia, med serbisk kostnadsnivå. Prisene står ikke på nettsiden. Etter det første møtet får dere et skriftlig tilbud tilpasset bedriften deres.
   - title: Én kontakt, ærlige beskjeder
