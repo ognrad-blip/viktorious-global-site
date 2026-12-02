@@ -6,7 +6,8 @@ import PageHead from '../../components/PageHead.astro';
 import { rich } from '../../lib/text';
 import { Image } from 'astro:assets';
 import ognjenOffice from '../../assets/photos/ognjen-office.jpg';
-const photos: Record<string, ImageMetadata> = { 'ognjen-office': ognjenOffice };
+import ognjenWindow from '../../assets/photos/ognjen-window.jpg';
+const photos: Record<string, ImageMetadata> = { 'ognjen-office': ognjenOffice, 'ognjen-window': ognjenWindow };
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;

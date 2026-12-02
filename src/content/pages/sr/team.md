@@ -6,7 +6,7 @@ lead: Iza firme Viktorious Global stoji mali tim ljudi kojima verujem. Svako od 
 members:
   - name: Ognjen Radaković
     initials: OR
-    photo: ognjen-office
+    photo: ognjen-window
     role: Osnivač · strategija i vaš kontakt
     text: Vodim strategiju i prodaju za naše klijente u Norveškoj, kao i trgovinu između Srbije i Skandinavije. Ja sam vaša jedina kontakt osoba, na srpskom, norveškom ili engleskom.
     links:
