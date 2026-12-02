@@ -8,7 +8,7 @@ members:
     initials: OR
     photo: ognjen-office
     role: Osnivač · strategija i vaš kontakt
-    text: Vodim strategiju i trgovinu između Srbije i Skandinavije, obilazim fabrike i sastajem se sa kupcima. Ja sam vaša jedina kontakt osoba, na srpskom, norveškom ili engleskom.
+    text: Vodim strategiju i prodaju za naše klijente u Norveškoj, kao i trgovinu između Srbije i Skandinavije. Ja sam vaša jedina kontakt osoba, na srpskom, norveškom ili engleskom.
     links:
       - label: LinkedIn
         href: https://www.linkedin.com/in/ognjen-radakovic-53067319b/
@@ -50,4 +50,4 @@ cta:
   href: /sr/contact/
 ---
 
-Ova pravila važe za sve u timu i za svaki posao, bilo da je reč o trgovini, korisničkoj podršci, IT-u ili AI-ju.
+Ova pravila važe za sve u timu i za svaki posao, bilo da je reč o prodaji, korisničkoj podršci, trgovini, IT-u ili AI-ju.

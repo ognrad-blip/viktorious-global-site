@@ -8,7 +8,7 @@ members:
     initials: OR
     photo: ognjen-office
     role: Grunnlegger · strategi og din kontakt
-    text: Jeg leder strategien og handelen mellom Serbia og Skandinavia, besøker fabrikkene og møter innkjøperne. Jeg er din eneste kontaktperson, på norsk, serbisk eller engelsk.
+    text: Jeg leder strategien og salgsarbeidet for kundene våre i Norge, og handelen mellom Serbia og Skandinavia. Jeg er din eneste kontaktperson, på norsk, serbisk eller engelsk.
     links:
       - label: LinkedIn
         href: https://www.linkedin.com/in/ognjen-radakovic-53067319b/
@@ -50,4 +50,4 @@ cta:
   href: /no/contact/
 ---
 
-Reglene under gjelder for alle i teamet og for hvert oppdrag, enten det er handel, kundeservice, IT eller AI.
+Reglene under gjelder for alle i teamet og for hvert oppdrag, enten det er salg, kundeservice, handel, IT eller AI.

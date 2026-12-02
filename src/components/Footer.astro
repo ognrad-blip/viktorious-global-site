@@ -1,13 +1,13 @@
 ---
 import { companyFor } from '../data/site';
-import { langFromUrl, navFor, t } from '../i18n';
+import { langFromUrl, footerNavFor, t } from '../i18n';
 import { rich } from '../lib/text';
 import Logo from './Logo.astro';
 const year = new Date().getFullYear();
 const lang = langFromUrl(Astro.url);
 const ui = t(lang);
 const f = ui.footer;
-const nav = navFor(lang);
+const nav = footerNavFor(lang);
 const company = companyFor(lang);
 const rows: [string, string][] = [
   [f.rows.company, company.legalName],

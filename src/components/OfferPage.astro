@@ -1,0 +1,56 @@
+---
+// Shared layout for the two main offers: /sales and /customer-service.
+import { getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { t, type Lang } from '../i18n';
+import PageHead from './PageHead.astro';
+import Steps from './Steps.astro';
+import Faq from './Faq.astro';
+import { rich } from '../lib/text';
+interface Props { lang: Lang; slug: 'sales' | 'customer-service' }
+const { lang, slug } = Astro.props;
+const ui = t(lang).offer;
+const d = (await getEntry('pages', `${lang}/${slug}`))!.data;
+const pad = (i: number) => String(i + 1).padStart(2, '0');
+---
+<Base title={d.title} description={d.description}>
+  <PageHead dark eyebrow={slug === 'sales' ? ui.salesEyebrow : ui.csEyebrow} heading={d.heading} lead={d.lead}>
+    {d.cta && <a href={d.cta.href} class="btn btn-copper mt-10">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>}
+  </PageHead>
+
+  <section class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40" aria-labelledby="what">
+    <div class="md:col-span-4">
+      <p class="eyebrow"><span class="n">01</span>{ui.whatEyebrow}</p>
+      <h2 id="what" class="h-section mt-4">{d.whatHeading}</h2>
+      {d.guarantee && <p class="mt-8 border-l-2 border-copper pl-5 text-[0.95rem] leading-relaxed text-ink" set:html={rich(d.guarantee)} />}
+    </div>
+    <ol class="border-t border-line md:col-span-8">
+      {d.items?.map((p, i) => (
+        <li class="grid grid-cols-[3rem_1fr] gap-x-4 border-b border-line py-6 sm:grid-cols-[3.5rem_minmax(0,14rem)_1fr] sm:gap-x-6">
+          <span class="num pt-0.5 text-sm font-semibold text-muted">{pad(i)}</span>
+          <h3 class="text-lg font-semibold tracking-tight text-fjord">{p.title}</h3>
+          <p class="col-start-2 mt-2 leading-relaxed text-muted sm:col-start-3 sm:mt-0" set:html={rich(p.text)} />
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="border-y border-line bg-white" aria-labelledby="start">
+    <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
+      <p class="eyebrow"><span class="n">02</span>{ui.startEyebrow}</p>
+      <h2 id="start" class="h-section mt-4 max-w-2xl">{d.startHeading}</h2>
+      <div class="mt-16 md:mt-20">{d.steps && <Steps steps={d.steps} cols={4} />}</div>
+    </div>
+  </section>
+
+  {d.faq && <Faq items={d.faq} n="03" />}
+
+  {d.cta && (
+    <div class="mx-auto max-w-7xl px-4 sm:px-8">
+      <div class="flex flex-col gap-6 border-t-2 border-fjord pt-10 sm:flex-row sm:items-center sm:justify-between">
+        <p class="h-section">{ui.ready}</p>
+        <a href={d.cta.href} class="btn btn-copper">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  )}
+</Base>

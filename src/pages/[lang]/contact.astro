@@ -16,7 +16,16 @@ const d = page.data;
 <Base title={d.title} description={d.description}>
   <PageHead heading={d.heading} lead={d.lead} />
 
-  <div class="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-8 md:py-24 lg:grid-cols-2">
+  <div class="mx-auto max-w-7xl px-4 pt-16 sm:px-8 md:pt-24">
+    <section id="sales" class="scroll-mt-24 border-t-2 border-copper bg-white p-6 sm:p-8" aria-labelledby="sales-h">
+      <p class="eyebrow">{ui.salesEyebrow}</p>
+      <h2 id="sales-h" class="mt-1 text-2xl font-semibold tracking-tight text-fjord">{ui.salesHeading}</h2>
+      <p class="mt-2 max-w-2xl text-sm text-muted">{ui.salesNote}</p>
+      <div class="mt-5 max-w-3xl"><TallyForm formId={forms.sales} title={ui.salesTitle} fields={ui.salesFields} /></div>
+    </section>
+  </div>
+
+  <div class="mx-auto grid max-w-7xl gap-10 px-4 py-10 sm:px-8 md:pb-24 lg:grid-cols-2">
     <section id="buyer" class="scroll-mt-24 border-t-2 border-fjord bg-white p-6 sm:p-8" aria-labelledby="buyer-h">
       <p class="eyebrow">{ui.buyerEyebrow}</p>
       <h2 id="buyer-h" class="mt-1 text-2xl font-semibold tracking-tight text-fjord">{ui.buyerHeading}</h2>

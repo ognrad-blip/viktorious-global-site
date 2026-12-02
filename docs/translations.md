@@ -35,6 +35,12 @@ the English, change the other two as well.
 | cable harnesses | kabelsett | kablovski setovi |
 | metal fabrication and machining | metallbearbeiding og maskinering | metaloprerada i mašinska obrada |
 | more services | flere tjenester | ostale usluge |
+| sales strategy and consulting | salgsstrategi og konsulentbistand | prodajna strategija i konsalting |
+| prospecting | prospektering | pronalaženje kupaca |
+| booked meetings | bookede møter | zakazani sastanci |
+| close the deal | lukke salget | zaključiti posao |
+| customer service | kundeservice | korisnička podrška |
+| data processing agreement | databehandleravtale | ugovor o obradi podataka |
 | AI product managers and developers | AI-produktledere og utviklere | AI produkt menadžeri i programeri |
 | customer service centre | kundesenter | centar za korisničku podršku |
 | at Serbian cost levels | til serbisk kostnadsnivå | po troškovima na srpskom nivou |
@@ -52,4 +58,4 @@ Norwegian uses *du*, and *dere* where a company is meant.
 - The Serbian privacy notice cites the matching article of the Serbian law
   (čl. 12 st. 1 ZZPL) next to each GDPR legal basis. Still marked for lawyer review.
 - City names: Göteborg and København in Norwegian, Geteborg and Kopenhagen in Serbian.
-- `/` still redirects to `/en/`.
+- `/` redirects to `/no/` since 2 Dec 2026: Norwegian is the main language, because the main offers (B2B sales and customer service in Norwegian) are for Norwegian companies. English and Serbian are the side versions.

@@ -20,9 +20,10 @@ export const company = {
   domain: 'viktoriousglobal.com',
 };
 
-// Tally form IDs. Create the two forms in Tally (see docs/forms.md) and paste
+// Tally form IDs. Create the three forms in Tally (see docs/forms.md) and paste
 // the ID from the share link, e.g. https://tally.so/r/wA1bCd -> 'wA1bCd'.
 export const forms = {
+  sales: '',
   buyerRfq: '',
   manufacturer: '',
 };

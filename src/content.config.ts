@@ -13,6 +13,8 @@ const pages = defineCollection({
     description: z.string(),
     heading: z.string(),
     lead: z.string().optional(),
+    whatHeading: z.string().optional(),
+    startHeading: z.string().optional(),
     items: z.array(item).optional(),
     proofs: z.array(item.extend({ sources: z.array(z.object({ label: z.string(), href: z.string() })).optional() })).optional(),
     categories: z.array(item).optional(),

@@ -1,9 +1,9 @@
 ---
 import { rich } from '../lib/text';
-interface Props { steps: { title: string; text: string }[] }
-const { steps } = Astro.props;
+interface Props { steps: { title: string; text: string }[]; cols?: 4 | 5 }
+const { steps, cols = 5 } = Astro.props;
 ---
-<ol class="grid gap-10 sm:grid-cols-2 lg:grid-cols-5 lg:gap-8">
+<ol class:list={['grid gap-10 sm:grid-cols-2 lg:gap-8', cols === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-5']}>
   {steps.map((s, i) => (
     <li class="border-t-2 border-fjord pt-5">
       <span class="num text-sm font-semibold text-copper">{String(i + 1).padStart(2, '0')}</span>

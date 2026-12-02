@@ -2,16 +2,22 @@
 import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { langPaths, t, type Lang } from '../../i18n';
-import MapLine from '../../components/MapLine.astro';
+import Steps from '../../components/Steps.astro';
 import { rich } from '../../lib/text';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const ui = t(lang).home;
-const cities = t(lang).map.cities;
 const page = (await getEntry('pages', `${lang}/home`))!;
 const d = page.data;
+const team = (await getEntry('pages', `${lang}/team`))!.data.members ?? [];
 const pad = (i: number) => String(i + 1).padStart(2, '0');
+const alsoLinks = [
+  { href: `/${lang}/trade/`, label: ui.alsoTrade },
+  { href: `/${lang}/buyers/`, label: ui.alsoBuyers },
+  { href: `/${lang}/manufacturers/`, label: ui.alsoMakers },
+  { href: `/${lang}/services/`, label: ui.alsoAi },
+];
 ---
 <Base title={d.title} description={d.description}>
   <!-- Hero -->
@@ -19,114 +25,97 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
     <div aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-[0.07]" style="background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:56px 56px;"></div>
     <div class="relative mx-auto grid max-w-7xl gap-12 px-4 pt-20 pb-24 sm:px-8 md:grid-cols-12 md:items-end md:pt-32 md:pb-36">
       <div class="md:col-span-10">
-        <p class="eyebrow">{ui.route}</p>
+        <p class="eyebrow">{ui.eyebrow}</p>
         <h1 class="display mt-6 text-[2.6rem] sm:text-6xl lg:text-[4.6rem]">{d.heading}</h1>
         <p class="mt-7 max-w-xl text-lg leading-relaxed text-fjord-100 sm:text-xl">{d.lead}</p>
         <div class="mt-10 flex flex-col gap-3 sm:flex-row">
-          <a href={`/${lang}/buyers/`} class="btn btn-copper">{ui.buyBtn} <span class="arr" aria-hidden="true">→</span></a>
-          <a href={`/${lang}/manufacturers/`} class="btn btn-ghost-light">{ui.makeBtn} <span class="arr" aria-hidden="true">→</span></a>
+          <a href={`/${lang}/sales/`} class="btn btn-copper">{ui.salesBtn} <span class="arr" aria-hidden="true">→</span></a>
+          <a href={`/${lang}/customer-service/`} class="btn btn-ghost-light">{ui.csBtn} <span class="arr" aria-hidden="true">→</span></a>
         </div>
+        <p class="mt-8 text-[0.95rem]"><a href={`/${lang}/trade/`} class="text-fjord-100 underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-white">{ui.tradeLink} <span aria-hidden="true">→</span></a></p>
       </div>
     </div>
   </section>
 
-  <!-- Proofs -->
-  <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="why">
-    <p class="eyebrow"><span class="n">01</span>{ui.whyEyebrow}</p>
-    <h2 id="why" class="h-section mt-4 max-w-2xl">{ui.whyHeading}</h2>
-    <ol class="mt-16 md:mt-20 grid gap-10 md:grid-cols-2 md:gap-12 lg:grid-cols-4 lg:gap-10">
-      {d.proofs?.map((p, i) => (
-        <li class="border-t-2 border-fjord pt-6">
-          <span class="num text-sm font-semibold text-copper">{pad(i)}</span>
-          <h3 class="mt-3 text-xl font-semibold tracking-tight text-fjord">{p.title}</h3>
-          <p class="mt-3 leading-relaxed text-muted" set:html={rich(p.text)} />
-          {p.sources && (
-            <p class="mt-4 text-xs text-muted">{ui.sources} {p.sources.map((s, j) => (
-              <>{j > 0 && ' · '}<a href={s.href} class="underline decoration-line underline-offset-4 hover:text-fjord hover:decoration-fjord" rel="noopener">{s.label}</a></>
-            ))}</p>
-          )}
+  <!-- Two main offers -->
+  <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="offers">
+    <p class="eyebrow"><span class="n">01</span>{ui.offersEyebrow}</p>
+    <h2 id="offers" class="h-section mt-4 max-w-2xl">{ui.offersHeading}</h2>
+    <ul class="mt-16 grid gap-px bg-line md:mt-20 md:grid-cols-2">
+      {d.items?.map((it) => (
+        <li class="flex flex-col bg-white p-8 sm:p-10">
+          <h3 class="text-2xl font-semibold tracking-tight text-fjord">{it.title}</h3>
+          <p class="mt-4 flex-1 text-lg leading-relaxed text-muted" set:html={rich(it.text)} />
+          {it.href && <a href={it.href} class="link-arrow mt-8">{ui.readMore} <span aria-hidden="true">→</span></a>}
         </li>
       ))}
-    </ol>
+    </ul>
   </section>
 
-  <!-- Categories -->
-  <section class="border-y border-line bg-white" aria-labelledby="areas">
-    <div class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40">
-      <div class="md:col-span-4">
-        <p class="eyebrow"><span class="n">02</span>{ui.areasEyebrow}</p>
-        <h2 id="areas" class="h-section mt-4">{ui.areasHeading}</h2>
-        <p class="mt-5 max-w-sm leading-relaxed text-muted">{ui.areasNote}</p>
-      </div>
-      <ol class="border-t border-line md:col-span-8">
-        {d.categories?.map((c, i) => (
-          <li class="grid grid-cols-[3rem_1fr] gap-x-4 border-b border-line py-7 sm:grid-cols-[4rem_minmax(0,16rem)_1fr] sm:gap-x-8">
-            <span class="num pt-0.5 text-sm font-semibold text-muted">{pad(i)}</span>
-            <h3 class="text-lg font-semibold tracking-tight text-fjord">{c.title}</h3>
-            <p class="col-start-2 mt-2 leading-relaxed text-muted sm:col-start-3 sm:mt-0" set:html={rich(c.text)} />
+  <!-- Why us -->
+  <section class="border-y border-line bg-white" aria-labelledby="why">
+    <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
+      <p class="eyebrow"><span class="n">02</span>{ui.whyEyebrow}</p>
+      <h2 id="why" class="h-section mt-4 max-w-2xl">{ui.whyHeading}</h2>
+      <ol class="mt-16 grid gap-10 md:mt-20 md:grid-cols-2 md:gap-12 lg:grid-cols-4 lg:gap-10">
+        {d.proofs?.map((p, i) => (
+          <li class="border-t-2 border-fjord pt-6">
+            <span class="num text-sm font-semibold text-copper">{pad(i)}</span>
+            <h3 class="mt-3 text-xl font-semibold tracking-tight text-fjord">{p.title}</h3>
+            <p class="mt-3 leading-relaxed text-muted" set:html={rich(p.text)} />
           </li>
         ))}
       </ol>
-      {d.also && (
-        <div class="md:col-span-8 md:col-start-5">
-          <p class="eyebrow">{ui.also}</p>
-          <ul class="mt-5 grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
-            {d.also.map((c) => (
-              <li class="border-t border-line pt-4">
-                <h3 class="font-semibold tracking-tight text-fjord">{c.title}</h3>
-                <p class="mt-1 text-sm leading-relaxed text-muted">{c.text}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
     </div>
   </section>
 
-  <!-- Corridor -->
-  <section class="mx-auto grid max-w-7xl items-center gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40" aria-labelledby="road">
-    <div class="md:col-span-6">
-      <p class="eyebrow"><span class="n">03</span>{ui.roadEyebrow}</p>
-      <h2 id="road" class="h-section mt-4">{ui.roadHeading}</h2>
-      <p class="mt-8 flex items-baseline gap-4">
-        <span class="display text-7xl text-fjord sm:text-8xl">4–5</span>
-        <span class="text-lg leading-snug text-muted" set:html={ui.roadDays} />
-      </p>
-      <ul class="mt-10 grid grid-cols-2 border-t border-line text-[0.95rem] sm:grid-cols-4">
-        {cities.map((c) => (
-          <li class="border-b border-line py-3 font-medium text-fjord">{c}</li>
+  <!-- How we start -->
+  <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="start">
+    <p class="eyebrow"><span class="n">03</span>{ui.startEyebrow}</p>
+    <h2 id="start" class="h-section mt-4 max-w-2xl">{ui.startHeading}</h2>
+    <div class="mt-16 md:mt-20">{d.steps && <Steps steps={d.steps} cols={4} />}</div>
+  </section>
+
+  <!-- Team -->
+  <section class="bg-stone" aria-labelledby="team">
+    <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-32">
+      <p class="eyebrow"><span class="n">04</span>{ui.teamEyebrow}</p>
+      <h2 id="team" class="h-section mt-4 max-w-2xl">{ui.teamHeading}</h2>
+      <ul class="mt-12 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4">
+        {team.map((m) => (
+          <li class="bg-paper p-6">
+            <h3 class="font-semibold tracking-tight text-fjord">{m.name}</h3>
+            <p class="mt-1 text-sm leading-relaxed text-muted">{m.role}</p>
+          </li>
         ))}
       </ul>
-    </div>
-    <div class="md:col-span-5 md:col-start-8">
-      <div class="border border-line bg-white p-6 sm:p-8"><MapLine /></div>
+      <a href={`/${lang}/team/`} class="link-arrow mt-10">{ui.teamLink} <span aria-hidden="true">→</span></a>
     </div>
   </section>
 
-  <!-- Paths -->
-  <section class="bg-stone" aria-labelledby="paths">
-    <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
-      <p class="eyebrow"><span class="n">04</span>{ui.helpEyebrow}</p>
-      <h2 id="paths" class="h-section mt-4 max-w-2xl">{ui.helpHeading}</h2>
-      <ul class="mt-16 md:mt-20 grid gap-px bg-line md:grid-cols-3">
-        {d.items?.map((it) => (
-          <li class="flex flex-col bg-paper p-8">
-            <h3 class="text-xl font-semibold tracking-tight text-fjord">{it.title}</h3>
-            <p class="mt-4 flex-1 leading-relaxed text-muted" set:html={rich(it.text)} />
-            {it.href && <a href={it.href} class="link-arrow mt-8">{it.href.includes('contact') ? ui.getInTouch : ui.readMore} <span aria-hidden="true">→</span></a>}
-          </li>
+  <!-- Also: trade and AI -->
+  <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-32" aria-labelledby="also">
+    <div class="grid gap-10 md:grid-cols-12">
+      <div class="md:col-span-7">
+        <p class="eyebrow"><span class="n">05</span>{ui.alsoEyebrow}</p>
+        <h2 id="also" class="h-section mt-4">{ui.alsoHeading}</h2>
+        <p class="mt-6 max-w-xl leading-relaxed text-muted">{ui.alsoText}</p>
+      </div>
+      <ul class="border-t border-line md:col-span-4 md:col-start-9">
+        {alsoLinks.map((l) => (
+          <li class="border-b border-line"><a href={l.href} class="flex items-center justify-between gap-4 py-4 font-medium text-fjord hover:text-fjord-700">{l.label} <span aria-hidden="true" class="text-copper">→</span></a></li>
         ))}
       </ul>
     </div>
   </section>
 
   <!-- CTA -->
-  <section class="mx-auto max-w-7xl px-4 pt-24 sm:px-8 md:pt-40">
+  <section class="mx-auto max-w-7xl px-4 sm:px-8">
     <div class="grid gap-8 border-t-2 border-fjord pt-10 md:grid-cols-12 md:items-end">
       <h2 class="h-section md:col-span-7">{ui.ctaHeading}</h2>
       <div class="md:col-span-5">
         <p class="leading-relaxed text-muted">{ui.ctaText}</p>
-        <a href={`/${lang}/contact/`} class="btn btn-copper mt-6">{ui.ctaBtn} <span class="arr" aria-hidden="true">→</span></a>
+        <a href={`/${lang}/contact/#sales`} class="btn btn-copper mt-6">{ui.ctaBtn} <span class="arr" aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
