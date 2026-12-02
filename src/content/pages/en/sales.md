@@ -17,7 +17,7 @@ items:
   - title: With you in the meeting
     text: If you want the direct contact with the customer yourself, you lead and we assist, before, during and after the meeting.
   - title: Closing for you
-    text: If you would rather hand it over, we carry the dialogue all the way to a signed deal.
+    text: If you would rather hand it over, we carry the dialogue all the way to a signed deal. In Norway, Åsmund meets your customers in person.
   - title: Follow-up and pipeline
     text: Every lead gets a next step and an owner, so nothing falls through the cracks. We work in your CRM, or help you set one up.
 steps:

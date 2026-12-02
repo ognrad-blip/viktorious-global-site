@@ -19,6 +19,10 @@ members:
     links:
       - label: LinkedIn
         href: https://www.linkedin.com/in/milica-miljus-17111994mc/
+  - name: Åsmund Andreassen
+    initials: ÅA
+    role: Customer support specialist and sales navigator
+    text: Åsmund is based in Norway and has 10 years of experience in customer care and sales. He is our person on the ground in Norway, meeting clients in person and closing deals.
   - name: Srdjan Mijušković
     initials: SM
     role: IT and AI · technical PM for AI systems

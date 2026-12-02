@@ -81,9 +81,9 @@ const alsoLinks = [
     <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-32">
       <p class="eyebrow"><span class="n">04</span>{ui.teamEyebrow}</p>
       <h2 id="team" class="h-section mt-4 max-w-2xl">{ui.teamHeading}</h2>
-      <ul class="mt-12 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4">
-        {team.map((m) => (
-          <li class="bg-paper p-6">
+      <ul class:list={['mt-12 grid gap-px bg-line sm:grid-cols-2', team.length === 5 ? 'lg:grid-cols-5' : 'lg:grid-cols-4']}>
+        {team.map((m, i) => (
+          <li class:list={['bg-paper p-6', team.length % 2 === 1 && i === team.length - 1 && 'sm:col-span-2 lg:col-span-1']}>
             <h3 class="font-semibold tracking-tight text-fjord">{m.name}</h3>
             <p class="mt-1 text-sm leading-relaxed text-muted">{m.role}</p>
           </li>

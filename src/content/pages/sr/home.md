@@ -14,7 +14,7 @@ proofs:
   - title: Norveški mi je maternji jezik
     text: Ja vodim posao. Državljanin sam Norveške i Srbije, oba jezika su mi maternja, a engleski govorim tečno. Imam pet godina iskustva u prodaji i menadžmentu, između ostalog u B2B prodaji norveškim firmama.
   - title: Tim koji možete da upoznate
-    text: Jezgro tima čini troje ljudi sa iskustvom u prodaji, korisničkoj podršci i IT-u, iz mnogo različitih oblasti, a kada posao to traži, zapošljavamo nove. Pre nego što odlučite, možete da upoznate svakog od nas, pojedinačno ili zajedno, i da nas intervjuišete na norveškom.
+    text: Jezgro tima čini četvoro ljudi, u Srbiji i Norveškoj, sa iskustvom u prodaji, korisničkoj podršci i IT-u, iz mnogo različitih oblasti, a kada posao to traži, zapošljavamo nove. Pre nego što odlučite, možete da upoznate svakog od nas, pojedinačno ili zajedno, i da nas intervjuišete na norveškom.
   - title: Srpske cene
     text: Posao se radi u Srbiji, po srpskim troškovima. Cene nisu na sajtu. Posle prvog sastanka dobijate pisanu ponudu prilagođenu vašoj firmi.
   - title: Jedan kontakt, iskrene vesti

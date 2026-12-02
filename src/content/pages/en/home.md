@@ -14,7 +14,7 @@ proofs:
   - title: A native Norwegian in charge
     text: I lead the work. I am a Norwegian and Serbian citizen, native in both languages and fluent in English, with 5 years in sales and management, including B2B sales to Norwegian companies.
   - title: A team you can meet
-    text: We are a core team of three, with experience in sales, customer care and IT across many industries, and we recruit when the work needs more people. Before you decide, you can meet each of us, one by one or together, and interview us in Norwegian.
+    text: We are a core team of four, in Serbia and Norway, with experience in sales, customer care and IT across many industries, and we recruit when the work needs more people. Before you decide, you can meet each of us, one by one or together, and interview us in Norwegian.
   - title: Serbian cost levels
     text: The work is done in Serbia, at Serbian cost levels. Prices are not on the website. After the first meeting you get a written proposal made for your company.
   - title: One contact, straight news
