@@ -6,7 +6,7 @@ lead: Behind Viktorious Global is a small team of people I trust. Each of us doe
 members:
   - name: Ognjen Radaković
     initials: OR
-    photo: ognjen-office
+    photo: ognjen-window
     role: Founder · strategy and your contact
     text: I lead the strategy and the sales work for our clients in Norway, and the trade between Serbia and Scandinavia. I stay your one contact, in Norwegian, Serbian or English.
     links:
