@@ -3,12 +3,17 @@ import { rich } from '../lib/text';
 interface Props { steps: { title: string; text: string }[]; cols?: 4 | 5 }
 const { steps, cols = 5 } = Astro.props;
 ---
-<ol class:list={['grid gap-10 sm:grid-cols-2 lg:gap-8', cols === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-5']}>
-  {steps.map((s, i) => (
-    <li class="border-t-2 border-fjord pt-5">
-      <span class="num text-sm font-semibold text-copper">{String(i + 1).padStart(2, '0')}</span>
-      <h3 class="mt-2 text-lg font-semibold tracking-tight text-fjord">{s.title}</h3>
-      <p class="mt-2 text-[0.95rem] leading-relaxed text-muted" set:html={rich(s.text)} />
-    </li>
-  ))}
-</ol>
+<div class="relative">
+  <div aria-hidden="true" class="pointer-events-none absolute top-5 right-0 left-0 hidden h-px bg-gradient-to-r from-fjord/40 via-fjord/20 to-transparent lg:block"></div>
+  <ol class:list={['relative grid gap-5 sm:grid-cols-2 lg:gap-6', cols === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-5']}>
+    {steps.map((s, i) => (
+      <li class="group relative flex flex-col">
+        <span class="num relative z-10 flex h-10 w-10 items-center justify-center rounded-full border border-fjord/20 bg-paper text-sm font-semibold text-fjord transition-colors duration-500 group-hover:border-fjord group-hover:bg-fjord group-hover:text-white">{String(i + 1).padStart(2, '0')}</span>
+        <div class="card hover mt-6 flex-1 p-6">
+          <h3 class="text-lg font-semibold tracking-tight text-fjord">{s.title}</h3>
+          <p class="mt-3 text-[0.95rem] leading-relaxed text-muted" set:html={rich(s.text)} />
+        </div>
+      </li>
+    ))}
+  </ol>
+</div>

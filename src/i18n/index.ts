@@ -87,6 +87,7 @@ const en = {
     ctaHeading: 'Start with a conversation.',
     ctaText: 'The first meeting is free. Tell me what you need, and I will reply within one working day.',
     ctaBtn: 'Contact me',
+    tz: 'Same time zone', tzNote: 'When you are at work, so are we.', oslo: 'Oslo', belgrade: 'Belgrade', phone: 'Phone', written: 'Written', channels: ['Phone', 'Email', 'Chat', 'Social media'], channelsLabel: 'Channels we handle',
   },
   offer: {
     salesEyebrow: 'B2B sales in Norwegian',
@@ -294,6 +295,7 @@ const no: Ui = {
     ctaHeading: 'Start med en samtale.',
     ctaText: 'Det første møtet er gratis. Fortell meg hva dere trenger, så svarer jeg innen én virkedag.',
     ctaBtn: 'Kontakt meg',
+    tz: 'Samme tidssone', tzNote: 'Når dere er på jobb, er vi det også.', oslo: 'Oslo', belgrade: 'Beograd', phone: 'Telefon', written: 'Skriftlig', channels: ['Telefon', 'E-post', 'Chat', 'Sosiale medier'], channelsLabel: 'Kanaler vi håndterer',
   },
   offer: {
     salesEyebrow: 'B2B-salg på norsk',
@@ -499,6 +501,7 @@ const sr: Ui = {
     ctaHeading: 'Počnimo razgovorom.',
     ctaText: 'Prvi sastanak je besplatan. Recite mi šta vam treba, i javiću vam se u roku od jednog radnog dana.',
     ctaBtn: 'Kontaktirajte me',
+    tz: 'Ista vremenska zona', tzNote: 'Kada ste vi na poslu, i mi smo.', oslo: 'Oslo', belgrade: 'Beograd', phone: 'Telefon', written: 'Pisano', channels: ['Telefon', 'Imejl', 'Čet', 'Društvene mreže'], channelsLabel: 'Kanali koje pokrivamo',
   },
   offer: {
     salesEyebrow: 'B2B prodaja na norveškom',

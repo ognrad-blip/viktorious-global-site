@@ -31,16 +31,16 @@ const rows: [string, string][] = [
 <Base title={d.title} description={d.description}>
   <PageHead heading={d.heading} lead={d.lead} status={d.status} />
   <div class="mx-auto max-w-3xl px-4 py-16 sm:px-8 md:py-24">
-    <table class="w-full text-left text-[0.975rem]">
+    <div class="card px-6 py-2 sm:px-8"><table class="w-full text-left text-[0.975rem]">
       <tbody>
         {rows.map(([k, v]) => (
-          <tr class="border-b border-line">
+          <tr class="border-b border-line last:border-0">
             <th scope="row" class="w-2/5 py-3 pr-4 align-top font-medium text-muted">{k}</th>
-            <td class="py-3 align-top" set:html={rich(v)} />
+            <td class="py-3 align-top [overflow-wrap:anywhere]" set:html={rich(v)} />
           </tr>
         ))}
       </tbody>
-    </table>
+    </table></div>
     <div class="prose-vg mt-4"><Content /></div>
   </div>
 </Base>

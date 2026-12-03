@@ -1,6 +1,7 @@
 ---
 import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import CtaBand from '../../components/CtaBand.astro';
 import { langPaths, t, type Lang } from '../../i18n';
 import PageHead from '../../components/PageHead.astro';
 import { rich } from '../../lib/text';
@@ -23,12 +24,12 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
 
   {d.services?.map((s, i) => (
     <section id={s.id} class:list={['scroll-mt-20', i % 2 === 1 && 'border-y border-line bg-white']} aria-labelledby={`${s.id}-h`}>
-      <div class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40">
+      <div class="wrap section grid gap-12 md:grid-cols-12">
         <div class="md:col-span-5">
           <p class="eyebrow"><span class="n">{pad(i)}</span>{s.tag}</p>
-          <h2 id={`${s.id}-h`} class="h-section mt-4">{s.title}</h2>
+          <h2 id={`${s.id}-h`} class="h-section mt-5">{s.title}</h2>
           <p class="mt-6 leading-relaxed text-muted" set:html={rich(s.lead)} />
-          {s.note && <p class="mt-8 border-l-2 border-copper pl-5 text-[0.95rem] leading-relaxed text-ink" set:html={rich(s.note)} />}
+          {s.note && <p class="mt-8 border-l-2 border-fjord pl-5 text-[0.95rem] leading-relaxed text-ink" set:html={rich(s.note)} />}
         </div>
         <div class="md:col-span-7">
           <p class="eyebrow">{ui.howEyebrow}</p>
@@ -46,12 +47,5 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
     </section>
   ))}
 
-  {d.cta && (
-    <div class="mx-auto max-w-7xl px-4 pt-24 sm:px-8 md:pt-32">
-      <div class="flex flex-col gap-6 border-t-2 border-fjord pt-10 sm:flex-row sm:items-center sm:justify-between">
-        <p class="h-section">{ui.ready}</p>
-        <a href={d.cta.href} class="btn btn-copper">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  )}
+  {d.cta && <CtaBand heading={ui.ready} href={d.cta.href} label={d.cta.label} />}
 </Base>

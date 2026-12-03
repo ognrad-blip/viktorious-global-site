@@ -5,19 +5,21 @@ interface Props { items: { q: string; a: string }[]; n?: string }
 const { items, n } = Astro.props;
 const ui = t(langFromUrl(Astro.url)).faq;
 ---
-<section class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40" aria-labelledby="faq">
+<section class="wrap section grid gap-12 md:grid-cols-12" aria-labelledby="faq">
   <div class="md:col-span-4">
-    <p class="eyebrow">{n && <span class="n">{n}</span>}{ui.eyebrow}</p>
-    <h2 id="faq" class="h-section mt-4">{ui.heading}</h2>
+    <div class="md:sticky md:top-28">
+      <p class="eyebrow">{n && <span class="n">{n}</span>}{ui.eyebrow}</p>
+      <h2 id="faq" class="h-section mt-5">{ui.heading}</h2>
+    </div>
   </div>
-  <div class="border-t-2 border-fjord md:col-span-8">
+  <div class="space-y-3 md:col-span-8">
     {items.map((f) => (
-      <details class="group border-b border-line">
-        <summary class="flex cursor-pointer list-none items-baseline justify-between gap-6 py-5 text-lg font-semibold tracking-tight text-fjord hover:text-fjord-700 [&::-webkit-details-marker]:hidden">
+      <details class="card group overflow-hidden open:border-fjord/25">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-6 px-6 py-5 text-lg font-semibold tracking-tight text-fjord transition-colors hover:text-fjord-700 sm:px-8 [&::-webkit-details-marker]:hidden">
           {f.q}
-          <span aria-hidden="true" class="shrink-0 text-xl font-normal text-copper transition-transform group-open:rotate-45">+</span>
+          <span aria-hidden="true" class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-fjord/20 text-lg font-normal text-fjord transition-all duration-500 group-open:rotate-45 group-open:bg-fjord group-open:text-white">+</span>
         </summary>
-        <p class="max-w-2xl pb-6 leading-relaxed text-muted" set:html={rich(f.a)} />
+        <p class="max-w-2xl px-6 pb-6 leading-relaxed text-muted sm:px-8" set:html={rich(f.a)} />
       </details>
     ))}
   </div>

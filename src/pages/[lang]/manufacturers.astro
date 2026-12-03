@@ -2,6 +2,7 @@
 import { getEntry, render } from 'astro:content';
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
+import CtaBand from '../../components/CtaBand.astro';
 import { langPaths, t, type Lang } from '../../i18n';
 import PageHead from '../../components/PageHead.astro';
 import photo from '../../assets/photos/ognjen-window.jpg';
@@ -27,12 +28,12 @@ const cta = d.cta;
     )}
   </PageHead>
 
-  <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="stages">
+  <section class="wrap section" aria-labelledby="stages">
     <p class="eyebrow"><span class="n">01</span>{ui.stagesEyebrow}</p>
-    <h2 id="stages" class="h-section mt-4 max-w-2xl">{ui.stagesHeading}</h2>
-    <ol class="mt-16 md:mt-20 grid gap-px bg-line md:grid-cols-3">
+    <h2 id="stages" class="h-section mt-5 max-w-2xl">{ui.stagesHeading}</h2>
+    <ol class="mt-16 md:mt-20 grid gap-4 md:grid-cols-3">
       {d.steps?.map((s, i) => (
-        <li class="flex flex-col bg-paper p-8 md:px-10">
+        <li class="card hover flex flex-col p-8 md:px-10">
           <span class="display text-6xl text-fjord/15">{String(i + 1).padStart(2, '0')}</span>
           <h3 class="mt-4 text-xl font-semibold tracking-tight text-fjord">{s.title}</h3>
           <p class="mt-4 leading-relaxed text-muted" set:html={rich(s.text)} />
@@ -40,24 +41,24 @@ const cta = d.cta;
       ))}
     </ol>
     {d.confidential && (
-      <p class="mt-12 max-w-3xl border-l-2 border-fjord bg-stone px-5 py-4 leading-relaxed text-ink"><span class="font-semibold text-fjord">{t(lang).confidential}</span>{d.confidential}</p>
+      <p class="mt-12 max-w-3xl rounded-xl border border-line bg-white px-6 py-5 leading-relaxed text-ink"><span class="font-semibold text-fjord">{t(lang).confidential}</span>{d.confidential}</p>
     )}
     {d.guarantee && (
-      <p class="mt-4 max-w-3xl border-l-2 border-fjord bg-stone px-5 py-4 leading-relaxed text-ink"><span class="font-semibold text-fjord">{t(lang).noGuarantee}</span>{d.guarantee}</p>
+      <p class="mt-4 max-w-3xl rounded-xl border border-line bg-white px-6 py-5 leading-relaxed text-ink"><span class="font-semibold text-fjord">{t(lang).noGuarantee}</span>{d.guarantee}</p>
     )}
   </section>
 
   {d.timeline && (
     <section class="border-y border-line bg-white" aria-labelledby="when">
-      <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
+      <div class="wrap section">
         <p class="eyebrow"><span class="n">02</span>{ui.whenEyebrow}</p>
-        <h2 id="when" class="h-section mt-4 max-w-2xl">{ui.whenHeading}</h2>
+        <h2 id="when" class="h-section mt-5 max-w-2xl">{ui.whenHeading}</h2>
         <div class="relative mt-16 md:mt-20">
         <div aria-hidden="true" class="absolute top-[0.45rem] right-0 left-0 hidden h-px bg-line md:block"></div>
         <ol class="relative grid gap-10 md:grid-cols-4 md:gap-8">
           {d.timeline.map((t, i) => (
             <li class="relative">
-              <span aria-hidden="true" class:list={['block h-3.5 w-3.5 rounded-full border-2', i === 0 ? 'border-copper bg-copper' : 'border-fjord bg-white']}></span>
+              <span aria-hidden="true" class:list={['block h-3.5 w-3.5 rounded-full border-2', i === 0 ? 'border-fjord bg-fjord' : 'border-fjord bg-white']}></span>
               <p class="eyebrow mt-5">{t.when}</p>
               <h3 class="mt-2 text-lg font-semibold tracking-tight text-fjord">{t.title}</h3>
               <p class="mt-2 text-[0.95rem] leading-relaxed text-muted" set:html={rich(t.text)} />
@@ -70,22 +71,22 @@ const cta = d.cta;
   )}
 
   {d.items && (
-    <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="sell">
+    <section class="wrap section" aria-labelledby="sell">
       <p class="eyebrow"><span class="n">03</span>{ui.sellEyebrow}</p>
-      <h2 id="sell" class="h-section mt-4 max-w-2xl">{ui.sellHeading}</h2>
+      <h2 id="sell" class="h-section mt-5 max-w-2xl">{ui.sellHeading}</h2>
       <div class="mt-16 md:mt-20"><Steps steps={d.items} /></div>
       {d.cadence && (
-        <p class="mt-14 max-w-3xl border-l-2 border-copper pl-5 text-lg leading-relaxed text-fjord">{d.cadence}</p>
+        <p class="mt-14 max-w-3xl border-l-2 border-fjord pl-5 text-lg leading-relaxed text-fjord">{d.cadence}</p>
       )}
     </section>
   )}
 
   {d.compare && (
-    <section class="border-y border-line bg-white" aria-labelledby="compare"><div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
+    <section class="border-y border-line bg-white" aria-labelledby="compare"><div class="wrap section">
       <p class="eyebrow"><span class="n">04</span>{ui.compareEyebrow}</p>
-      <h2 id="compare" class="h-section mt-4 max-w-3xl">{d.compare.heading}</h2>
+      <h2 id="compare" class="h-section mt-5 max-w-3xl">{d.compare.heading}</h2>
       {d.compare.intro && <p class="mt-4 max-w-xl text-muted">{d.compare.intro}</p>}
-      <div class="mt-12 overflow-hidden border-t-2 border-fjord">
+      <div class="card mt-12 overflow-hidden px-6 sm:px-8">
         <div class="hidden grid-cols-[14rem_1fr_1fr] md:grid">
           <span></span>
           <span class="px-6 py-4 text-sm font-semibold text-muted">{d.compare.columns[0]}</span>
@@ -109,10 +110,10 @@ const cta = d.cta;
   )}
 
   <section>
-    <div class="mx-auto grid max-w-7xl gap-14 px-4 py-24 sm:px-8 md:grid-cols-12 md:py-40">
+    <div class="wrap section grid gap-14 md:grid-cols-12">
       <figure class="md:col-span-4">
         <div class="md:sticky md:top-24">
-          <Image src={photo} alt={ui.photoAlt} widths={[400, 640]} sizes="(min-width: 768px) 30vw, 92vw" format="webp" quality={76} class="aspect-[4/5] w-full object-cover object-[45%_30%]" />
+          <Image src={photo} alt={ui.photoAlt} widths={[400, 640]} sizes="(min-width: 768px) 30vw, 92vw" format="webp" quality={76} class="aspect-[4/5] w-full rounded-2xl object-cover object-[45%_30%]" />
           <figcaption class="mt-4 text-sm text-muted"><span class="font-semibold text-fjord">Ognjen Radaković</span><br />{ui.caption}</figcaption>
         </div>
       </figure>
@@ -122,15 +123,5 @@ const cta = d.cta;
 
   {d.faq && <div class="border-t border-line bg-white"><Faq items={d.faq} n="05" /></div>}
 
-  {cta && (
-    <div class="mx-auto max-w-7xl px-4 sm:px-8">
-      <div class="flex flex-col gap-6 border-t-2 border-fjord pt-10 sm:flex-row sm:items-center sm:justify-between">
-        <div>
-          <p class="h-section">{ui.free}</p>
-          {cta.note && <p class="mt-2 text-muted" lang="sr-Latn">{cta.note}</p>}
-        </div>
-        <a href={cta.href} class="btn btn-copper">{cta.label} <span class="arr" aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  )}
+  {cta && <CtaBand heading={ui.free} text={cta.note} href={cta.href} label={cta.label} />}
 </Base>

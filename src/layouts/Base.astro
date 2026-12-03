@@ -35,6 +35,7 @@ const fullTitle = title === 'Viktorious Global' ? title : `${title} | Viktorious
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="robots" content="noindex" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
   </head>
   <body class="min-h-screen flex flex-col">
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-3 focus:py-2">{t(lang).skip}</a>
@@ -43,5 +44,26 @@ const fullTitle = title === 'Viktorious Global' ? title : `${title} | Viktorious
       <slot />
     </main>
     <Footer />
+    <script is:inline>
+      (() => {
+        const main = document.getElementById('main');
+        if (!main) return;
+        const first = main.firstElementChild;
+        main.querySelectorAll('h2.h-section, .eyebrow').forEach((el) => {
+          if (!first || !first.contains(el)) { if (!el.closest('[data-stagger],[data-reveal]')) el.setAttribute('data-reveal', ''); }
+        });
+        main.querySelectorAll('ol, ul.grid').forEach((el) => {
+          if ((!first || !first.contains(el)) && !el.closest('[data-stagger],[data-reveal]') && el.children.length < 13) el.setAttribute('data-stagger', '');
+        });
+        const els = main.querySelectorAll('[data-reveal],[data-stagger]');
+        if (!('IntersectionObserver' in window)) { els.forEach((e) => e.classList.add('in')); return; }
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+        els.forEach((e) => io.observe(e));
+        const h = document.querySelector('[data-header]');
+        if (h) { const on = () => h.toggleAttribute('data-scrolled', scrollY > 8); on(); addEventListener('scroll', on, { passive: true }); }
+      })();
+    </script>
   </body>
 </html>

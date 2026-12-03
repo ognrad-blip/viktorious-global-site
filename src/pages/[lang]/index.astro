@@ -3,6 +3,7 @@ import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { langPaths, t, type Lang } from '../../i18n';
 import Steps from '../../components/Steps.astro';
+import CtaBand from '../../components/CtaBand.astro';
 import { rich } from '../../lib/text';
 
 export const getStaticPaths = langPaths;
@@ -18,35 +19,104 @@ const alsoLinks = [
   { href: `/${lang}/manufacturers/`, label: ui.alsoMakers },
   { href: `/${lang}/services/`, label: ui.alsoAi },
 ];
+const clocks = [
+  { id: 'Europe/Oslo', city: ui.oslo, code: 'NO' },
+  { id: 'Europe/Belgrade', city: ui.belgrade, code: 'RS' },
+];
+// Server render shows the time of the build; the script below keeps it live.
+const fmt = (tz: string) => new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: tz }).format(new Date());
+const icons = [
+  // phone + chart line: sales
+  '<path d="M4 19h16M6 15l4-4 3 3 5-6" /><path d="M15 8h3v3" />',
+  // headset: customer service
+  '<path d="M4 13v-1a8 8 0 0 1 16 0v1" /><rect x="3" y="13" width="4" height="6" rx="1.5" /><rect x="17" y="13" width="4" height="6" rx="1.5" /><path d="M19 19c0 1.5-2 2.5-5 2.5" />',
+];
 ---
 <Base title={d.title} description={d.description}>
   <!-- Hero -->
-  <section class="on-dark relative overflow-hidden bg-fjord-950 text-white">
-    <div aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-[0.07]" style="background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:56px 56px;"></div>
-    <div class="relative mx-auto grid max-w-7xl gap-12 px-4 pt-20 pb-24 sm:px-8 md:grid-cols-12 md:items-end md:pt-32 md:pb-36">
-      <div class="md:col-span-10">
-        <p class="eyebrow">{ui.eyebrow}</p>
-        <h1 class="display mt-6 text-[2.6rem] sm:text-6xl lg:text-[4.6rem]">{d.heading}</h1>
-        <p class="mt-7 max-w-xl text-lg leading-relaxed text-fjord-100 sm:text-xl">{d.lead}</p>
+  <section class="on-dark hero-bg relative -mt-px overflow-hidden text-white">
+    <div aria-hidden="true" class="grid-lines pointer-events-none absolute inset-0"></div>
+    <div class="wrap relative grid gap-14 pt-16 pb-16 md:pt-28 lg:grid-cols-12 lg:items-center lg:gap-10 lg:pb-24">
+      <div class="hero-in lg:col-span-7">
+        <p class="inline-flex items-center gap-3 rounded-full border border-white/12 bg-white/[0.05] py-1.5 pr-4 pl-2 text-[0.78rem] font-medium text-fjord-100 backdrop-blur">
+          <span class="pulse-dot inline-block h-2 w-2 rounded-full bg-fjord-300" aria-hidden="true"></span>{ui.eyebrow}
+        </p>
+        <h1 class="display gradient-text mt-7 text-[2.75rem] sm:text-6xl lg:text-[5.2rem]">{d.heading}</h1>
+        <p class="mt-8 max-w-xl text-lg leading-relaxed text-fjord-100/85 sm:text-xl">{d.lead}</p>
         <div class="mt-10 flex flex-col gap-3 sm:flex-row">
           <a href={`/${lang}/sales/`} class="btn btn-copper">{ui.salesBtn} <span class="arr" aria-hidden="true">→</span></a>
           <a href={`/${lang}/customer-service/`} class="btn btn-ghost-light">{ui.csBtn} <span class="arr" aria-hidden="true">→</span></a>
         </div>
-        <p class="mt-8 text-[0.95rem]"><a href={`/${lang}/trade/`} class="text-fjord-100 underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-white">{ui.tradeLink} <span aria-hidden="true">→</span></a></p>
+        <p class="mt-8 text-[0.95rem]"><a href={`/${lang}/trade/`} class="text-fjord-100/80 underline decoration-white/25 underline-offset-4 transition-colors hover:text-white hover:decoration-white">{ui.tradeLink} <span aria-hidden="true">→</span></a></p>
+      </div>
+
+      <!-- Same time zone -->
+      <aside class="hero-in lg:col-span-5" aria-label={ui.tz}>
+        <div class="glass p-6 sm:p-8">
+          <div class="flex items-center justify-between">
+            <p class="eyebrow">{ui.tz}</p>
+            <span class="pill border-white/15 text-fjord-100" data-tz-label>CET</span>
+          </div>
+          <div class="mt-6 grid grid-cols-2 gap-px overflow-hidden rounded-xl bg-white/10">
+            {clocks.map((c) => (
+              <div class="bg-fjord-950/60 p-5">
+                <p class="text-xs font-semibold tracking-[0.14em] text-fjord-300 uppercase">{c.city}</p>
+                <p class="num mt-2 text-[2.6rem] leading-none font-semibold tracking-[-0.04em] text-white sm:text-5xl" data-clock={c.id}>{fmt(c.id)}</p>
+              </div>
+            ))}
+          </div>
+          <p class="mt-5 text-[0.95rem] leading-relaxed text-fjord-100/80">{ui.tzNote}</p>
+          <dl class="mt-6 space-y-3 border-t border-white/10 pt-5 text-sm">
+            <div class="flex items-center justify-between gap-4">
+              <dt class="text-fjord-300">{ui.phone}</dt>
+              <dd class="flex gap-1.5">{['NO', 'EN'].map((l) => <span class="pill border-white/15 text-white">{l}</span>)}</dd>
+            </div>
+            <div class="flex items-center justify-between gap-4">
+              <dt class="text-fjord-300">{ui.written}</dt>
+              <dd class="flex flex-wrap justify-end gap-1.5">{['NO', 'SV', 'DA', 'EN'].map((l) => <span class="pill border-white/15 text-white">{l}</span>)}</dd>
+            </div>
+          </dl>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Channels strip -->
+    <div class="relative border-t border-white/[0.08]">
+      <div class="wrap flex flex-col gap-4 py-6 sm:flex-row sm:items-center sm:gap-10">
+        <p class="eyebrow shrink-0">{ui.channelsLabel}</p>
+        <ul class="flex flex-wrap gap-x-8 gap-y-2 text-[0.95rem] font-medium text-fjord-100/85">
+          {ui.channels.map((c) => <li class="flex items-center gap-3"><span aria-hidden="true" class="h-1 w-1 rounded-full bg-fjord-300"></span>{c}</li>)}
+        </ul>
       </div>
     </div>
   </section>
 
   <!-- Two main offers -->
-  <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="offers">
-    <p class="eyebrow"><span class="n">01</span>{ui.offersEyebrow}</p>
-    <h2 id="offers" class="h-section mt-4 max-w-2xl">{ui.offersHeading}</h2>
-    <ul class="mt-16 grid gap-px bg-line md:mt-20 md:grid-cols-2">
-      {d.items?.map((it) => (
-        <li class="flex flex-col bg-white p-8 sm:p-10">
-          <h3 class="text-2xl font-semibold tracking-tight text-fjord">{it.title}</h3>
-          <p class="mt-4 flex-1 text-lg leading-relaxed text-muted" set:html={rich(it.text)} />
-          {it.href && <a href={it.href} class="link-arrow mt-8">{ui.readMore} <span aria-hidden="true">→</span></a>}
+  <section class="wrap section" aria-labelledby="offers">
+    <div class="grid gap-6 md:grid-cols-12 md:items-end">
+      <div class="md:col-span-7">
+        <p class="eyebrow"><span class="n">01</span>{ui.offersEyebrow}</p>
+        <h2 id="offers" class="h-section mt-5">{ui.offersHeading}</h2>
+      </div>
+    </div>
+    <ul class="mt-14 grid gap-5 md:mt-20 md:grid-cols-2" data-stagger>
+      {d.items?.map((it, i) => (
+        <li class="flex">
+          <a href={it.href} class:list={['card group flex w-full flex-col overflow-hidden p-8 sm:p-10 lg:p-12', i === 0 && 'on-dark !border-fjord-800 !bg-fjord-900 text-white']}>
+            {i === 0 && <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-fjord-500/25 blur-3xl"></div>}
+            <div class="relative flex items-start justify-between">
+              <span class:list={['flex h-14 w-14 items-center justify-center rounded-2xl', i === 0 ? 'bg-white/10 text-white' : 'bg-fjord-50 text-fjord']}>
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={icons[i] ?? icons[0]} />
+              </span>
+              <span class:list={['num text-sm font-semibold', i === 0 ? 'text-fjord-300' : 'text-fjord-500']}>{pad(i)}</span>
+            </div>
+            <h3 class:list={['relative mt-12 text-3xl font-semibold tracking-[-0.03em] sm:text-4xl', i === 0 ? 'text-white' : 'text-fjord']}>{it.title}</h3>
+            <p class:list={['relative mt-5 flex-1 text-lg leading-relaxed', i === 0 ? 'text-fjord-100/80' : 'text-muted']} set:html={rich(it.text)} />
+            <span class:list={['relative mt-10 inline-flex items-center gap-2 font-semibold', i === 0 ? 'text-white' : 'text-fjord']}>
+              {ui.readMore}
+              <span aria-hidden="true" class:list={['flex h-9 w-9 items-center justify-center rounded-full border transition-all duration-500 group-hover:translate-x-1', i === 0 ? 'border-white/25 group-hover:bg-white group-hover:text-fjord' : 'border-fjord/25 group-hover:bg-fjord group-hover:text-white']}>→</span>
+            </span>
+          </a>
         </li>
       ))}
     </ul>
@@ -54,14 +124,18 @@ const alsoLinks = [
 
   <!-- Why us -->
   <section class="border-y border-line bg-white" aria-labelledby="why">
-    <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40">
-      <p class="eyebrow"><span class="n">02</span>{ui.whyEyebrow}</p>
-      <h2 id="why" class="h-section mt-4 max-w-2xl">{ui.whyHeading}</h2>
-      <ol class="mt-16 grid gap-10 md:mt-20 md:grid-cols-2 md:gap-12 lg:grid-cols-4 lg:gap-10">
+    <div class="wrap section grid gap-14 lg:grid-cols-12">
+      <div class="lg:col-span-5">
+        <div class="lg:sticky lg:top-28">
+          <p class="eyebrow"><span class="n">02</span>{ui.whyEyebrow}</p>
+          <h2 id="why" class="h-section mt-5">{ui.whyHeading}</h2>
+        </div>
+      </div>
+      <ol class="grid gap-5 sm:grid-cols-2 lg:col-span-7" data-stagger>
         {d.proofs?.map((p, i) => (
-          <li class="border-t-2 border-fjord pt-6">
-            <span class="num text-sm font-semibold text-copper">{pad(i)}</span>
-            <h3 class="mt-3 text-xl font-semibold tracking-tight text-fjord">{p.title}</h3>
+          <li class="card hover flex flex-col !bg-paper p-7 sm:p-8">
+            <span class="num text-[3.5rem] leading-none font-semibold tracking-[-0.05em] text-fjord-100">{pad(i)}</span>
+            <h3 class="mt-8 text-xl font-semibold tracking-tight text-fjord">{p.title}</h3>
             <p class="mt-3 leading-relaxed text-muted" set:html={rich(p.text)} />
           </li>
         ))}
@@ -70,53 +144,64 @@ const alsoLinks = [
   </section>
 
   <!-- How we start -->
-  <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-40" aria-labelledby="start">
+  <section class="wrap section" aria-labelledby="start">
     <p class="eyebrow"><span class="n">03</span>{ui.startEyebrow}</p>
-    <h2 id="start" class="h-section mt-4 max-w-2xl">{ui.startHeading}</h2>
-    <div class="mt-16 md:mt-20">{d.steps && <Steps steps={d.steps} cols={4} />}</div>
+    <h2 id="start" class="h-section mt-5 max-w-3xl">{ui.startHeading}</h2>
+    <div class="mt-14 md:mt-20">{d.steps && <Steps steps={d.steps} cols={4} />}</div>
   </section>
 
   <!-- Team -->
   <section class="bg-stone" aria-labelledby="team">
-    <div class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-32">
-      <p class="eyebrow"><span class="n">04</span>{ui.teamEyebrow}</p>
-      <h2 id="team" class="h-section mt-4 max-w-2xl">{ui.teamHeading}</h2>
-      <ul class:list={['mt-12 grid gap-px bg-line sm:grid-cols-2', team.length === 5 ? 'lg:grid-cols-5' : 'lg:grid-cols-4']}>
-        {team.map((m, i) => (
-          <li class:list={['bg-paper p-6', team.length % 2 === 1 && i === team.length - 1 && 'sm:col-span-2 lg:col-span-1']}>
-            <h3 class="font-semibold tracking-tight text-fjord">{m.name}</h3>
-            <p class="mt-1 text-sm leading-relaxed text-muted">{m.role}</p>
+    <div class="wrap section">
+      <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+        <div>
+          <p class="eyebrow"><span class="n">04</span>{ui.teamEyebrow}</p>
+          <h2 id="team" class="h-section mt-5 max-w-2xl">{ui.teamHeading}</h2>
+        </div>
+        <a href={`/${lang}/team/`} class="btn btn-ghost self-start md:self-auto">{ui.teamLink} <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+      <ul class:list={['mt-14 grid gap-4 sm:grid-cols-2 md:mt-16', team.length === 5 ? 'lg:grid-cols-5' : 'lg:grid-cols-4']} data-stagger>
+        {team.map((m) => (
+          <li class="card hover flex flex-col p-6">
+            <span aria-hidden="true" class="flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-fjord to-fjord-700 text-base font-semibold tracking-tight text-white">{m.initials}</span>
+            <h3 class="mt-6 font-semibold tracking-tight text-fjord">{m.name}</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-muted">{m.role}</p>
           </li>
         ))}
       </ul>
-      <a href={`/${lang}/team/`} class="link-arrow mt-10">{ui.teamLink} <span aria-hidden="true">→</span></a>
     </div>
   </section>
 
   <!-- Also: trade and AI -->
-  <section class="mx-auto max-w-7xl px-4 py-24 sm:px-8 md:py-32" aria-labelledby="also">
-    <div class="grid gap-10 md:grid-cols-12">
-      <div class="md:col-span-7">
+  <section class="wrap section" aria-labelledby="also">
+    <div class="grid gap-12 md:grid-cols-12">
+      <div class="md:col-span-6">
         <p class="eyebrow"><span class="n">05</span>{ui.alsoEyebrow}</p>
-        <h2 id="also" class="h-section mt-4">{ui.alsoHeading}</h2>
-        <p class="mt-6 max-w-xl leading-relaxed text-muted">{ui.alsoText}</p>
+        <h2 id="also" class="h-section mt-5">{ui.alsoHeading}</h2>
+        <p class="lead mt-7 max-w-xl">{ui.alsoText}</p>
       </div>
-      <ul class="border-t border-line md:col-span-4 md:col-start-9">
+      <ul class="grid content-start gap-3 md:col-span-5 md:col-start-8" data-stagger>
         {alsoLinks.map((l) => (
-          <li class="border-b border-line"><a href={l.href} class="flex items-center justify-between gap-4 py-4 font-medium text-fjord hover:text-fjord-700">{l.label} <span aria-hidden="true" class="text-copper">→</span></a></li>
+          <li><a href={l.href} class="card group flex items-center justify-between gap-4 px-6 py-5 font-semibold text-fjord">{l.label} <span aria-hidden="true" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-fjord/20 transition-all duration-500 group-hover:bg-fjord group-hover:text-white">→</span></a></li>
         ))}
       </ul>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="mx-auto max-w-7xl px-4 sm:px-8">
-    <div class="grid gap-8 border-t-2 border-fjord pt-10 md:grid-cols-12 md:items-end">
-      <h2 class="h-section md:col-span-7">{ui.ctaHeading}</h2>
-      <div class="md:col-span-5">
-        <p class="leading-relaxed text-muted">{ui.ctaText}</p>
-        <a href={`/${lang}/contact/#sales`} class="btn btn-copper mt-6">{ui.ctaBtn} <span class="arr" aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  </section>
+  <CtaBand heading={ui.ctaHeading} text={ui.ctaText} href={`/${lang}/contact/#sales`} label={ui.ctaBtn} />
+
+  <script is:inline>
+    (() => {
+      const els = document.querySelectorAll('[data-clock]');
+      const tick = () => els.forEach((el) => {
+        el.textContent = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: el.dataset.clock }).format(new Date());
+      });
+      const lab = document.querySelector('[data-tz-label]');
+      if (lab) {
+        const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Oslo', timeZoneName: 'short' }).formatToParts(new Date()).find((x) => x.type === 'timeZoneName');
+        if (p) lab.textContent = p.value === 'GMT+2' ? 'CEST' : p.value === 'GMT+1' ? 'CET' : p.value;
+      }
+      tick(); setInterval(tick, 15000);
+    })();
+  </script>
 </Base>
