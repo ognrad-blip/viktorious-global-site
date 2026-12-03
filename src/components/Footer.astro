@@ -18,8 +18,9 @@ const rows: [string, string][] = [
 ];
 const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
 ---
-<footer class="on-dark mt-32 md:mt-44 bg-fjord-950 text-fjord-100">
-  <div class="mx-auto max-w-7xl px-4 pt-16 pb-10 sm:px-8">
+<footer class="on-dark hero-bg relative mt-24 overflow-hidden text-fjord-100 md:mt-36">
+  <div aria-hidden="true" class="grid-lines pointer-events-none absolute inset-0 opacity-60"></div>
+  <div class="wrap relative pt-20 pb-10">
     <div class="grid gap-12 md:grid-cols-12">
       <div class="md:col-span-4">
         <Logo light />
@@ -28,17 +29,17 @@ const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
       <div class="md:col-span-2">
         <p class="eyebrow">{f.site}</p>
         <ul class="mt-4 space-y-2 text-sm">
-          {nav.map((n) => <li><a class="hover:text-white" href={n.href}>{n.label}</a></li>)}
-          <li><a class="hover:text-white" href={`/${lang}/privacy/`}>{ui.nav.privacy}</a></li>
+          {nav.map((n) => <li><a class="transition-colors hover:text-white" href={n.href}>{n.label}</a></li>)}
+          <li><a class="transition-colors hover:text-white" href={`/${lang}/privacy/`}>{ui.nav.privacy}</a></li>
         </ul>
       </div>
       <div class="md:col-span-3">
         <p class="eyebrow">{f.contact}</p>
         <ul class="mt-4 space-y-2 text-sm">
           <li set:html={rich(company.email)} />
-          <li><a class="num hover:text-white" href={tel(company.phoneNo)}>{company.phoneNo}</a> <span class="text-fjord-100/55">{f.norway}</span></li>
-          <li><a class="num hover:text-white" href={tel(company.phoneRs)}>{company.phoneRs}</a> <span class="text-fjord-100/55">{f.serbia}</span></li>
-          <li><a class="hover:text-white" href={company.linkedinUrl} rel="noopener">LinkedIn ↗</a></li>
+          <li><a class="num transition-colors hover:text-white" href={tel(company.phoneNo)}>{company.phoneNo}</a> <span class="text-fjord-100/55">{f.norway}</span></li>
+          <li><a class="num transition-colors hover:text-white" href={tel(company.phoneRs)}>{company.phoneRs}</a> <span class="text-fjord-100/55">{f.serbia}</span></li>
+          <li><a class="transition-colors hover:text-white" href={company.linkedinUrl} rel="noopener">LinkedIn ↗</a></li>
         </ul>
       </div>
       <div class="md:col-span-3">

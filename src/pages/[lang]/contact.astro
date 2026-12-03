@@ -16,8 +16,8 @@ const d = page.data;
 <Base title={d.title} description={d.description}>
   <PageHead heading={d.heading} lead={d.lead} />
 
-  <div class="mx-auto max-w-7xl px-4 pt-16 sm:px-8 md:pt-24">
-    <section id="sales" class="scroll-mt-24 border-t-2 border-copper bg-white p-6 sm:p-8" aria-labelledby="sales-h">
+  <div class="wrap pt-16 md:pt-24">
+    <section id="sales" class="scroll-mt-24 card p-6 sm:p-10" aria-labelledby="sales-h">
       <p class="eyebrow">{ui.salesEyebrow}</p>
       <h2 id="sales-h" class="mt-1 text-2xl font-semibold tracking-tight text-fjord">{ui.salesHeading}</h2>
       <p class="mt-2 max-w-2xl text-sm text-muted">{ui.salesNote}</p>
@@ -25,15 +25,15 @@ const d = page.data;
     </section>
   </div>
 
-  <div class="mx-auto grid max-w-7xl gap-10 px-4 py-10 sm:px-8 md:pb-24 lg:grid-cols-2">
-    <section id="buyer" class="scroll-mt-24 border-t-2 border-fjord bg-white p-6 sm:p-8" aria-labelledby="buyer-h">
+  <div class="wrap grid gap-6 py-6 md:pb-24 lg:grid-cols-2">
+    <section id="buyer" class="scroll-mt-24 card p-6 sm:p-10" aria-labelledby="buyer-h">
       <p class="eyebrow">{ui.buyerEyebrow}</p>
       <h2 id="buyer-h" class="mt-1 text-2xl font-semibold tracking-tight text-fjord">{ui.buyerHeading}</h2>
       <p class="mt-2 text-sm text-muted">{ui.buyerNote}</p>
       <div class="mt-5"><TallyForm formId={forms.buyerRfq} title={ui.buyerTitle} fields={ui.buyerFields} /></div>
     </section>
 
-    <section id="manufacturer" class="scroll-mt-24 border-t-2 border-fjord bg-white p-6 sm:p-8" aria-labelledby="maker-h">
+    <section id="manufacturer" class="scroll-mt-24 card p-6 sm:p-10" aria-labelledby="maker-h">
       <p class="eyebrow">{ui.makerEyebrow}</p>
       <h2 id="maker-h" class="mt-1 text-2xl font-semibold tracking-tight text-fjord">{ui.makerHeading}</h2>
       {ui.makerNote && <p class="mt-2 text-sm text-muted" lang="sr-Latn">{ui.makerNote}</p>}
@@ -41,7 +41,7 @@ const d = page.data;
     </section>
   </div>
 
-  <section class="mx-auto max-w-7xl px-4 sm:px-8" aria-labelledby="direct">
+  <section class="wrap" aria-labelledby="direct">
     <h2 id="direct" class="h-section">{ui.direct}</h2>
     <dl class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
       <div class="border-t border-line pt-4"><dt class="text-sm text-muted">{ui.email}</dt><dd class="mt-1 font-medium" set:html={rich(company.email)} /></div>
