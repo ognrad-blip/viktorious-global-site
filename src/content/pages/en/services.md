@@ -1,12 +1,12 @@
 ---
 title: AI solutions
-description: AI product development, DevOps and integration for your company, built by Srdjan's team, with one contact in Norwegian, Serbian or English.
-heading: AI product development, DevOps and integration.
+description: Development of AI-based products and systems for your company, built by Srdjan's team, with one contact in Norwegian, Serbian or English.
+heading: Development of AI-based products and systems.
 lead: Next to sales and customer service, we build AI solutions. Srdjan's team does the building, and you still deal with one person, me.
 services:
   - id: ai
     tag: AI product development
-    title: AI product development, DevOps and integration.
+    title: Development of AI-based products and systems.
     summary: Srdjan's team of highly experienced AI product managers and developers builds AI products, runs DevOps and integrates the solutions with your systems. I am the link between your team and theirs.
     lead: Srdjan's team of highly experienced AI product managers and developers builds AI products, runs DevOps and integrates the solutions with the systems you already use. I am the go-between. I connect your team with theirs, keep both sides aligned and stay your contact.
     points:
