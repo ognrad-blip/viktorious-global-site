@@ -1,12 +1,12 @@
 ---
 title: AI-løsninger
-description: Utvikling av AI-produkter, DevOps og integrasjon for bedriften deres, levert av Srdjans team, med én kontaktperson på norsk, serbisk eller engelsk.
-heading: Utvikling av AI-produkter, DevOps og integrasjon.
+description: Utvikling av AI-baserte produkter og systemer for bedriften deres, levert av Srdjans team, med én kontaktperson på norsk, serbisk eller engelsk.
+heading: Utvikling av AI-baserte produkter og systemer.
 lead: I tillegg til salg og kundeservice lager vi AI-løsninger. Srdjans team står for utviklingen, og dere har fortsatt bare én person å forholde dere til, meg.
 services:
   - id: ai
     tag: AI-produktutvikling
-    title: Utvikling av AI-produkter, DevOps og integrasjon.
+    title: Utvikling av AI-baserte produkter og systemer.
     summary: Srdjans team av svært erfarne AI-produktledere og utviklere lager AI-produkter, tar seg av DevOps og kobler løsningene til systemene deres. Jeg er bindeleddet mellom teamet deres og teamet hans.
     lead: Srdjans team av svært erfarne AI-produktledere og utviklere lager AI-produkter, tar seg av DevOps og kobler løsningene til systemene dere allerede bruker. Jeg er bindeleddet. Jeg kobler teamet deres med hans, sørger for at begge sider trekker i samme retning, og er kontaktpersonen deres.
     points:

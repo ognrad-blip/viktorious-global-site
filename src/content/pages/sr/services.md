@@ -1,12 +1,12 @@
 ---
 title: AI rešenja
-description: Razvoj AI proizvoda, DevOps i integracija za vašu firmu, koje radi Srđanov tim, uz jednu kontakt osobu na srpskom, norveškom ili engleskom.
-heading: Razvoj AI proizvoda, DevOps i integracija.
+description: Razvoj proizvoda i sistema zasnovanih na veštačkoj inteligenciji za vašu firmu, koje radi Srđanov tim, uz jednu kontakt osobu na srpskom, norveškom ili engleskom.
+heading: Razvoj proizvoda i sistema zasnovanih na veštačkoj inteligenciji.
 lead: Pored prodaje i korisničke podrške, razvijamo i AI rešenja. Razvojem se bavi Srđanov tim, a vi i dalje razgovarate sa jednom osobom, sa mnom.
 services:
   - id: ai
     tag: Razvoj AI proizvoda
-    title: Razvoj AI proizvoda, DevOps i integracija.
+    title: Razvoj proizvoda i sistema zasnovanih na veštačkoj inteligenciji.
     summary: Srđanov tim veoma iskusnih AI produkt menadžera i programera razvija AI proizvode, vodi DevOps i integriše rešenja sa vašim sistemima. Ja sam veza između vašeg i njihovog tima.
     lead: Srđanov tim veoma iskusnih AI produkt menadžera i programera razvija AI proizvode, vodi DevOps i integriše rešenja sa sistemima koje već koristite. Ja sam veza između timova. Povezujem vaš tim sa njihovim, vodim računa da obe strane rade usklađeno i ostajem vaša kontakt osoba.
     points:
