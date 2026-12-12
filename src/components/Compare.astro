@@ -1,0 +1,36 @@
+---
+// Two-column comparison (e.g. hiring your own person vs. working with us).
+// Used on /manufacturers and on the sales and customer service pages.
+interface Props {
+  data: { heading: string; intro?: string; columns: [string, string]; rows: { label: string; hire: string; me: string }[] };
+  eyebrow: string;
+  n?: string;
+}
+const { data, eyebrow, n } = Astro.props;
+---
+<section class="border-y border-line bg-white" aria-labelledby="compare"><div class="wrap section">
+  <p class="eyebrow">{n && <span class="n">{n}</span>}{eyebrow}</p>
+  <h2 id="compare" class="h-section mt-5 max-w-3xl">{data.heading}</h2>
+  {data.intro && <p class="mt-4 max-w-xl text-muted">{data.intro}</p>}
+  <div class="card mt-12 overflow-hidden px-6 sm:px-8">
+    <div class="hidden grid-cols-[14rem_1fr_1fr] md:grid">
+      <span></span>
+      <span class="px-6 py-4 text-sm font-semibold text-muted">{data.columns[0]}</span>
+      <span class="bg-fjord px-6 py-4 text-sm font-semibold text-white">{data.columns[1]}</span>
+    </div>
+    {data.rows.map((r) => (
+      <div class="grid border-b border-line md:grid-cols-[14rem_1fr_1fr]">
+        <p class="pt-5 pb-2 font-semibold text-fjord md:py-5 md:pr-6">{r.label}</p>
+        <div class="pb-3 md:px-6 md:py-5">
+          <p class="text-xs font-semibold uppercase tracking-wider text-muted md:hidden">{data.columns[0]}</p>
+          <p class="mt-1 leading-relaxed text-muted md:mt-0">{r.hire}</p>
+        </div>
+        <div class="mb-4 bg-paper p-4 md:mb-0 md:bg-fjord-100/50 md:px-6 md:py-5">
+          <p class="text-xs font-semibold uppercase tracking-wider text-fjord md:hidden">{data.columns[1]}</p>
+          <p class="mt-1 leading-relaxed text-ink md:mt-0">{r.me}</p>
+        </div>
+      </div>
+    ))}
+  </div>
+  <slot />
+</div></section>

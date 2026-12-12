@@ -13,6 +13,8 @@ const page = (await getEntry('pages', `${lang}/home`))!;
 const d = page.data;
 const team = (await getEntry('pages', `${lang}/team`))!.data.members ?? [];
 const pad = (i: number) => String(i + 1).padStart(2, '0');
+// Proof cards: only cases a client has agreed to (draft: false) are shown.
+const cases = (d.cases ?? []).filter((c) => !c.draft);
 const alsoLinks = [
   { href: `/${lang}/trade/`, label: ui.alsoTrade },
   { href: `/${lang}/buyers/`, label: ui.alsoBuyers },
@@ -142,6 +144,26 @@ const icons = [
       </ol>
     </div>
   </section>
+
+  {cases.length > 0 && (
+    <section class="wrap section" aria-labelledby="cases">
+      <p class="eyebrow">{ui.casesEyebrow}</p>
+      <h2 id="cases" class="h-section mt-5 max-w-3xl">{ui.casesHeading}</h2>
+      <ul class="mt-12 grid gap-5 md:grid-cols-3" data-stagger>
+        {cases.map((c) => (
+          <li class="card flex flex-col p-7">
+            <h3 class="text-lg font-semibold tracking-tight text-fjord">{c.title}</h3>
+            <dl class="mt-5 space-y-4 text-[0.95rem] leading-relaxed">
+              <div><dt class="text-xs font-semibold uppercase tracking-wider text-muted">{ui.caseProblem}</dt><dd class="mt-1 text-ink">{c.problem}</dd></div>
+              <div><dt class="text-xs font-semibold uppercase tracking-wider text-muted">{ui.caseDid}</dt><dd class="mt-1 text-ink">{c.text}</dd></div>
+              <div><dt class="text-xs font-semibold uppercase tracking-wider text-muted">{ui.caseResult}</dt><dd class="mt-1 text-ink">{c.result}</dd></div>
+            </dl>
+          </li>
+        ))}
+      </ul>
+      {d.casesNote && <p class="mt-6 text-sm text-muted">{d.casesNote}</p>}
+    </section>
+  )}
 
   <!-- How we start -->
   <section class="wrap section" aria-labelledby="start">

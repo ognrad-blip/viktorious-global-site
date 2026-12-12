@@ -41,6 +41,10 @@ const pages = defineCollection({
       )
       .optional(),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
+    qualify: z.object({ heading: z.string(), text: z.string() }).optional(),
+    roles: z.object({ heading: z.string(), items: z.array(item) }).optional(),
+    cases: z.array(item.extend({ problem: z.string(), result: z.string(), draft: z.boolean().default(true) })).optional(),
+    casesNote: z.string().optional(),
     timeline: z.array(z.object({ when: z.string(), title: z.string(), text: z.string() })).optional(),
     compare: z
       .object({

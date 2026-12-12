@@ -20,14 +20,48 @@ items:
     text: Počinjemo sa timom koji imamo. Kada obim posla poraste, pronalazimo, intervjuišemo i obučavamo nove ljude, a ja vam otvoreno kažem šta je realno naći.
 steps:
   - title: Besplatan prvi sastanak
-    text: Kažete mi šta vas kupci pitaju, kojim kanalima i koliko često.
+    text: Kažete mi šta vas kupci pitaju, kojim kanalima i koliko često. Ne prihvatamo svakoga. Na prvom sastanku vidimo da li odgovaramo jedni drugima i dogovaramo osnovu saradnje pre nego što bilo šta počne.
   - title: Upoznajte tim
     text: Upoznajete ljude koji će odgovarati vašim kupcima, pojedinačno ili zajedno, i možete da nas intervjuišete na norveškom.
   - title: Pisana ponuda
     text: Šta preuzimamo, ko radi, radno vreme i kako plaćate, prilagođeno vašoj firmi. Ni na šta se ne obavezujete dok ne kažete da.
   - title: Početak rada
-    text: Upoznajemo vaše proizvode, sisteme i način komunikacije pre nego što odgovorimo i jednom kupcu. Onda krećemo, a ja ostajem vaša kontakt osoba.
+    text: Upoznajemo vaše proizvode, sisteme i način komunikacije pre nego što odgovorimo i jednom kupcu. Onda krećemo, a ja ostajem vaša kontakt osoba. Šablone odgovora i procedure odobravate vi pre nego što odgovorimo i jednom kupcu.
 guarantee: Plaćate po srpskim cenama. Cene nisu na sajtu. Posle prvog sastanka dobijate pisanu ponudu prilagođenu vašoj firmi.
+compare:
+  heading: "Svoji zaposleni u korisničkoj podršci, ili mi?"
+  columns: ["Svoji zaposleni", "Viktorious Global"]
+  rows:
+    - label: "Trošak"
+      hire: "Norveška plata za svaku osobu."
+      me: "Za otprilike trošak jedne osobe u Norveškoj dobijate tim sa vođom."
+    - label: "Početak"
+      hire: "Oglas, razgovori, otkazni rok i obuka pre nego što prvi kupac dobije odgovor."
+      me: "Tim već postoji. Treba samo da naučimo vaše proizvode i procedure."
+    - label: "Norveški"
+      hire: "Morate sami da nađete prave ljude."
+      me: "Norveški kao maternji jezik u vođstvu, a tim intervjuišete pre nego što odlučite."
+    - label: "Odmor i bolovanje"
+      hire: "Red čekanja raste."
+      me: "Na poslu je više ljudi, pa uvek neko može da preuzme."
+    - label: "Energija"
+      hire: "Ista pitanja iz dana u dan iscrpe jednu osobu."
+      me: "Posao se deli, pa odgovori ostaju sveži."
+    - label: "Odgovornost"
+      hire: "Obaveze poslodavca, odmori i bolovanja."
+      me: "Nema zapošljavanja. Imate ugovor sa nama."
+    - label: "Više ili manje"
+      hire: "Zapošljavanje ili smanjenje broja ljudi traje."
+      me: "Od jedne osobe do tima od pet–šest, prema potrebi i dogovoru."
+roles:
+  heading: "Ko odgovara vašim kupcima."
+  items:
+    - title: "Ognjen Radaković"
+      text: "Strategija i dogovori sa vama. Ostajem vaša kontakt osoba."
+    - title: "Milica Miljus"
+      text: "Vodi korisničku podršku i svakog dana prati kvalitet."
+    - title: "Tim"
+      text: "Odgovara vašim kupcima telefonom i pismeno, obučen za vaše proizvode i procedure."
 faq:
   - q: Koje jezike pokrivate?
     a: Telefonom norveški i engleski. U pisanoj komunikaciji norveški, švedski, danski i engleski.
@@ -41,6 +75,8 @@ faq:
     a: Razgovaraju sa ljudima koji govore njihov jezik i poznaju vaše proizvode. Kako se predstavljamo vašim kupcima, odlučujete vi.
   - q: Možete li da radite i prodaju?
     a: Da. Mnogi razgovori sa kupcima su ujedno i prodajni. Na strani o prodaji pišemo kako to radimo.
+  - q: "Šta ako prekinemo saradnju?"
+    a: "Sve je vaše. Podaci o kupcima, istorija i procedure se izvoze i vraćaju vama."
   - q: Da li je poverljivo?
     a: Da. Radimo uz strogi ugovor o poverljivosti (NDA). Vaše cene, kupci i procedure ostaju između nas, a kao referencu vas navodimo samo ako to dozvolite.
 cta:
