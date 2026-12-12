@@ -7,12 +7,21 @@ import { t, type Lang } from '../i18n';
 import PageHead from './PageHead.astro';
 import Steps from './Steps.astro';
 import Faq from './Faq.astro';
+import Compare from './Compare.astro';
 import { rich } from '../lib/text';
 interface Props { lang: Lang; slug: 'sales' | 'customer-service' }
 const { lang, slug } = Astro.props;
 const ui = t(lang).offer;
 const d = (await getEntry('pages', `${lang}/${slug}`))!.data;
 const pad = (i: number) => String(i + 1).padStart(2, '0');
+// Section numbers follow whichever optional sections this page has.
+let sec = 1;
+const no = () => pad(sec++);
+const nWhat = no();
+const nCompare = d.compare ? no() : undefined;
+const nRoles = d.roles ? no() : undefined;
+const nStart = no();
+const nFaq = no();
 ---
 <Base title={d.title} description={d.description}>
   <PageHead dark eyebrow={slug === 'sales' ? ui.salesEyebrow : ui.csEyebrow} heading={d.heading} lead={d.lead}>
@@ -21,7 +30,7 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
 
   <section class="wrap section grid gap-12 md:grid-cols-12" aria-labelledby="what">
     <div class="md:col-span-4">
-      <p class="eyebrow"><span class="n">01</span>{ui.whatEyebrow}</p>
+      <p class="eyebrow"><span class="n">{nWhat}</span>{ui.whatEyebrow}</p>
       <h2 id="what" class="h-section mt-5">{d.whatHeading}</h2>
       {d.guarantee && <p class="mt-8 border-l-2 border-fjord pl-5 text-[0.95rem] leading-relaxed text-ink" set:html={rich(d.guarantee)} />}
     </div>
@@ -36,15 +45,41 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
     </ol>
   </section>
 
+  {d.compare && (
+    <Compare data={d.compare} eyebrow={ui.compareEyebrow} n={nCompare}>
+      {d.qualify && (
+        <div class="mt-12 max-w-3xl border-l-2 border-fjord pl-5">
+          <h3 class="text-lg font-semibold tracking-tight text-fjord">{d.qualify.heading}</h3>
+          <p class="mt-2 leading-relaxed text-ink" set:html={rich(d.qualify.text)} />
+        </div>
+      )}
+    </Compare>
+  )}
+
+  {d.roles && (
+    <section class="wrap section" aria-labelledby="roles">
+      <p class="eyebrow"><span class="n">{nRoles}</span>{ui.rolesEyebrow}</p>
+      <h2 id="roles" class="h-section mt-5 max-w-2xl">{d.roles.heading}</h2>
+      <ul class:list={['mt-12 grid gap-5 sm:grid-cols-2', d.roles.items.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4']} data-stagger>
+        {d.roles.items.map((r) => (
+          <li class="card flex flex-col p-6">
+            <h3 class="font-semibold tracking-tight text-fjord">{r.title}</h3>
+            <p class="mt-2 text-[0.95rem] leading-relaxed text-muted" set:html={rich(r.text)} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
   <section class="border-y border-line bg-white" aria-labelledby="start">
     <div class="wrap section">
-      <p class="eyebrow"><span class="n">02</span>{ui.startEyebrow}</p>
+      <p class="eyebrow"><span class="n">{nStart}</span>{ui.startEyebrow}</p>
       <h2 id="start" class="h-section mt-5 max-w-2xl">{d.startHeading}</h2>
       <div class="mt-16 md:mt-20">{d.steps && <Steps steps={d.steps} cols={4} />}</div>
     </div>
   </section>
 
-  {d.faq && <Faq items={d.faq} n="03" />}
+  {d.faq && <Faq items={d.faq} n={nFaq} />}
 
   {d.cta && <CtaBand heading={ui.ready} href={d.cta.href} label={d.cta.label} />}
 </Base>
