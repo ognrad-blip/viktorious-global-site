@@ -37,9 +37,19 @@ const pages = defineCollection({
           lead: z.string(),
           points: z.array(item),
           note: z.string().optional(),
+          link: z.object({ label: z.string(), href: z.string() }).optional(),
         }),
       )
       .optional(),
+    together: z.object({ heading: z.string(), lead: z.string().optional(), items: z.array(item) }).optional(),
+    combos: z
+      .object({
+        heading: z.string(),
+        lead: z.string().optional(),
+        items: z.array(z.object({ title: z.string(), before: z.string(), parts: z.array(z.string()), after: z.string(), focus: z.string() })),
+      })
+      .optional(),
+    human: z.object({ heading: z.string(), text: z.string() }).optional(),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
     qualify: z.object({ heading: z.string(), text: z.string() }).optional(),
     roles: z.object({ heading: z.string(), items: z.array(item) }).optional(),
