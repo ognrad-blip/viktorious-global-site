@@ -32,6 +32,14 @@ background `#0B0B0B`, raised surfaces `#171717`, text `#FBFBFB`, accent `#6EC2FF
 The primary button is a light fill; the accent is for small highlights. The token
 names `fjord`, `paper` and `stone` are kept from the earlier light design.
 
+There is also a light theme in browns (`#2B1B16`, `#4A2C24`, `#704A35`, `#A77850`,
+`#BCA38A`, `#E3D2BD`), set in the same file under `:root[data-theme="light"]`.
+Visitors switch with the sun/moon button in the header (in the menu on phones).
+Dark is the default; the choice is kept in the browser's localStorage. In the
+light theme the closing call to action and the footer stay dark brown (`.inverse`).
+Use the colour tokens (`text-fjord`, `bg-elev`, `text-accent-ink`...) in new
+templates, never fixed hex values, so both themes keep working.
+
 ## Viktorious Studio
 
 `/studio` is the landing page for Viktorious Studio. Each demo is one file in

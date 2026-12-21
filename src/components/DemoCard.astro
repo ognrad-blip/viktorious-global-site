@@ -13,11 +13,11 @@ const link = demo.live ? { href: demo.url, target: '_blank', rel: 'noopener' } :
   <div class="relative flex h-40 items-end overflow-hidden border-b border-line bg-paper p-5" aria-hidden="true">
     <div class="grid-lines absolute inset-0 opacity-80"></div>
     <div class:list={['absolute -top-16 -right-10 h-44 w-44 rounded-full blur-3xl transition-opacity duration-700', demo.live ? 'bg-accent/30 group-hover:opacity-100 opacity-70' : 'bg-white/[0.06]']}></div>
-    <span class="relative font-mono text-[2.75rem] leading-none font-medium tracking-[-0.04em] text-fjord/20 transition-colors duration-500 group-hover:text-accent/70">{n}</span>
+    <span class="relative font-mono text-[2.75rem] leading-none font-medium tracking-[-0.04em] text-fjord/20 transition-colors duration-500 group-hover:text-accent-ink/70">{n}</span>
   </div>
   <div class="flex flex-1 flex-col p-6 sm:p-7">
     <div class="flex flex-wrap items-center gap-2">
-      <span class:list={['pill gap-2', demo.live ? 'border-accent/40 text-accent' : 'border-white/15 text-muted']}>
+      <span class:list={['pill gap-2', demo.live ? 'border-accent/40 text-accent-ink' : 'border-white/15 text-muted']}>
         <span aria-hidden="true" class:list={['h-1.5 w-1.5 rounded-full', demo.live ? 'pulse-dot bg-accent' : 'bg-muted']}></span>{demo.live ? ui.live : ui.soon}
       </span>
       {demo.tags.map((tag) => <span class="pill border-white/10 text-muted" set:html={rich(tag)} />)}
@@ -25,7 +25,7 @@ const link = demo.live ? { href: demo.url, target: '_blank', rel: 'noopener' } :
     <h3 class="mt-5 text-xl font-medium tracking-tight text-fjord" set:html={rich(demo.title)} />
     <p class="mt-3 flex-1 text-[0.95rem] leading-relaxed text-muted" set:html={rich(demo.summary)} />
     {demo.live && (
-      <span class="mt-7 inline-flex items-center gap-2 text-[0.95rem] font-medium text-fjord transition-colors group-hover:text-accent">
+      <span class="mt-7 inline-flex items-center gap-2 text-[0.95rem] font-medium text-fjord transition-colors group-hover:text-accent-ink">
         {ui.open} <span aria-hidden="true" class="transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
       </span>
     )}
