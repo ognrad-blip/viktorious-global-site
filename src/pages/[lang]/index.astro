@@ -5,6 +5,8 @@ import { langPaths, t, type Lang } from '../../i18n';
 import Steps from '../../components/Steps.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import { rich } from '../../lib/text';
+import DemoCard from '../../components/DemoCard.astro';
+import { demosFor } from '../../lib/studio';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
@@ -12,6 +14,8 @@ const ui = t(lang).home;
 const page = (await getEntry('pages', `${lang}/home`))!;
 const d = page.data;
 const team = (await getEntry('pages', `${lang}/team`))!.data.members ?? [];
+const studio = t(lang).studio;
+const demos = (await demosFor(lang)).slice(0, 3);
 const pad = (i: number) => String(i + 1).padStart(2, '0');
 // Proof cards: only cases a client has agreed to (draft: false) are shown.
 const cases = (d.cases ?? []).filter((c) => !c.draft);
@@ -46,7 +50,7 @@ const icons = [
         <h1 class="display gradient-text mt-7 text-[2.75rem] sm:text-6xl lg:text-[5.2rem]">{d.heading}</h1>
         <p class="mt-8 max-w-xl text-lg leading-relaxed text-fjord-100/85 sm:text-xl">{d.lead}</p>
         <div class="mt-10 flex flex-col gap-3 sm:flex-row">
-          <a href={`/${lang}/sales/`} class="btn btn-copper">{ui.salesBtn} <span class="arr" aria-hidden="true">→</span></a>
+          <a href={`/${lang}/sales/`} class="btn btn-primary">{ui.salesBtn} <span class="arr" aria-hidden="true">→</span></a>
           <a href={`/${lang}/customer-service/`} class="btn btn-ghost-light">{ui.csBtn} <span class="arr" aria-hidden="true">→</span></a>
         </div>
         <p class="mt-8 text-[0.95rem]"><a href={`/${lang}/trade/`} class="text-fjord-100/80 underline decoration-white/25 underline-offset-4 transition-colors hover:text-white hover:decoration-white">{ui.tradeLink} <span aria-hidden="true">→</span></a></p>
@@ -104,7 +108,7 @@ const icons = [
     <ul class="mt-14 grid gap-5 md:mt-20 md:grid-cols-2" data-stagger>
       {d.items?.map((it, i) => (
         <li class="flex">
-          <a href={it.href} class:list={['card group flex w-full flex-col overflow-hidden p-8 sm:p-10 lg:p-12', i === 0 && 'on-dark !border-fjord-800 !bg-fjord-900 text-white']}>
+          <a href={it.href} class:list={['card group flex w-full flex-col overflow-hidden p-8 sm:p-10 lg:p-12', i === 0 && 'on-dark text-white']}>
             {i === 0 && <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-fjord-500/25 blur-3xl"></div>}
             <div class="relative flex items-start justify-between">
               <span class:list={['flex h-14 w-14 items-center justify-center rounded-2xl', i === 0 ? 'bg-white/10 text-white' : 'bg-fjord-50 text-fjord']}>
@@ -116,7 +120,7 @@ const icons = [
             <p class:list={['relative mt-5 flex-1 text-lg leading-relaxed', i === 0 ? 'text-fjord-100/80' : 'text-muted']} set:html={rich(it.text)} />
             <span class:list={['relative mt-10 inline-flex items-center gap-2 font-semibold', i === 0 ? 'text-white' : 'text-fjord']}>
               {ui.readMore}
-              <span aria-hidden="true" class:list={['flex h-9 w-9 items-center justify-center rounded-full border transition-all duration-500 group-hover:translate-x-1', i === 0 ? 'border-white/25 group-hover:bg-white group-hover:text-fjord' : 'border-fjord/25 group-hover:bg-fjord group-hover:text-white']}>→</span>
+              <span aria-hidden="true" class:list={['flex h-9 w-9 items-center justify-center rounded-full border transition-all duration-500 group-hover:translate-x-1', i === 0 ? 'border-white/25 group-hover:bg-fjord group-hover:text-paper' : 'border-fjord/25 group-hover:bg-fjord group-hover:text-paper']}>→</span>
             </span>
           </a>
         </li>
@@ -125,7 +129,7 @@ const icons = [
   </section>
 
   <!-- Why us -->
-  <section class="border-y border-line bg-white" aria-labelledby="why">
+  <section class="border-y border-line bg-stone" aria-labelledby="why">
     <div class="wrap section grid gap-14 lg:grid-cols-12">
       <div class="lg:col-span-5">
         <div class="lg:sticky lg:top-28">
@@ -135,8 +139,8 @@ const icons = [
       </div>
       <ol class="grid gap-5 sm:grid-cols-2 lg:col-span-7" data-stagger>
         {d.proofs?.map((p, i) => (
-          <li class="card hover flex flex-col !bg-paper p-7 sm:p-8">
-            <span class="num text-[3.5rem] leading-none font-semibold tracking-[-0.05em] text-fjord-100">{pad(i)}</span>
+          <li class="card hover flex flex-col p-7 sm:p-8">
+            <span class="num font-mono text-sm font-medium text-accent">{pad(i)}</span>
             <h3 class="mt-8 text-xl font-semibold tracking-tight text-fjord">{p.title}</h3>
             <p class="mt-3 leading-relaxed text-muted" set:html={rich(p.text)} />
           </li>
@@ -185,7 +189,7 @@ const icons = [
       <ul class:list={['mt-14 grid gap-4 sm:grid-cols-2 md:mt-16', team.length === 5 ? 'lg:grid-cols-5' : 'lg:grid-cols-4']} data-stagger>
         {team.map((m) => (
           <li class="card hover flex flex-col p-6">
-            <span aria-hidden="true" class="flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-fjord to-fjord-700 text-base font-semibold tracking-tight text-white">{m.initials}</span>
+            <span aria-hidden="true" class="flex h-14 w-14 items-center justify-center rounded-full border border-accent/30 bg-accent/[0.08] font-mono text-sm font-medium text-accent">{m.initials}</span>
             <h3 class="mt-6 font-semibold tracking-tight text-fjord">{m.name}</h3>
             <p class="mt-1.5 text-sm leading-relaxed text-muted">{m.role}</p>
           </li>
@@ -204,9 +208,28 @@ const icons = [
       </div>
       <ul class="grid content-start gap-3 md:col-span-5 md:col-start-8" data-stagger>
         {alsoLinks.map((l) => (
-          <li><a href={l.href} class="card group flex items-center justify-between gap-4 px-6 py-5 font-semibold text-fjord">{l.label} <span aria-hidden="true" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-fjord/20 transition-all duration-500 group-hover:bg-fjord group-hover:text-white">→</span></a></li>
+          <li><a href={l.href} class="card group flex items-center justify-between gap-4 px-6 py-5 font-semibold text-fjord">{l.label} <span aria-hidden="true" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-fjord/20 transition-all duration-500 group-hover:bg-fjord group-hover:text-paper">→</span></a></li>
         ))}
       </ul>
+    </div>
+  </section>
+
+  <!-- Viktorious Studio -->
+  <section class="band" aria-labelledby="studio">
+    <div class="wrap section">
+      <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+        <div>
+          <p class="eyebrow"><span class="n">06</span>{studio.homeEyebrow}</p>
+          <h2 id="studio" class="h-section mt-5 max-w-2xl">{studio.homeHeading}</h2>
+          <p class="lead mt-6 max-w-xl">{studio.homeText}</p>
+        </div>
+        <a href={`/${lang}/studio/`} class="btn btn-ghost self-start md:self-auto">{studio.homeLink} <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+      {demos.length > 0 && (
+        <ul class="mt-14 grid gap-5 sm:grid-cols-2 md:mt-16 lg:grid-cols-3" data-stagger>
+          {demos.map((demo, i) => <li class="flex"><DemoCard demo={demo} n={pad(i)} /></li>)}
+        </ul>
+      )}
     </div>
   </section>
 

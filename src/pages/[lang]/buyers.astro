@@ -17,18 +17,18 @@ const { Content } = await render(page);
 ---
 <Base title={d.title} description={d.description}>
   <PageHead dark eyebrow={ui.eyebrow} heading={d.heading} lead={d.lead}>
-    {d.cta && <a href={d.cta.href} class="btn btn-copper mt-10">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>}
+    {d.cta && <a href={d.cta.href} class="btn btn-primary mt-10">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>}
   </PageHead>
 
   <section class="wrap section grid gap-12 md:grid-cols-12" aria-labelledby="get">
     <div class="md:col-span-4">
       <p class="eyebrow"><span class="n">01</span>{ui.getEyebrow}</p>
       <h2 id="get" class="h-section mt-5">{ui.getHeading}</h2>
-      <div class="mt-8 border-l-2 border-fjord pl-5">
+      <div class="mt-8 border-l-2 border-accent pl-5">
         <p class="font-semibold text-fjord">{ui.direct}</p>
         <p class="mt-1 text-[0.95rem] text-muted">{ui.directNote}</p>
       </div>
-      {d.confidential && <p class="mt-8 rounded-xl border border-line bg-white px-6 py-5 text-[0.95rem] leading-relaxed text-ink"><span class="font-semibold text-fjord">{t(lang).confidential}</span>{d.confidential}</p>}
+      {d.confidential && <p class="mt-8 rounded-xl border border-line bg-elev px-6 py-5 text-[0.95rem] leading-relaxed text-ink"><span class="font-semibold text-fjord">{t(lang).confidential}</span>{d.confidential}</p>}
     </div>
     <ol class="border-t border-line md:col-span-8">
       {d.items?.map((it, i) => (
@@ -42,7 +42,7 @@ const { Content } = await render(page);
   </section>
 
   {d.options && (
-    <section class="border-t border-line bg-white" aria-labelledby="ways">
+    <section class="border-t border-line bg-stone" aria-labelledby="ways">
       <div class="wrap section">
         <p class="eyebrow"><span class="n">02</span>{ui.paysEyebrow}</p>
         <h2 id="ways" class="h-section mt-5 max-w-2xl">{ui.paysHeading}</h2>
@@ -59,7 +59,7 @@ const { Content } = await render(page);
     </section>
   )}
 
-  <section class="border-y border-line bg-white" aria-labelledby="how">
+  <section class="border-y border-line bg-stone" aria-labelledby="how">
     <div class="wrap section">
       <p class="eyebrow"><span class="n">03</span>{ui.howEyebrow}</p>
       <h2 id="how" class="h-section mt-5 max-w-2xl">{ui.howHeading}</h2>
@@ -74,7 +74,7 @@ const { Content } = await render(page);
     <div class="prose-vg md:col-span-8 max-w-3xl"><Content /></div>
   </section>
 
-  {d.faq && <div class="border-t border-line bg-white"><Faq items={d.faq} n="05" /></div>}
+  {d.faq && <div class="border-t border-line bg-stone"><Faq items={d.faq} n="05" /></div>}
 
   {d.cta && <CtaBand heading={ui.ready} href={d.cta.href} label={d.cta.label} />}
 </Base>

@@ -11,7 +11,7 @@ const { eyebrow, heading, lead, status } = Astro.props;
     {eyebrow ? <p class="eyebrow">{eyebrow}</p> : <span />}
     <h1 class="display mt-6 max-w-5xl text-[2.5rem] sm:text-6xl lg:text-[4.5rem]" set:html={rich(heading)} />
     {lead ? <p class="mt-8 max-w-2xl text-lg leading-relaxed text-fjord-100/85 sm:text-xl" set:html={rich(lead)} /> : <span />}
-    {status && <p class="mt-8 inline-flex items-center gap-2 rounded-full border border-[#C9A100] bg-[#FFF8D6] px-3.5 py-1.5 text-sm font-medium text-[#5A4300]"><span aria-hidden="true">●</span>{status}</p>}
+    {status && <p class="mt-8 inline-flex items-center gap-2 rounded-full border border-[#F5C842]/50 bg-[#F5C842]/10 px-3.5 py-1.5 text-sm font-medium text-[#F3D27A]"><span aria-hidden="true">●</span>{status}</p>}
     <div><slot /></div>
   </div>
 </section>

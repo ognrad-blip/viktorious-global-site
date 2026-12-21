@@ -11,13 +11,13 @@ const label = { en: 'EN', no: 'NO', sr: 'SR' } as const;
 const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
 ---
 <header data-header class="group/h sticky top-0 z-30 border-b border-white/[0.07] bg-fjord-950 text-white backdrop-blur-xl transition-[background-color,box-shadow] duration-500 data-[scrolled]:bg-fjord-950/85 data-[scrolled]:shadow-[0_10px_30px_-20px_rgba(0,0,0,.6)]">
-  <div class="wrap flex h-[4.25rem] items-center justify-between gap-3 sm:gap-6">
+  <div class="wrap flex h-[4.25rem] items-center justify-between gap-3 sm:gap-4 2xl:gap-6">
     <a href={`/${lang}/`} aria-label={ui.homeAria} class="shrink-0"><Logo light /></a>
-    <nav aria-label={ui.mainNav} class="hidden lg:block">
-      <ul class="flex items-center gap-1 text-[0.88rem] whitespace-nowrap">
+    <nav aria-label={ui.mainNav} class="hidden xl:block">
+      <ul class="flex items-center gap-0.5 text-[0.84rem] whitespace-nowrap 2xl:gap-1 2xl:text-[0.88rem]">
         {nav.map((n) => (
           <li>
-            <a href={n.href} class:list={['rounded-full px-3.5 py-2 transition-colors duration-300', path === n.href ? 'bg-white/10 text-white' : 'text-fjord-100/75 hover:bg-white/[0.06] hover:text-white']} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a>
+            <a href={n.href} class:list={['rounded-lg px-2 py-2 transition-colors duration-300 2xl:px-3.5', path === n.href ? 'bg-white/10 text-white' : 'text-fjord-100/75 hover:bg-white/[0.06] hover:text-white']} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a>
           </li>
         ))}
       </ul>
@@ -31,8 +31,8 @@ const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
           </>
         ))}
       </nav>
-      <a href={bookHref} class="btn btn-copper min-w-0 rounded-xl text-center leading-tight sm:rounded-full sm:whitespace-nowrap px-3 py-2 text-[0.78rem] sm:px-5 sm:py-2.5 sm:text-[0.85rem]" rel={company.calendarUrl ? 'noopener' : undefined}>{ui.book}</a>
-      <details class="relative lg:hidden">
+      <a href={bookHref} class="btn btn-primary min-w-0 text-center leading-tight sm:shrink-0 sm:whitespace-nowrap px-3 py-2 text-[0.78rem] sm:px-5 sm:py-2.5 sm:text-[0.85rem]" rel={company.calendarUrl ? 'noopener' : undefined}>{ui.book}</a>
+      <details class="relative xl:hidden">
         <summary class="flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-full border border-white/15 text-white transition-colors hover:bg-white/10 [&::-webkit-details-marker]:hidden" aria-label={ui.menu}>
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5h12M2 11h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </summary>
