@@ -24,7 +24,7 @@ Erklæringen er skrevet for å oppfylle både EUs personvernforordning ([GDPR, f
 
 **E-post og telefon:** det du selv velger å sende meg.
 
-Jeg bruker ikke sporingscookies. Hvis det blir lagt til besøksstatistikk, vil den være uten cookies og ikke identifisere deg.
+Jeg bruker ikke sporingscookies. Hvis det blir lagt til besøksstatistikk, vil den være uten cookies og ikke identifisere deg. Hvis du bytter mellom lyst og mørkt utseende på nettstedet, lagres valget i din egen nettleser slik at nettstedet husker det. Det sendes ikke til meg og brukes ikke til å identifisere deg.
 
 ## Hvorfor jeg bruker opplysningene, og rettslig grunnlag
 

@@ -3,8 +3,9 @@
 // Text is outlined from Manrope so it renders the same everywhere. Source files: public/brand/.
 interface Props { light?: boolean }
 const { light = false } = Astro.props;
-const c = light ? '#F7F6F2' : '#1F3A5F';
-const t = light ? '#E0823C' : '#D0702E';
+// Colours follow the theme: the wordmark takes the page's foreground colour.
+const c = light ? 'var(--color-fjord)' : '#1F3A5F';
+const t = light ? 'var(--logo-point)' : '#D0702E';
 const g = light ? 0.6 : 0.55;
 ---
 <svg

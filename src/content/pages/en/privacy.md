@@ -24,7 +24,7 @@ This notice is written to meet both the EU General Data Protection Regulation ([
 
 **Email and phone:** whatever you choose to send me.
 
-I do not use tracking cookies. If analytics are added, they will be cookieless and will not identify you.
+I do not use tracking cookies. If analytics are added, they will be cookieless and will not identify you. If you switch between the light and dark look of the site, that choice is saved in your own browser so the site remembers it. It is not sent to me and it is not used to identify you.
 
 ## Why I use it, and the legal basis
 

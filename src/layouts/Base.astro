@@ -35,7 +35,17 @@ const fullTitle = title === 'Viktorious Global' ? title : `${title} | Viktorious
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="robots" content="noindex" />
-    <script is:inline>document.documentElement.classList.add('js');</script>
+    <script is:inline>
+      // Runs before the page paints, so the chosen theme shows without a flash.
+      // The choice is kept in localStorage on this device only. Dark is the default.
+      (() => {
+        const d = document.documentElement;
+        d.classList.add('js');
+        let th = 'dark';
+        try { if (localStorage.getItem('theme') === 'light') th = 'light'; } catch {}
+        d.dataset.theme = th;
+      })();
+    </script>
   </head>
   <body class="min-h-screen flex flex-col">
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-fjord focus:text-paper focus:px-3 focus:py-2">{t(lang).skip}</a>
@@ -44,6 +54,19 @@ const fullTitle = title === 'Viktorious Global' ? title : `${title} | Viktorious
       <slot />
     </main>
     <Footer />
+    <script is:inline>
+      (() => {
+        const meta = document.querySelector('meta[name="theme-color"]');
+        const paint = () => { if (meta) meta.content = document.documentElement.dataset.theme === 'light' ? '#E3D2BD' : '#0B0B0B'; };
+        paint();
+        document.querySelectorAll('[data-theme-toggle]').forEach((b) => b.addEventListener('click', () => {
+          const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+          document.documentElement.dataset.theme = next;
+          try { localStorage.setItem('theme', next); } catch {}
+          paint();
+        }));
+      })();
+    </script>
     <script is:inline>
       (() => {
         const main = document.getElementById('main');

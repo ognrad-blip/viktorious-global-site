@@ -24,7 +24,7 @@ Ovo obaveštenje je sačinjeno tako da ispuni zahteve i Opšte uredbe EU o zašt
 
 **Imejl i telefon:** ono što sami odlučite da mi pošaljete.
 
-Ne koristim kolačiće za praćenje. Ako se doda analitika posećenosti, biće bez kolačića i neće vas identifikovati.
+Ne koristim kolačiće za praćenje. Ako se doda analitika posećenosti, biće bez kolačića i neće vas identifikovati. Ako promenite svetli ili tamni izgled sajta, taj izbor se čuva u vašem pregledaču da bi ga sajt zapamtio. Ne šalje se meni i ne koristi se za vašu identifikaciju.
 
 ## Zašto ih koristim, i pravni osnov
 
