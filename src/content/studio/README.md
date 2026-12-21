@@ -17,5 +17,4 @@ sr: { title: "...", summary: "..." }
 ```
 
 Text in [square brackets] is a placeholder and is highlighted on the site.
-The three example files are placeholders: replace or delete them. The newest
-three cards also show on the home page.
+The first three cards by `order` also show on the home page.
