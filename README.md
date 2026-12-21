@@ -24,3 +24,16 @@ npm run check:rules  # checks hard rules (banned names, wrong region words, pric
 Phase 1: English pages Home, For buyers, For manufacturers, Contact, Company, Privacy, plus footer.
 Phase 2 (started): every page also in Norwegian (`/no`) and Serbian Latin (`/sr`), with hreflang and the EN / NO / SR switcher. Text is a draft for review.
 The site is set to `noindex` and `robots.txt` blocks crawlers until launch (Phase 3).
+
+## Design (Dec 2026: dark tech)
+
+The whole site uses one dark palette, set in `src/styles/global.css` under `@theme`:
+background `#0B0B0B`, raised surfaces `#171717`, text `#FBFBFB`, accent `#6EC2FF`.
+The primary button is a light fill; the accent is for small highlights. The token
+names `fjord`, `paper` and `stone` are kept from the earlier light design.
+
+## Viktorious Studio
+
+`/studio` is the landing page for Viktorious Studio. Each demo is one file in
+`src/content/studio/` (see the README there). The first three also show on the
+home page. Page text is in `src/content/pages/<lang>/studio.md`.

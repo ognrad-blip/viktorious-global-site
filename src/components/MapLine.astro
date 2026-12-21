@@ -26,15 +26,15 @@ const ox = x(origin.lon), oy = y(origin.lat);
       const mx = (ox + cx) / 2 + (c.anchor === 'end' ? -18 : 18), my = (oy + cy) / 2;
       return (
         <g>
-          <path d={`M${ox},${oy} Q${mx},${my} ${cx},${cy}`} fill="none" stroke="#1F3A5F" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7" />
-          <circle cx={cx} cy={cy} r="4.5" fill="#1F3A5F" />
-          <text x={cx + c.dx} y={cy + 4} text-anchor={c.anchor} font-size="12" font-weight="600" fill="#1F3A5F">{cityNames[i]}</text>
+          <path d={`M${ox},${oy} Q${mx},${my} ${cx},${cy}`} fill="none" stroke="#6EC2FF" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7" />
+          <circle cx={cx} cy={cy} r="4.5" fill="#6EC2FF" />
+          <text x={cx + c.dx} y={cy + 4} text-anchor={c.anchor} font-size="12" font-weight="600" fill="#E9E9E9">{cityNames[i]}</text>
         </g>
       );
     })}
-    <circle cx={ox} cy={oy} r="9" fill="none" stroke="#1F3A5F" stroke-width="1.5" />
-    <circle cx={ox} cy={oy} r="5" fill="#1F3A5F" />
-    <text x={ox + 14} y={oy + 4} font-size="13" font-weight="700" fill="#1F3A5F">{ui.serbia}</text>
+    <circle cx={ox} cy={oy} r="9" fill="none" stroke="#6EC2FF" stroke-width="1.5" />
+    <circle cx={ox} cy={oy} r="5" fill="#6EC2FF" />
+    <text x={ox + 14} y={oy + 4} font-size="13" font-weight="700" fill="#FBFBFB">{ui.serbia}</text>
   </svg>
   <figcaption class="mt-2 text-sm text-muted">{ui.note}</figcaption>
 </figure>

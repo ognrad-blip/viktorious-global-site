@@ -31,14 +31,14 @@ const fullTitle = title === 'Viktorious Global' ? title : `${title} | Viktorious
     <meta property="og:type" content="website" />
     <meta property="og:locale" content={ogLocale[lang]} />
     <meta property="og:url" content={canonical} />
-    <meta name="theme-color" content="#1F3A5F" />
+    <meta name="theme-color" content="#0B0B0B" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="robots" content="noindex" />
     <script is:inline>document.documentElement.classList.add('js');</script>
   </head>
   <body class="min-h-screen flex flex-col">
-    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-3 focus:py-2">{t(lang).skip}</a>
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-fjord focus:text-paper focus:px-3 focus:py-2">{t(lang).skip}</a>
     <Header />
     <main id="main" class="flex-1">
       <slot />

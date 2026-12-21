@@ -57,4 +57,23 @@ const pages = defineCollection({
   }),
 });
 
-export const collections = { pages };
+// Viktorious Studio demos: one file per demo in src/content/studio/, with the
+// title and summary in all three languages. See src/content/studio/README.md.
+const demoText = z.object({ title: z.string(), summary: z.string() });
+const studio = defineCollection({
+  loader: glob({ pattern: ['**/*.md', '!README.md'], base: './src/content/studio' }),
+  schema: z.object({
+    order: z.number().default(100),
+    // Full link to the demo. Leave empty while the demo is not public yet.
+    url: z.string().url().optional().or(z.literal('')),
+    status: z.enum(['live', 'soon']).default('soon'),
+    tags: z.array(z.string()).default([]),
+    // Hidden from the site while true.
+    draft: z.boolean().default(false),
+    en: demoText,
+    no: demoText,
+    sr: demoText,
+  }),
+});
+
+export const collections = { pages, studio };

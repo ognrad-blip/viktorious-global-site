@@ -8,7 +8,7 @@ interface Props {
 }
 const { data, eyebrow, n } = Astro.props;
 ---
-<section class="border-y border-line bg-white" aria-labelledby="compare"><div class="wrap section">
+<section class="border-y border-line bg-stone" aria-labelledby="compare"><div class="wrap section">
   <p class="eyebrow">{n && <span class="n">{n}</span>}{eyebrow}</p>
   <h2 id="compare" class="h-section mt-5 max-w-3xl">{data.heading}</h2>
   {data.intro && <p class="mt-4 max-w-xl text-muted">{data.intro}</p>}
@@ -16,7 +16,7 @@ const { data, eyebrow, n } = Astro.props;
     <div class="hidden grid-cols-[14rem_1fr_1fr] md:grid">
       <span></span>
       <span class="px-6 py-4 text-sm font-semibold text-muted">{data.columns[0]}</span>
-      <span class="bg-fjord px-6 py-4 text-sm font-semibold text-white">{data.columns[1]}</span>
+      <span class="rounded-t-xl border-x border-t border-accent/30 bg-accent/[0.08] px-6 py-4 text-sm font-semibold text-accent">{data.columns[1]}</span>
     </div>
     {data.rows.map((r) => (
       <div class="grid border-b border-line md:grid-cols-[14rem_1fr_1fr]">
@@ -25,7 +25,7 @@ const { data, eyebrow, n } = Astro.props;
           <p class="text-xs font-semibold uppercase tracking-wider text-muted md:hidden">{data.columns[0]}</p>
           <p class="mt-1 leading-relaxed text-muted md:mt-0">{r.hire}</p>
         </div>
-        <div class="mb-4 bg-paper p-4 md:mb-0 md:bg-fjord-100/50 md:px-6 md:py-5">
+        <div class="mb-4 bg-paper p-4 md:mb-0 md:border-x md:border-accent/30 md:bg-accent/[0.05] md:px-6 md:py-5">
           <p class="text-xs font-semibold uppercase tracking-wider text-fjord md:hidden">{data.columns[1]}</p>
           <p class="mt-1 leading-relaxed text-ink md:mt-0">{r.me}</p>
         </div>

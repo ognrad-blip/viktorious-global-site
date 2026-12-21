@@ -25,14 +25,14 @@ const nFaq = no();
 ---
 <Base title={d.title} description={d.description}>
   <PageHead dark eyebrow={slug === 'sales' ? ui.salesEyebrow : ui.csEyebrow} heading={d.heading} lead={d.lead}>
-    {d.cta && <a href={d.cta.href} class="btn btn-copper mt-10">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>}
+    {d.cta && <a href={d.cta.href} class="btn btn-primary mt-10">{d.cta.label} <span class="arr" aria-hidden="true">→</span></a>}
   </PageHead>
 
   <section class="wrap section grid gap-12 md:grid-cols-12" aria-labelledby="what">
     <div class="md:col-span-4">
       <p class="eyebrow"><span class="n">{nWhat}</span>{ui.whatEyebrow}</p>
       <h2 id="what" class="h-section mt-5">{d.whatHeading}</h2>
-      {d.guarantee && <p class="mt-8 border-l-2 border-fjord pl-5 text-[0.95rem] leading-relaxed text-ink" set:html={rich(d.guarantee)} />}
+      {d.guarantee && <p class="mt-8 border-l-2 border-accent pl-5 text-[0.95rem] leading-relaxed text-ink" set:html={rich(d.guarantee)} />}
     </div>
     <ol class="border-t border-line md:col-span-8">
       {d.items?.map((p, i) => (
@@ -48,7 +48,7 @@ const nFaq = no();
   {d.compare && (
     <Compare data={d.compare} eyebrow={ui.compareEyebrow} n={nCompare}>
       {d.qualify && (
-        <div class="mt-12 max-w-3xl border-l-2 border-fjord pl-5">
+        <div class="mt-12 max-w-3xl border-l-2 border-accent pl-5">
           <h3 class="text-lg font-semibold tracking-tight text-fjord">{d.qualify.heading}</h3>
           <p class="mt-2 leading-relaxed text-ink" set:html={rich(d.qualify.text)} />
         </div>
@@ -71,7 +71,7 @@ const nFaq = no();
     </section>
   )}
 
-  <section class="border-y border-line bg-white" aria-labelledby="start">
+  <section class="border-y border-line bg-stone" aria-labelledby="start">
     <div class="wrap section">
       <p class="eyebrow"><span class="n">{nStart}</span>{ui.startEyebrow}</p>
       <h2 id="start" class="h-section mt-5 max-w-2xl">{d.startHeading}</h2>
