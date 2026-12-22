@@ -21,6 +21,17 @@ choices:
   - { url: "https://majstor-demo.vercel.app/demo/keramicar/", image: ../../assets/studio/keramicar.jpg, en: "Tiler", no: "Flislegger", sr: "Keramičar" }
   - { url: "https://majstor-demo.vercel.app/demo/stolar/", image: ../../assets/studio/stolar.jpg, en: "Joiner", no: "Møbelsnekker", sr: "Stolar" }
   - { url: "https://majstor-demo.vercel.app/demo/parketar/", image: ../../assets/studio/parketar.jpg, en: "Parquet fitter", no: "Parkettlegger", sr: "Parketar" }
+  - { url: "https://majstor-demo.vercel.app/demo/auto-skola/", image: ../../assets/studio/auto-skola.jpg, en: "Driving school", no: "Kjøreskole", sr: "Auto škola" }
+  - { url: "https://majstor-demo.vercel.app/demo/dom-za-stare/", image: ../../assets/studio/dom-za-stare.jpg, en: "Care home", no: "Eldrehjem", sr: "Dom za stare" }
+  - { url: "https://majstor-demo.vercel.app/demo/knjigovodstvo/", image: ../../assets/studio/knjigovodstvo.jpg, en: "Accounting", no: "Regnskap", sr: "Knjigovodstvo" }
+  - { url: "https://majstor-demo.vercel.app/demo/proslave/", image: ../../assets/studio/proslave.jpg, en: "Event venue", no: "Selskapslokale", sr: "Sala za proslave" }
+  - { url: "https://majstor-demo.vercel.app/demo/smestaj/", image: ../../assets/studio/smestaj.jpg, en: "Holiday rental", no: "Feriebolig", sr: "Privatni smeštaj" }
+  - { url: "https://majstor-demo.vercel.app/demo/kamenorezac/", image: ../../assets/studio/kamenorezac.jpg, en: "Stonemason", no: "Steinhogger", sr: "Kamenorezac" }
+  - { url: "https://majstor-demo.vercel.app/demo/veterinar/", image: ../../assets/studio/veterinar.jpg, en: "Veterinary clinic", no: "Veterinærklinikk", sr: "Veterinar" }
+  - { url: "https://majstor-demo.vercel.app/demo/igraonica/", image: ../../assets/studio/igraonica.jpg, en: "Kids' playroom", no: "Lekeland", sr: "Igraonica" }
+  - { url: "https://majstor-demo.vercel.app/demo/proizvodjac/", image: ../../assets/studio/proizvodjac.jpg, en: "Small manufacturer", no: "Liten produsent", sr: "Mali proizvođač" }
+  - { url: "https://majstor-demo.vercel.app/demo/ordinacija/", image: ../../assets/studio/ordinacija.jpg, en: "Small practice", no: "Liten praksis", sr: "Mala ordinacija" }
+  - { url: "https://majstor-demo.vercel.app/demo/pogrebne-usluge/", image: ../../assets/studio/pogrebne-usluge.jpg, en: "Funeral services", no: "Begravelsesbyrå", sr: "Pogrebne usluge" }
 en:
   title: "Websites for tradespeople and repair shops"
   summary: "Fifteen trades, one site for each, every one with its own look: from car repair, plumbing and electrical work to painters, tilers and carpenters. Services, opening hours, Google reviews and, on a phone, a call button that is always within reach. The businesses in the examples are made up. The demo is in Serbian."
