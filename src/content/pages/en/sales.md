@@ -91,6 +91,8 @@ faq:
   # DRAFT for lawyer review (Dec 2026): own lists vs. client lists.
   - q: How do you handle personal data?
     a: "It depends on whose lists they are. Your own contact lists, customer data and CRM we handle only on your instructions, under a written data processing agreement, and your company stays responsible for them. Contact lists we build on our own are our responsibility under the GDPR, and we tell the people we contact where we got their details. Serbia is outside the EEA, so the agreement also has to cover the transfer of data under [chapter V of the GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj). We settle that with you before we start."
+  - q: "Can you also help with AI?"
+    a: "Yes. Srdjan's team builds AI solutions under the name [Viktorious AI](https://viktorious-ai.vercel.app/en/), for example tools that find companies, prepare the first contact and keep your CRM up to date. It is optional and agreed separately."
   - q: Is it confidential?
     a: Yes. We work under strict NDA. Your prices, customers and plans stay between us, and we name you as a reference only if you allow it.
 cta:

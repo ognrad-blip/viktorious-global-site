@@ -1,13 +1,58 @@
 {
   "trailingSlash": true,
-  "redirects": [{ "source": "/", "destination": "/no/", "permanent": false }],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/no/",
+      "permanent": false
+    },
+    {
+      "source": "/sr/services/",
+      "destination": "https://viktorious-ai.vercel.app/sr/services/",
+      "permanent": false
+    },
+    {
+      "source": "/:lang(en|no)/services/",
+      "destination": "https://viktorious-ai.vercel.app/en/services/",
+      "permanent": false
+    },
+    {
+      "source": "/sr/studio/",
+      "destination": "https://viktorious-ai.vercel.app/sr/studio/",
+      "permanent": false
+    },
+    {
+      "source": "/:lang(en|no)/studio/",
+      "destination": "https://viktorious-ai.vercel.app/en/studio/",
+      "permanent": false
+    },
+    {
+      "source": "/:lang(en|no|sr)/buyers/",
+      "destination": "/:lang/trade/buyers/",
+      "permanent": false
+    },
+    {
+      "source": "/:lang(en|no|sr)/manufacturers/",
+      "destination": "/:lang/trade/manufacturers/",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+        }
       ]
     }
   ]

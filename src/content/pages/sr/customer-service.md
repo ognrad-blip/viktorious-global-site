@@ -77,6 +77,8 @@ faq:
     a: Da. Mnogi razgovori sa kupcima su ujedno i prodajni. Na strani o prodaji pišemo kako to radimo.
   - q: "Šta ako prekinemo saradnju?"
     a: "Sve je vaše. Podaci o kupcima, istorija i procedure se izvoze i vraćaju vama."
+  - q: "Može li AI da preuzme deo upita?"
+    a: "Da, ako to želite. AI može da odgovara na jednostavna pitanja koja se ponavljaju, a naši ljudi preuzimaju ostalo. Rešenje pravi Srđanov tim pod imenom [Viktorious AI](https://viktorious-ai.vercel.app/sr/). To nije obavezno i dogovaramo ga posebno."
   - q: Da li je poverljivo?
     a: Da. Radimo uz strogi ugovor o poverljivosti (NDA). Vaše cene, kupci i procedure ostaju između nas, a kao referencu vas navodimo samo ako to dozvolite.
 cta:

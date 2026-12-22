@@ -31,6 +31,6 @@ Telefon, e-post, chat og sosiale medier for bedrifter i Norge, håndtert av team
 - Møter på stedet og tolking mellom norsk, serbisk og engelsk
 - Mellomledd og koordinator ved fusjoner og oppkjøp
 
-### AI-løsninger
+### [Viktorious AI](https://viktorious-ai.vercel.app/en/)
 
 Utvikling av AI-produkter, DevOps og integrasjon, levert av Srdjans team.

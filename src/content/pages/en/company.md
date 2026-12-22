@@ -31,6 +31,6 @@ Phone, email, chat and social media for companies in Norway, run by our team in 
 - In-person meetings and interpreting in Norwegian, Serbian and English
 - Intermediary and coordinator in mergers and buyouts
 
-### AI solutions
+### [Viktorious AI](https://viktorious-ai.vercel.app/en/)
 
 AI product development, DevOps and integration, built by Srdjan's team.

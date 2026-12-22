@@ -31,7 +31,7 @@ export function langFromUrl(url: URL): Lang {
   return isLang(seg) ? seg : defaultLang;
 }
 
-// The same page in another language: /en/buyers/ -> /no/buyers/.
+// The same page in another language: /en/trade/ -> /no/trade/.
 export function swapLang(path: string, lang: Lang): string {
   return /^\/(en|no|sr)(\/|$)/.test(path) ? path.replace(/^\/(en|no|sr)/, `/${lang}`) : `/${lang}/`;
 }
@@ -45,11 +45,12 @@ const en = {
   theme: 'Switch between light and dark',
   mainNav: 'Main',
   homeAria: 'Viktorious Global, home',
-  nav: { sales: 'Sales', customerService: 'Customer service', trade: 'Trade with Serbia', buyers: 'For buyers', manufacturers: 'For manufacturers', services: 'AI solutions', studio: 'Studio', team: 'Team', company: 'Company', contact: 'Contact', privacy: 'Privacy' },
+  nav: { sales: 'Sales', customerService: 'Customer service', trade: 'Trade with Serbia', buyers: 'For buyers', manufacturers: 'For manufacturers', team: 'Team', company: 'Company', contact: 'Contact', privacy: 'Privacy' },
   book: 'Book a meeting',
   placeholder: 'Placeholder: to be supplied',
   footer: {
     tagline: 'B2B sales and customer service in Norwegian, run from Serbia. Also trade between Serbia and Scandinavia.',
+    aiNote: 'AI solutions and websites for companies in Serbia:',
     site: 'Site',
     contact: 'Contact',
     company: 'Company',
@@ -97,7 +98,6 @@ const en = {
     alsoTrade: 'Trade between Serbia and Scandinavia',
     alsoBuyers: 'For buyers',
     alsoMakers: 'For manufacturers',
-    alsoAi: 'AI solutions',
     ctaHeading: 'Start with a conversation.',
     ctaText: 'The first meeting is free. Tell me what you need, and I will reply within one working day.',
     ctaBtn: 'Contact me',
@@ -165,10 +165,6 @@ const en = {
     whatEyebrow: 'About the Studio',
     stepsEyebrow: 'How it works',
     ready: 'Seen something you could use?',
-    homeEyebrow: 'Viktorious Studio',
-    homeHeading: 'Demos of what we build.',
-    homeText: 'The Studio is where we publish our demos, each with a link you can open and try.',
-    homeLink: 'Open the Studio',
   },
   team: {
     eyebrow: 'Team and how we work',
@@ -290,11 +286,12 @@ const no: Ui = {
   theme: 'Bytt mellom lyst og mørkt',
   mainNav: 'Hovedmeny',
   homeAria: 'Viktorious Global, forsiden',
-  nav: { sales: 'Salg', customerService: 'Kundeservice', trade: 'Handel med Serbia', buyers: 'For innkjøpere', manufacturers: 'For produsenter', services: 'AI-løsninger', studio: 'Studio', team: 'Teamet', company: 'Selskapet', contact: 'Kontakt', privacy: 'Personvern' },
+  nav: { sales: 'Salg', customerService: 'Kundeservice', trade: 'Handel med Serbia', buyers: 'For innkjøpere', manufacturers: 'For produsenter', team: 'Teamet', company: 'Selskapet', contact: 'Kontakt', privacy: 'Personvern' },
   book: 'Book et møte',
   placeholder: 'Plassholder: kommer',
   footer: {
     tagline: 'B2B-salg og kundeservice på norsk, drevet fra Serbia. Også handel mellom Serbia og Skandinavia.',
+    aiNote: 'AI-løsninger og nettsider for bedrifter i Serbia:',
     site: 'Sider',
     contact: 'Kontakt',
     company: 'Selskapet',
@@ -342,7 +339,6 @@ const no: Ui = {
     alsoTrade: 'Handel mellom Serbia og Skandinavia',
     alsoBuyers: 'For innkjøpere',
     alsoMakers: 'For produsenter',
-    alsoAi: 'AI-løsninger',
     ctaHeading: 'Start med en samtale.',
     ctaText: 'Det første møtet er gratis. Fortell meg hva dere trenger, så svarer jeg innen én virkedag.',
     ctaBtn: 'Kontakt meg',
@@ -410,10 +406,6 @@ const no: Ui = {
     whatEyebrow: 'Om Studio',
     stepsEyebrow: 'Slik fungerer det',
     ready: 'Sett noe dere kunne brukt?',
-    homeEyebrow: 'Viktorious Studio',
-    homeHeading: 'Demoer av det vi bygger.',
-    homeText: 'I Studio legger vi ut demoene våre, hver med en lenke du kan åpne og prøve.',
-    homeLink: 'Åpne Studio',
   },
   team: {
     eyebrow: 'Teamet og slik jobber vi',
@@ -533,11 +525,12 @@ const sr: Ui = {
   theme: 'Promenite svetlu ili tamnu temu',
   mainNav: 'Glavni meni',
   homeAria: 'Viktorious Global, početna strana',
-  nav: { sales: 'Prodaja', customerService: 'Korisnička podrška', trade: 'Trgovina sa Skandinavijom', buyers: 'Za kupce', manufacturers: 'Za proizvođače', services: 'AI rešenja', studio: 'Studio', team: 'Tim', company: 'O firmi', contact: 'Kontakt', privacy: 'Privatnost' },
+  nav: { sales: 'Prodaja', customerService: 'Korisnička podrška', trade: 'Trgovina sa Skandinavijom', buyers: 'Za kupce', manufacturers: 'Za proizvođače', team: 'Tim', company: 'O firmi', contact: 'Kontakt', privacy: 'Privatnost' },
   book: 'Zakažite sastanak',
   placeholder: 'Privremeno: biće dopunjeno',
   footer: {
     tagline: 'B2B prodaja i korisnička podrška na norveškom jeziku, iz Srbije. Takođe trgovina između Srbije i Skandinavije.',
+    aiNote: 'AI rešenja i sajtovi za firme u Srbiji:',
     site: 'Stranice',
     contact: 'Kontakt',
     company: 'Firma',
@@ -585,7 +578,6 @@ const sr: Ui = {
     alsoTrade: 'Trgovina između Srbije i Skandinavije',
     alsoBuyers: 'Za kupce',
     alsoMakers: 'Za proizvođače',
-    alsoAi: 'AI rešenja',
     ctaHeading: 'Počnimo razgovorom.',
     ctaText: 'Prvi sastanak je besplatan. Recite mi šta vam treba, i javiću vam se u roku od jednog radnog dana.',
     ctaBtn: 'Kontaktirajte me',
@@ -653,10 +645,6 @@ const sr: Ui = {
     whatEyebrow: 'O Studiju',
     stepsEyebrow: 'Kako to funkcioniše',
     ready: 'Videli ste nešto što bi vam koristilo?',
-    homeEyebrow: 'Viktorious Studio',
-    homeHeading: 'Demoi onoga što pravimo.',
-    homeText: 'U Studiju objavljujemo naše demoe, svaki sa linkom koji možete da otvorite i isprobate.',
-    homeLink: 'Otvori Studio',
   },
   team: {
     eyebrow: 'Tim i kako radimo',
@@ -779,8 +767,6 @@ export function navFor(lang: Lang) {
     { href: `/${lang}/sales/`, label: n.sales },
     { href: `/${lang}/customer-service/`, label: n.customerService },
     { href: `/${lang}/trade/`, label: n.trade },
-    { href: `/${lang}/services/`, label: n.services },
-    { href: `/${lang}/studio/`, label: n.studio },
     { href: `/${lang}/team/`, label: n.team },
     { href: `/${lang}/contact/`, label: n.contact },
   ];
@@ -804,11 +790,9 @@ export function footerNavFor(lang: Lang) {
   return [
     { href: `/${lang}/sales/`, label: n.sales },
     { href: `/${lang}/customer-service/`, label: n.customerService },
-    { href: `/${lang}/services/`, label: n.services },
-    { href: `/${lang}/studio/`, label: n.studio },
     { href: `/${lang}/trade/`, label: n.trade },
-    { href: `/${lang}/buyers/`, label: n.buyers },
-    { href: `/${lang}/manufacturers/`, label: n.manufacturers },
+    { href: `/${lang}/trade/buyers/`, label: n.buyers },
+    { href: `/${lang}/trade/manufacturers/`, label: n.manufacturers },
     { href: `/${lang}/team/`, label: n.team },
     { href: `/${lang}/company/`, label: n.company },
     { href: `/${lang}/contact/`, label: n.contact },

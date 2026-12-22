@@ -1,12 +1,12 @@
 ---
 import { getEntry, render } from 'astro:content';
-import Base from '../../layouts/Base.astro';
-import CtaBand from '../../components/CtaBand.astro';
-import { langPaths, t, type Lang } from '../../i18n';
-import PageHead from '../../components/PageHead.astro';
-import Steps from '../../components/Steps.astro';
-import Faq from '../../components/Faq.astro';
-import { rich } from '../../lib/text';
+import Base from '../../../layouts/Base.astro';
+import CtaBand from '../../../components/CtaBand.astro';
+import { langPaths, t, type Lang } from '../../../i18n';
+import PageHead from '../../../components/PageHead.astro';
+import Steps from '../../../components/Steps.astro';
+import Faq from '../../../components/Faq.astro';
+import { rich } from '../../../lib/text';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;

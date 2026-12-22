@@ -18,7 +18,7 @@ const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
       <ul class="flex items-center gap-0.5 text-[0.84rem] whitespace-nowrap 2xl:gap-1 2xl:text-[0.88rem]">
         {nav.map((n) => (
           <li>
-            <a href={n.href} class:list={['rounded-lg px-2 py-2 transition-colors duration-300 2xl:px-3.5', path === n.href ? 'bg-white/10 text-white' : 'text-fjord-100/75 hover:bg-white/[0.06] hover:text-white']} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a>
+            <a href={n.href} class:list={['rounded-lg px-2 py-2 transition-colors duration-300 2xl:px-3.5', path.startsWith(n.href) ? 'bg-white/10 text-white' : 'text-fjord-100/75 hover:bg-white/[0.06] hover:text-white']} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a>
           </li>
         ))}
       </ul>
@@ -43,7 +43,7 @@ const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
         </summary>
         <ul class="absolute right-0 z-20 mt-3 w-64 overflow-hidden rounded-2xl border border-white/10 bg-fjord-900 p-2 shadow-[0_30px_60px_-20px_rgba(0,0,0,.6)] backdrop-blur-xl">
           {nav.map((n) => (
-            <li><a href={n.href} class:list={['block rounded-xl px-4 py-3 transition-colors hover:bg-white/[0.07]', path === n.href ? 'bg-white/10 text-white' : 'text-fjord-100']} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a></li>
+            <li><a href={n.href} class:list={['block rounded-xl px-4 py-3 transition-colors hover:bg-white/[0.07]', path.startsWith(n.href) ? 'bg-white/10 text-white' : 'text-fjord-100']} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a></li>
           ))}
           <li class="mt-1 border-t border-white/10 pt-1 sm:hidden">
             <button type="button" data-theme-toggle class="theme-toggle-row flex w-full cursor-pointer items-center justify-between rounded-xl px-4 py-3 text-left text-fjord-100 transition-colors hover:bg-white/[0.07]">{ui.theme} <span aria-hidden="true" class="font-mono text-xs text-muted">◐</span></button>

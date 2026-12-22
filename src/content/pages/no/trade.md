@@ -31,10 +31,10 @@ categories:
 items:
   - title: For innkjøpere i Skandinavia
     text: En kortliste over de beste serbiske produsentene for din del, med dokumenter og sertifikater kontrollert, levert pris og prøver. Gratis når jeg kommer til deg med en fabrikk jeg representerer, eller en betalt leverandørvurdering når du ber meg finne leverandører for deg.
-    href: /no/buyers/
+    href: /no/trade/buyers/
   - title: For produsenter i Serbia
     text: Markedsvurdering, markedsundersøkelse og markedsinngang. Et gratis første møte, en markedsrapport basert på faktiske samtaler med innkjøpere, og deretter strategi og gjennomføring av markedsinngangen, med leadgenerering og en salgspipeline jeg bygger og følger opp, men bare hvis du bestemmer deg for å gå videre.
-    href: /no/manufacturers/
+    href: /no/trade/manufacturers/
   - title: Inn i Serbia, og fusjoner begge veier
     text: Jeg hjelper skandinaviske og europeiske bedrifter med å finne kunder, leverandører og partnere i Serbia på samme måte, ved å gå bredt ut i markedet og så velge de beste. Ved oppkjøp og fusjoner er jeg mellomledd og koordinator. Jeg finner motparten og koordinerer advokater og andre fagfolk på dine vegne.
     href: /no/contact/
