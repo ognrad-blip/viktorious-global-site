@@ -1,6 +1,7 @@
 ---
 // One Viktorious Studio demo. Live demos link out; the rest show as "coming".
 // A demo with choices opens a picker; without JavaScript it links to its url.
+import { Image } from 'astro:assets';
 import { rich } from '../lib/text';
 import { langFromUrl, t } from '../i18n';
 import type { Demo } from '../lib/studio';
@@ -49,8 +50,15 @@ const link = demo.live ? { href: demo.url, target: '_blank', rel: 'noopener' } :
     <ul class="grid min-h-0 flex-1 gap-2 overflow-y-auto overscroll-contain p-5 sm:grid-cols-2 sm:p-7 lg:grid-cols-3">
       {demo.choices.map((c) => (
         <li>
-          <a href={c.url} target="_blank" rel="noopener" class="flex min-h-12 items-center justify-between gap-3 rounded-lg border border-line bg-paper px-4 py-3 text-[0.95rem] font-medium text-fjord transition-colors hover:border-accent/60 hover:text-accent-ink">
-            {c.label} <span aria-hidden="true" class="text-muted">↗</span>
+          <a href={c.url} target="_blank" rel="noopener" class="group/pick flex h-full min-h-12 items-stretch overflow-hidden rounded-xl border border-line bg-paper text-[0.95rem] font-medium text-fjord transition-colors hover:border-accent/60 hover:text-accent-ink">
+            {c.image && (
+              <span class="aspect-[4/3] w-28 shrink-0 overflow-hidden">
+                <Image src={c.image} alt="" width={336} height={252} loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover/pick:scale-105" />
+              </span>
+            )}
+            <span class="flex min-w-0 flex-1 items-center justify-between gap-3 px-4 py-3">
+              <span>{c.label}</span> <span aria-hidden="true" class="text-muted">↗</span>
+            </span>
           </a>
         </li>
       ))}

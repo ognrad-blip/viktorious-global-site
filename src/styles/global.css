@@ -196,7 +196,7 @@ a.card:hover, .card.hover:hover {
 
 /* Pop-up with several examples behind one Studio card */
 .picker {
-  @apply m-auto max-h-[85dvh] w-[calc(100%-2rem)] max-w-4xl flex-col overflow-hidden rounded-2xl border border-line bg-elev p-0 text-ink;
+  @apply m-auto max-h-[85dvh] w-[calc(100%-2rem)] max-w-5xl flex-col overflow-hidden rounded-2xl border border-line bg-elev p-0 text-ink;
 }
 .picker[open] { display: flex; }
 .picker::backdrop { background: rgba(0, 0, 0, .7); }
