@@ -47,7 +47,7 @@ const link = demo.live ? { href: demo.url, target: '_blank', rel: 'noopener' } :
         </button>
       </form>
     </div>
-    <ul class="grid min-h-0 flex-1 gap-2 overflow-y-auto overscroll-contain p-5 sm:grid-cols-2 sm:p-7 lg:grid-cols-3">
+    <ul class="grid min-h-0 flex-1 gap-2 overflow-y-auto overscroll-contain p-5 sm:p-7 md:grid-cols-2 lg:grid-cols-3">
       {demo.choices.map((c) => (
         <li>
           <a href={c.url} target="_blank" rel="noopener" class="group/pick flex h-full min-h-12 items-stretch overflow-hidden rounded-xl border border-line bg-paper text-[0.95rem] font-medium text-fjord transition-colors hover:border-accent/60 hover:text-accent-ink">
