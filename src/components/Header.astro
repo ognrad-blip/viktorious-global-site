@@ -1,18 +1,19 @@
 ---
 import { company } from '../data/site';
-import { langs, langFromUrl, swapLang, navFor, t } from '../i18n';
+import { langs, langFromUrl, swapLang, navFor, brandFor, t } from '../i18n';
 import Logo from './Logo.astro';
 const path = Astro.url.pathname;
 const lang = langFromUrl(Astro.url);
 const ui = t(lang);
+const brand = brandFor(lang);
 const nav = navFor(lang);
-const bookHref = company.calendarUrl || `/${lang}/contact/#sales`;
+const bookHref = company.calendarUrl || `/${lang}/contact/#${brand.contactAnchor}`;
 const label = { en: 'EN', no: 'NO', sr: 'SR' } as const;
 const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
 ---
 <header data-header class="group/h sticky top-0 z-30 border-b border-white/[0.07] bg-fjord-950 text-white backdrop-blur-xl transition-[background-color,box-shadow] duration-500 data-[scrolled]:bg-fjord-950/85 data-[scrolled]:shadow-[0_10px_30px_-20px_rgba(0,0,0,.6)]">
   <div class="wrap flex h-[4.25rem] items-center justify-between gap-3 sm:gap-4 2xl:gap-6">
-    <a href={`/${lang}/`} aria-label={ui.homeAria} class="shrink-0"><Logo light /></a>
+    <a href={`/${lang}/`} aria-label={brand.homeAria} class="shrink-0"><Logo light /></a>
     <nav aria-label={ui.mainNav} class="hidden xl:block">
       <ul class="flex items-center gap-0.5 text-[0.84rem] whitespace-nowrap 2xl:gap-1 2xl:text-[0.88rem]">
         {nav.map((n) => (

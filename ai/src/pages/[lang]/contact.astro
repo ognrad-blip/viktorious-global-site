@@ -1,0 +1,47 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../../../../src/layouts/Base.astro';
+import { langPaths, t, type Lang } from '../../../../src/i18n';
+import { aiUi } from '../../../../src/i18n/ai';
+import PageHead from '../../../../src/components/PageHead.astro';
+import TallyForm from '../../../../src/components/TallyForm.astro';
+import { company, forms } from '../../../../src/data/site';
+import { rich } from '../../../../src/lib/text';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const ui = t(lang).contact;
+const form = aiUi[lang].form;
+const page = (await getEntry('pages', `${lang}/contact`))!;
+const d = page.data;
+---
+<Base title={d.title} description={d.description}>
+  <PageHead heading={d.heading} lead={d.lead} />
+
+  <div class="wrap py-16 md:py-24">
+    <section id="project" class="scroll-mt-24 card p-6 sm:p-10" aria-labelledby="project-h">
+      <p class="eyebrow">{form.eyebrow}</p>
+      <h2 id="project-h" class="mt-1 text-2xl font-semibold tracking-tight text-fjord">{form.heading}</h2>
+      <p class="mt-2 max-w-2xl text-sm text-muted">{form.note}</p>
+      <div class="mt-5 max-w-3xl"><TallyForm formId={forms.ai} title={form.title} fields={form.fields} /></div>
+    </section>
+  </div>
+
+  <section class="wrap" aria-labelledby="direct">
+    <h2 id="direct" class="h-section">{ui.direct}</h2>
+    <dl class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
+      <div class="border-t border-line pt-4"><dt class="text-sm text-muted">{ui.email}</dt><dd class="mt-1 font-medium" set:html={rich(company.email)} /></div>
+      <div class="border-t border-line pt-4"><dt class="text-sm text-muted">{ui.norway}</dt><dd class="mt-1 font-medium"><a class="text-fjord underline" href={`tel:${company.phoneNo.replace(/\s/g, '')}`}>{company.phoneNo}</a></dd></div>
+      <div class="border-t border-line pt-4"><dt class="text-sm text-muted">{ui.serbia}</dt><dd class="mt-1 font-medium"><a class="text-fjord underline" href={`tel:${company.phoneRs.replace(/\s/g, '')}`}>{company.phoneRs}</a></dd></div>
+      <div class="border-t border-line pt-4"><dt class="text-sm text-muted">{ui.linkedin}</dt><dd class="mt-1 font-medium"><a class="text-fjord underline" href={company.linkedinUrl} rel="noopener">Ognjen Radaković</a></dd></div>
+      <div class="border-t border-line pt-4"><dt class="text-sm text-muted">{ui.call}</dt>
+        <dd class="mt-1 font-medium">
+          {company.calendarUrl
+            ? <a class="text-fjord underline" href={company.calendarUrl} rel="noopener">{ui.calendar}</a>
+            : <mark class="ph">{ui.calendarPh}</mark>}
+        </dd>
+      </div>
+    </dl>
+    <p class="mt-6 text-sm text-muted">{ui.reply} <a class="underline" href={`/${lang}/privacy/`}>{ui.privacy}</a>.</p>
+  </section>
+</Base>

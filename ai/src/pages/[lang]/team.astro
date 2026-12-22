@@ -1,0 +1,71 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../../../../src/layouts/Base.astro';
+import CtaBand from '../../../../src/components/CtaBand.astro';
+import { langPaths, t, type Lang } from '../../../../src/i18n';
+import PageHead from '../../../../src/components/PageHead.astro';
+import { rich } from '../../../../src/lib/text';
+import { Image } from 'astro:assets';
+import ognjenWindow from '../../../../src/assets/photos/ognjen-window.jpg';
+const photos: Record<string, ImageMetadata> = { 'ognjen-window': ognjenWindow };
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const ui = t(lang).team;
+const page = (await getEntry('pages', `${lang}/team`))!;
+const d = page.data;
+const { Content } = await render(page);
+const pad = (i: number) => String(i + 1).padStart(2, '0');
+---
+<Base title={d.title} description={d.description}>
+  <PageHead dark eyebrow={ui.eyebrow} heading={d.heading} lead={d.lead} />
+
+  <!-- People. Photos: add files to src/assets/photos/ and swap the initials tile for an <Image>. -->
+  <section class="wrap section" aria-labelledby="people">
+    <p class="eyebrow"><span class="n">01</span>{ui.peopleEyebrow}</p>
+    <h2 id="people" class="h-section mt-5 max-w-2xl">{ui.peopleHeading}</h2>
+    <ul class="mt-16 grid gap-4 sm:grid-cols-2 md:mt-20">
+      {d.members?.map((m) => (
+        <li class="card hover flex flex-col p-6 sm:p-8">
+          {m.photo && photos[m.photo] ? (
+            <Image src={photos[m.photo]} alt={m.name} widths={[320, 480, 640]} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 92vw" format="webp" quality={76} class="aspect-[4/5] w-full max-w-xs rounded-xl object-cover object-[50%_25%]" />
+          ) : (
+            <div class="flex aspect-[4/5] w-full max-w-xs flex-col items-center justify-center rounded-xl bg-gradient-to-br from-fjord-50 to-stone text-fjord">
+              <span class="display text-5xl text-fjord/40">{m.initials}</span>
+              <span class="mt-3 text-xs text-muted">{ui.photoSoon}</span>
+            </div>
+          )}
+          <h3 class="mt-6 text-xl font-semibold tracking-tight text-fjord">{m.name}</h3>
+          <p class="eyebrow mt-1">{m.role}</p>
+          <p class="mt-4 leading-relaxed text-muted" set:html={rich(m.text)} />
+          {m.links && (
+            <p class="mt-5 flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium">
+              {m.links.map((l) => <a href={l.href} class="text-fjord underline decoration-line underline-offset-4 hover:decoration-fjord" rel="noopener">{l.label} ↗</a>)}
+            </p>
+          )}
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="border-y border-line bg-stone" aria-labelledby="how">
+    <div class="wrap section grid gap-12 md:grid-cols-12">
+      <div class="md:col-span-4">
+        <p class="eyebrow"><span class="n">02</span>{ui.howEyebrow}</p>
+        <h2 id="how" class="h-section mt-5">{ui.howHeading}</h2>
+        <div class="prose-vg mt-8"><Content /></div>
+      </div>
+      <ol class="border-t border-line md:col-span-8">
+        {d.items?.map((it, i) => (
+          <li class="grid grid-cols-[3rem_1fr] gap-x-4 border-b border-line py-7 sm:grid-cols-[4rem_minmax(0,15rem)_1fr] sm:gap-x-8">
+            <span class="num pt-0.5 text-sm font-semibold text-muted">{pad(i)}</span>
+            <h3 class="text-lg font-semibold tracking-tight text-fjord">{it.title}</h3>
+            <p class="col-start-2 mt-2 leading-relaxed text-muted sm:col-start-3 sm:mt-0" set:html={rich(it.text)} />
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  {d.cta && <CtaBand heading={ui.ready} href={d.cta.href} label={d.cta.label} />}
+</Base>

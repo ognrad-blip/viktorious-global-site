@@ -1,6 +1,9 @@
 @import "tailwindcss";
 @import "@fontsource-variable/inter/wght.css";
 
+/* Scan the shared components also when the build root is ai/ (Viktorious AI). */
+@source "../";
+
 @theme {
   /* Dark tech palette (Dec 2026 redesign). The token names are kept from the
      earlier light design so templates did not have to change:
