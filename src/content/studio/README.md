@@ -10,6 +10,8 @@ url: https://...        # link to the demo; leave empty until it is public
 status: live            # live = has a working link, soon = shown as "coming"
 tags: [AI, Chat]        # short labels, at most three
 draft: false            # true hides the card
+choices:                # optional: several examples behind one card, picked in a pop-up
+  - { url: https://..., en: "Plumber", no: "Rørlegger", sr: "Vodoinstalater" }
 en: { title: "...", summary: "..." }
 no: { title: "...", summary: "..." }
 sr: { title: "...", summary: "..." }

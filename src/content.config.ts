@@ -78,6 +78,8 @@ const studio = defineCollection({
     url: z.string().url().optional().or(z.literal('')),
     status: z.enum(['live', 'soon']).default('soon'),
     tags: z.array(z.string()).default([]),
+    // Several examples behind one card (e.g. one per trade). The card then opens a picker.
+    choices: z.array(z.object({ url: z.string().url(), en: z.string(), no: z.string(), sr: z.string() })).default([]),
     // Hidden from the site while true.
     draft: z.boolean().default(false),
     en: demoText,

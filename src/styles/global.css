@@ -194,6 +194,14 @@ a.card:hover, .card.hover:hover {
 .band { @apply border-y border-line bg-stone; }
 .pill { @apply inline-flex items-center rounded-md border px-2.5 py-1 font-mono text-[0.7rem] font-medium tracking-wide; }
 
+/* Pop-up with several examples behind one Studio card */
+.picker {
+  @apply m-auto max-h-[85dvh] w-[calc(100%-2rem)] max-w-4xl flex-col overflow-hidden rounded-2xl border border-line bg-elev p-0 text-ink;
+}
+.picker[open] { display: flex; }
+.picker::backdrop { background: rgba(0, 0, 0, .7); }
+html:has(.picker[open]) { overflow: hidden; }
+
 /* ---------- Motion (only when JS runs and the visitor allows motion) ---------- */
 @media (prefers-reduced-motion: no-preference) {
   html.js [data-reveal] { opacity: 0; transform: translateY(22px); transition: opacity .9s var(--ease-out-soft), transform .9s var(--ease-out-soft); }

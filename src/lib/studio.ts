@@ -14,6 +14,7 @@ export async function demosFor(lang: Lang) {
       live: d.data.status === 'live' && !!d.data.url,
       url: d.data.url || undefined,
       tags: d.data.tags.slice(0, 3),
+      choices: d.data.choices.map((c) => ({ url: c.url, label: c[lang] })),
     }));
 }
 export type Demo = Awaited<ReturnType<typeof demosFor>>[number];
