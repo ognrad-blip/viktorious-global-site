@@ -1,6 +1,6 @@
 # Viktorious Studio demos
 
-Every file in this folder is one demo card on `/studio`. To publish a demo,
+Every file in this folder is one demo card on the Studio page of Viktorious AI. To publish a demo,
 copy one of the files, rename it, and fill it in:
 
 ```yaml
@@ -19,4 +19,4 @@ sr: { title: "...", summary: "..." }
 ```
 
 Text in [square brackets] is a placeholder and is highlighted on the site.
-The first three cards by `order` also show on the home page.
+The first three cards by `order` also show on that site's home page.

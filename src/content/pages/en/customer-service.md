@@ -77,6 +77,8 @@ faq:
     a: Yes. Many customer conversations are also sales conversations. The sales page describes how.
   - q: "What happens if we stop?"
     a: "Everything is yours. Customer data, history and routines are exported and handed back to you."
+  - q: "Can AI take part of the enquiries?"
+    a: "Yes, if you want it to. AI can answer the simple questions that keep coming back, and our people take the rest. Srdjan's team builds it under the name [Viktorious AI](https://viktorious-ai.vercel.app/en/). It is optional and agreed separately."
   - q: Is it confidential?
     a: Yes. We work under strict NDA. Your prices, customers and routines stay between us, and we name you as a reference only if you allow it.
 cta:

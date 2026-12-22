@@ -31,6 +31,6 @@ Telefon, imejl, čet i društvene mreže za firme u Norveškoj, a posao radi na�
 - Sastanci uživo i prevođenje sa i na norveški, srpski i engleski
 - Posrednik i koordinator kod spajanja i preuzimanja firmi
 
-### AI rešenja
+### [Viktorious AI](https://viktorious-ai.vercel.app/sr/)
 
 Razvoj AI proizvoda, DevOps i integracija, koje radi Srđanov tim.

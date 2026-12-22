@@ -91,6 +91,8 @@ faq:
   # DRAFT for lawyer review (Dec 2026): own lists vs. client lists.
   - q: Hvordan behandler dere personopplysninger?
     a: "Det kommer an på hvem listene tilhører. Deres egne kontaktlister, kundedata og CRM behandler vi bare etter deres instruks, under en skriftlig databehandleravtale, og bedriften deres er fortsatt ansvarlig for dem. Kontaktlister vi bygger på egen hånd, er vårt ansvar etter personvernforordningen, og vi forteller dem vi kontakter hvor vi har opplysningene fra. Serbia ligger utenfor EØS, så avtalen må også dekke overføringen etter [kapittel V i personvernforordningen (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj). Dette ordner vi sammen med dere før vi starter."
+  - q: "Kan dere også hjelpe med AI?"
+    a: "Ja. Teamet til Srdjan bygger AI-løsninger under navnet [Viktorious AI](https://viktorious-ai.vercel.app/en/), for eksempel verktøy som finner bedrifter, forbereder første kontakt og holder CRM-systemet oppdatert. Det er valgfritt og avtales for seg."
   - q: Er det konfidensielt?
     a: Ja. Vi jobber under streng taushetsplikt (NDA). Priser, kunder og planer blir mellom oss, og vi bruker dere bare som referanse hvis dere gir lov.
 cta:

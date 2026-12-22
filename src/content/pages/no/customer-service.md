@@ -77,6 +77,8 @@ faq:
     a: Ja. Mange kundesamtaler er også salgssamtaler. På salgssiden ser dere hvordan vi jobber med det.
   - q: "Hva skjer hvis vi slutter?"
     a: "Alt er deres. Kundedata, historikk og rutiner eksporteres og leveres tilbake til dere."
+  - q: "Kan AI ta en del av henvendelsene?"
+    a: "Ja, hvis dere ønsker det. AI kan svare på de enkle spørsmålene som går igjen, og så tar våre folk resten. Teamet til Srdjan bygger løsningen under navnet [Viktorious AI](https://viktorious-ai.vercel.app/en/). Det er valgfritt og avtales for seg."
   - q: Er det konfidensielt?
     a: Ja. Vi jobber under streng taushetsplikt (NDA). Priser, kunder og rutiner blir mellom oss, og vi bruker dere bare som referanse hvis dere gir lov.
 cta:

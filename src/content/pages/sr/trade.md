@@ -31,10 +31,10 @@ categories:
 items:
   - title: Za kupce u Skandinaviji
     text: Uži izbor najboljih proizvođača iz Srbije za vaš deo, sa proverenim dokumentima i sertifikatima, cenom franko kupac i uzorcima. Besplatno kada vam ja predstavim fabriku koju zastupam, ili plaćena procena dobavljača kada od mene tražite da pronađem dobavljače za vas.
-    href: /sr/buyers/
+    href: /sr/trade/buyers/
   - title: Za proizvođače u Srbiji
     text: Procena tržišta, istraživanje tržišta i izlazak na tržište. Besplatan prvi sastanak, izveštaj o tržištu zasnovan na stvarnim razgovorima sa kupcima, a zatim strategija i sprovođenje izlaska na tržište, sa pronalaženjem kupaca i vođenjem prodajnog procesa, samo ako odlučite da idemo dalje.
-    href: /sr/manufacturers/
+    href: /sr/trade/manufacturers/
   - title: Ulazak u Srbiju, i spajanja u oba smera
     text: Firmama iz Skandinavije i EU pomažem da na isti način pronađu kupce, dobavljače i partnere u Srbiji, tako što se obratim širokom krugu firmi na tržištu i izdvojim najbolje. Kod preuzimanja i spajanja radim kao posrednik i koordinator. Pronalazim drugu stranu i u vaše ime koordiniram advokate i druge stručnjake.
     href: /sr/contact/

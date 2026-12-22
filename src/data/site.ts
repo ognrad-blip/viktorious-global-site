@@ -24,6 +24,7 @@ export const company = {
 // (viktoriousglobal.com and ai.viktoriousglobal.com) once those are connected.
 export const siteUrls = {
   global: 'https://viktorious-global-site.vercel.app',
+  ai: 'https://viktorious-ai.vercel.app', // also in the redirects in vercel.json and in links in src/content/pages
 };
 
 // Tally form IDs. Create the forms in Tally (see docs/forms.md) and paste

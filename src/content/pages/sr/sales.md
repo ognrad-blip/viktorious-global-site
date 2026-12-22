@@ -91,6 +91,8 @@ faq:
   # DRAFT for lawyer review (Dec 2026): own lists vs. client lists.
   - q: Kako postupate sa podacima o ličnosti?
     a: "Zavisi čiji su spiskovi. Vaše spiskove kontakata, podatke o kupcima i CRM obrađujemo samo po vašim uputstvima, na osnovu pisanog ugovora o obradi podataka, i za njih i dalje odgovara vaša firma. Za spiskove kontakata koje sami napravimo odgovaramo mi prema Opštoj uredbi o zaštiti podataka, i ljudima koje kontaktiramo kažemo odakle nam njihovi podaci. Srbija je van EEP-a, pa ugovor mora da pokrije i prenos podataka prema [poglavlju V Opšte uredbe o zaštiti podataka (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj). To rešavamo sa vama pre početka."
+  - q: "Možete li da pomognete i oko AI-ja?"
+    a: "Da. Srđanov tim pravi AI rešenja pod imenom [Viktorious AI](https://viktorious-ai.vercel.app/sr/), na primer alate koji pronalaze firme, pripremaju prvi kontakt i održavaju CRM ažurnim. To nije obavezno i dogovaramo ga posebno."
   - q: Da li je poverljivo?
     a: Da. Radimo uz strogi ugovor o poverljivosti (NDA). Vaše cene, kupci i planovi ostaju između nas, a kao referencu vas navodimo samo ako to dozvolite.
 cta:

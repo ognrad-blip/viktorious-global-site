@@ -50,8 +50,8 @@ Norwegian uses *du*, and *dere* where a company is meant.
 
 ## Things I decided that you may want to change
 
-- URLs stay the same in all languages (`/no/buyers/`, `/sr/manufacturers/`), only the
-  language part changes. Localised URLs (e.g. `/no/innkjopere/`) can come in Phase 3.
+- URLs stay the same in all languages (`/no/trade/buyers/`, `/sr/trade/manufacturers/`), only the
+  language part changes. Localised URLs (e.g. `/no/handel/innkjopere/`) can come in Phase 3.
 - The Norwegian manufacturer page keeps the Serbian line "Zakažite besplatan prvi
   sastanak." under the button, as on the English page. The Serbian page uses it as
   the button itself.

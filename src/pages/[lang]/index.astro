@@ -5,8 +5,6 @@ import { langPaths, t, type Lang } from '../../i18n';
 import Steps from '../../components/Steps.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import { rich } from '../../lib/text';
-import DemoCard from '../../components/DemoCard.astro';
-import { demosFor } from '../../lib/studio';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
@@ -14,16 +12,13 @@ const ui = t(lang).home;
 const page = (await getEntry('pages', `${lang}/home`))!;
 const d = page.data;
 const team = (await getEntry('pages', `${lang}/team`))!.data.members ?? [];
-const studio = t(lang).studio;
-const demos = (await demosFor(lang)).slice(0, 3);
 const pad = (i: number) => String(i + 1).padStart(2, '0');
 // Proof cards: only cases a client has agreed to (draft: false) are shown.
 const cases = (d.cases ?? []).filter((c) => !c.draft);
 const alsoLinks = [
   { href: `/${lang}/trade/`, label: ui.alsoTrade },
-  { href: `/${lang}/buyers/`, label: ui.alsoBuyers },
-  { href: `/${lang}/manufacturers/`, label: ui.alsoMakers },
-  { href: `/${lang}/services/`, label: ui.alsoAi },
+  { href: `/${lang}/trade/buyers/`, label: ui.alsoBuyers },
+  { href: `/${lang}/trade/manufacturers/`, label: ui.alsoMakers },
 ];
 const clocks = [
   { id: 'Europe/Oslo', city: ui.oslo, code: 'NO' },
@@ -198,7 +193,7 @@ const icons = [
     </div>
   </section>
 
-  <!-- Also: trade and AI -->
+  <!-- Also: trade -->
   <section class="wrap section" aria-labelledby="also">
     <div class="grid gap-12 md:grid-cols-12">
       <div class="md:col-span-6">
@@ -211,25 +206,6 @@ const icons = [
           <li><a href={l.href} class="card group flex items-center justify-between gap-4 px-6 py-5 font-semibold text-fjord">{l.label} <span aria-hidden="true" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-fjord/20 transition-all duration-500 group-hover:bg-fjord group-hover:text-paper">→</span></a></li>
         ))}
       </ul>
-    </div>
-  </section>
-
-  <!-- Viktorious Studio -->
-  <section class="band" aria-labelledby="studio">
-    <div class="wrap section">
-      <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-        <div>
-          <p class="eyebrow"><span class="n">06</span>{studio.homeEyebrow}</p>
-          <h2 id="studio" class="h-section mt-5 max-w-2xl">{studio.homeHeading}</h2>
-          <p class="lead mt-6 max-w-xl">{studio.homeText}</p>
-        </div>
-        <a href={`/${lang}/studio/`} class="btn btn-ghost self-start md:self-auto">{studio.homeLink} <span class="arr" aria-hidden="true">→</span></a>
-      </div>
-      {demos.length > 0 && (
-        <ul class="mt-14 grid gap-5 sm:grid-cols-2 md:mt-16 lg:grid-cols-3" data-stagger>
-          {demos.map((demo, i) => <li class="flex"><DemoCard demo={demo} n={pad(i)} /></li>)}
-        </ul>
-      )}
     </div>
   </section>
 
