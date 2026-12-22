@@ -2,7 +2,7 @@
 order: 2
 url: https://majstor-demo.vercel.app/
 status: live
-tags: ["Web"]
+tags: ["Web", "Trades"]
 draft: false
 # With choices, the card opens a picker instead of going straight to the url.
 choices:
@@ -22,12 +22,12 @@ choices:
   - { url: "https://majstor-demo.vercel.app/demo/stolar/", image: ../../assets/studio/stolar.jpg, en: "Joiner", no: "Møbelsnekker", sr: "Stolar" }
   - { url: "https://majstor-demo.vercel.app/demo/parketar/", image: ../../assets/studio/parketar.jpg, en: "Parquet fitter", no: "Parkettlegger", sr: "Parketar" }
 en:
-  title: "Websites for trades and repair shops"
-  summary: "A site for each trade, from plumber and electrician to car repair shop, with services, reviews, a call button and a quote request. Choose a trade and open its example. The businesses in the examples are made up. The demos are in Serbian."
+  title: "Websites for tradespeople and repair shops"
+  summary: "Fifteen trades, one site for each, every one with its own look: from car repair, plumbing and electrical work to painters, tilers and carpenters. Services, opening hours, Google reviews and, on a phone, a call button that is always within reach. The businesses in the examples are made up. The demo is in Serbian."
 no:
   title: "Nettsider for håndverkere og verksteder"
-  summary: "En nettside for hvert fag, fra rørlegger og elektriker til bilverksted, med tjenester, anmeldelser, ringeknapp og forespørsel om tilbud. Velg et fag og åpne eksempelet. Bedriftene i eksemplene er oppdiktet. Demoene er på serbisk."
+  summary: "Femten fag, én nettside for hvert, hver med sitt eget utseende: fra bilverksted, rørlegger og elektriker til maler, flislegger og snekker. Tjenester, åpningstider, Google-anmeldelser og, på mobil, en ringeknapp som alltid er innen rekkevidde. Bedriftene i eksemplene er oppdiktet. Demoen er på serbisk."
 sr:
   title: "Sajtovi za majstore i servise"
-  summary: "Sajt za svaki zanat, od vodoinstalatera i električara do auto servisa, sa uslugama, recenzijama, dugmetom „Pozovi“ i upitom za ponudu. Izaberite zanat i otvorite primer. Firme u primerima su izmišljene."
+  summary: "Petnaest delatnosti, za svaku poseban sajt sa svojim izgledom: od auto servisa, vodoinstalatera i električara do molera, keramičara i stolara. Usluge, radno vreme, Google recenzije i dugme „Pozovi“ koje je na telefonu uvek pod prstom. Biznisi u primerima su izmišljeni."
 ---
