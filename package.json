@@ -5,6 +5,9 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "dev:ai": "astro dev --root ai",
+    "build:ai": "astro build --root ai",
+    "check:ai": "astro check --root ai",
     "preview": "astro preview",
     "check": "astro check",
     "check:rules": "node scripts/check-rules.mjs"

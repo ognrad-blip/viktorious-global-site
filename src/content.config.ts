@@ -1,4 +1,4 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection, z, type SchemaContext } from 'astro:content';
 import { glob } from 'astro/loaders';
 
 // Each page's text lives in src/content/pages/<lang>/<page>.md.
@@ -6,9 +6,7 @@ import { glob } from 'astro/loaders';
 // the Markdown body holds the longer prose.
 const item = z.object({ title: z.string(), text: z.string(), href: z.string().optional() });
 
-const pages = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
-  schema: z.object({
+export const pageSchema = z.object({
     title: z.string(),
     description: z.string(),
     heading: z.string(),
@@ -64,15 +62,17 @@ const pages = defineCollection({
         rows: z.array(z.object({ label: z.string(), hire: z.string(), me: z.string() })),
       })
       .optional(),
-  }),
+});
+
+const pages = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
+  schema: pageSchema,
 });
 
 // Viktorious Studio demos: one file per demo in src/content/studio/, with the
 // title and summary in all three languages. See src/content/studio/README.md.
 const demoText = z.object({ title: z.string(), summary: z.string() });
-const studio = defineCollection({
-  loader: glob({ pattern: ['**/*.md', '!README.md'], base: './src/content/studio' }),
-  schema: ({ image }) => z.object({
+export const studioSchema = ({ image }: SchemaContext) => z.object({
     order: z.number().default(100),
     // Full link to the demo. Leave empty while the demo is not public yet.
     url: z.string().url().optional().or(z.literal('')),
@@ -85,7 +85,11 @@ const studio = defineCollection({
     en: demoText,
     no: demoText,
     sr: demoText,
-  }),
+});
+
+const studio = defineCollection({
+  loader: glob({ pattern: ['**/*.md', '!README.md'], base: './src/content/studio' }),
+  schema: studioSchema,
 });
 
 export const collections = { pages, studio };

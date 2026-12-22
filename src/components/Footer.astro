@@ -1,7 +1,8 @@
 ---
-import { companyFor } from '../data/site';
-import { langFromUrl, footerNavFor, t } from '../i18n';
+import { companyFor, siteUrls } from '../data/site';
+import { langFromUrl, footerNavFor, brandFor, site, t } from '../i18n';
 import { rich } from '../lib/text';
+import { aiUi } from '../i18n/ai';
 import Logo from './Logo.astro';
 const year = new Date().getFullYear();
 const lang = langFromUrl(Astro.url);
@@ -24,7 +25,8 @@ const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
     <div class="grid gap-12 md:grid-cols-12">
       <div class="md:col-span-4">
         <Logo light />
-        <p class="mt-5 max-w-xs text-sm leading-relaxed text-fjord-100/75">{f.tagline}</p>
+        <p class="mt-5 max-w-xs text-sm leading-relaxed text-fjord-100/75">{brandFor(lang).tagline}</p>
+        {site === 'ai' && <p class="mt-4 max-w-xs text-sm leading-relaxed text-fjord-100/75">{aiUi[lang].partOf} <a class="underline underline-offset-4 transition-colors hover:text-white" href={`${siteUrls.global}/${lang}/`}>Viktorious Global</a>.</p>}
       </div>
       <div class="md:col-span-2">
         <p class="eyebrow">{f.site}</p>

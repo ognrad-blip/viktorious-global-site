@@ -1,0 +1,88 @@
+---
+// Worked examples that combine several solutions, then how the parts fit together.
+// Text: ai/src/content/pages/<lang>/examples.md.
+import { getEntry } from 'astro:content';
+import Base from '../../../../src/layouts/Base.astro';
+import CtaBand from '../../../../src/components/CtaBand.astro';
+import Steps from '../../../../src/components/Steps.astro';
+import { langPaths, t, type Lang } from '../../../../src/i18n';
+import PageHead from '../../../../src/components/PageHead.astro';
+import { rich } from '../../../../src/lib/text';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const ui = t(lang).services;
+const page = (await getEntry('pages', `${lang}/examples`))!;
+const d = page.data;
+const pad = (i: number) => String(i + 1).padStart(2, '0');
+---
+<Base title={d.title} description={d.description}>
+  <PageHead dark eyebrow={ui.combosEyebrow} heading={d.heading} lead={d.lead} />
+
+  <!-- Worked examples that combine several solutions -->
+  {d.combos && (
+    <section id="combos" class="wrap section scroll-mt-20" aria-labelledby="combos-h">
+      <div class="grid gap-6 md:grid-cols-12 md:items-end">
+        <div class="md:col-span-7">
+          <p class="eyebrow">{ui.combosEyebrow}</p>
+          <h2 id="combos-h" class="h-section mt-5">{d.combos.heading}</h2>
+        </div>
+        {d.combos.lead && <p class="leading-relaxed text-muted md:col-span-5" set:html={rich(d.combos.lead)} />}
+      </div>
+      <ul class="mt-14 grid gap-6 lg:grid-cols-2">
+        {d.combos.items.map((c, i) => (
+          <li class="card flex flex-col p-6 sm:p-8">
+            <p class="num font-mono text-xs text-muted">{pad(i)}</p>
+            <h3 class="mt-3 text-xl font-semibold tracking-tight text-fjord">{c.title}</h3>
+            <dl class="mt-6 flex flex-1 flex-col gap-5 text-[0.95rem] leading-relaxed">
+              <div>
+                <dt class="eyebrow">{ui.before}</dt>
+                <dd class="mt-2 text-muted" set:html={rich(c.before)} />
+              </div>
+              <div>
+                <dt class="eyebrow">{ui.parts}</dt>
+                <dd class="mt-3">
+                  <ul class="flex flex-wrap gap-2">
+                    {c.parts.map((p) => <li class="pill border-accent/30 text-accent-ink">{p}</li>)}
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt class="eyebrow">{ui.after}</dt>
+                <dd class="mt-2 text-muted" set:html={rich(c.after)} />
+              </div>
+              <div class="mt-auto border-l-2 border-accent pl-5">
+                <dt class="eyebrow">{ui.focus}</dt>
+                <dd class="mt-2 text-ink" set:html={rich(c.focus)} />
+              </div>
+            </dl>
+          </li>
+        ))}
+      </ul>
+      {d.human && (
+        <div class="mt-16 grid gap-6 border-t border-line pt-12 md:grid-cols-12">
+          <h2 class="h-section md:col-span-4">{d.human.heading}</h2>
+          <p class="text-lg leading-relaxed text-muted md:col-span-7 md:col-start-6" set:html={rich(d.human.text)} />
+        </div>
+      )}
+    </section>
+  )}
+
+  <!-- How the services work together -->
+  {d.together && (
+    <section id="together" class="band scroll-mt-20" aria-labelledby="together-h">
+      <div class="wrap section">
+        <div class="grid gap-6 md:grid-cols-12 md:items-end">
+          <div class="md:col-span-7">
+            <p class="eyebrow">{ui.togetherEyebrow}</p>
+            <h2 id="together-h" class="h-section mt-5">{d.together.heading}</h2>
+          </div>
+          {d.together.lead && <p class="leading-relaxed text-muted md:col-span-5" set:html={rich(d.together.lead)} />}
+        </div>
+        <div class="mt-14"><Steps steps={d.together.items} cols={4} /></div>
+      </div>
+    </section>
+  )}
+
+  {d.cta && <CtaBand heading={ui.ready} href={d.cta.href} label={d.cta.label} />}
+</Base>

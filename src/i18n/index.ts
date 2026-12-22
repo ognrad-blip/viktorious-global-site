@@ -5,8 +5,16 @@
 // Norwegian (no) and Serbian (sr) are DRAFTS for Ognjen's review. See
 // docs/translations.md.
 
-export const langs = ['en', 'no', 'sr'] as const;
-export type Lang = (typeof langs)[number];
+import { aiUi } from './ai';
+
+export type Lang = 'en' | 'no' | 'sr';
+
+// The repo builds two sites from the same components: Viktorious Global (this
+// folder) and Viktorious AI (the ai/ folder, whose astro.config.mjs sets
+// PUBLIC_SITE). See README.md.
+export const site: 'global' | 'ai' = import.meta.env.PUBLIC_SITE === 'ai' ? 'ai' : 'global';
+export const langs: Lang[] = site === 'ai' ? ['sr', 'en'] : ['en', 'no', 'sr'];
+export const defaultLang: Lang = site === 'ai' ? 'sr' : 'no';
 
 // <html lang>: Norwegian Bokmål, Serbian in Latin script.
 export const htmlLang: Record<Lang, string> = { en: 'en', no: 'nb', sr: 'sr-Latn' };
@@ -15,12 +23,12 @@ export const hreflang: Record<Lang, string> = { en: 'en', no: 'no', sr: 'sr' };
 export const ogLocale: Record<Lang, string> = { en: 'en_GB', no: 'nb_NO', sr: 'sr_RS' };
 
 export function isLang(v: unknown): v is Lang {
-  return typeof v === 'string' && (langs as readonly string[]).includes(v);
+  return typeof v === 'string' && (langs as string[]).includes(v);
 }
 
 export function langFromUrl(url: URL): Lang {
   const seg = url.pathname.split('/')[1];
-  return isLang(seg) ? seg : 'no';
+  return isLang(seg) ? seg : defaultLang;
 }
 
 // The same page in another language: /en/buyers/ -> /no/buyers/.
@@ -765,6 +773,7 @@ export const ui: Record<Lang, Ui> = { en, no, sr };
 export const t = (lang: Lang): Ui => ui[lang];
 
 export function navFor(lang: Lang) {
+  if (site === 'ai') return aiNavFor(lang);
   const n = ui[lang].nav;
   return [
     { href: `/${lang}/sales/`, label: n.sales },
@@ -777,8 +786,20 @@ export function navFor(lang: Lang) {
   ];
 }
 
+function aiNavFor(lang: Lang) {
+  const n = aiUi[lang].nav;
+  return [
+    { href: `/${lang}/services/`, label: n.services },
+    { href: `/${lang}/examples/`, label: n.examples },
+    { href: `/${lang}/studio/`, label: n.studio },
+    { href: `/${lang}/team/`, label: n.team },
+    { href: `/${lang}/contact/`, label: n.contact },
+  ];
+}
+
 // The footer lists every page, including the ones under trade.
 export function footerNavFor(lang: Lang) {
+  if (site === 'ai') return [...aiNavFor(lang), { href: `/${lang}/company/`, label: ui[lang].nav.company }];
   const n = ui[lang].nav;
   return [
     { href: `/${lang}/sales/`, label: n.sales },
@@ -792,4 +813,10 @@ export function footerNavFor(lang: Lang) {
     { href: `/${lang}/company/`, label: n.company },
     { href: `/${lang}/contact/`, label: n.contact },
   ];
+}
+
+// What the shared header, footer and page title need to know about the current site.
+export function brandFor(lang: Lang) {
+  if (site === 'ai') return { name: 'Viktorious AI', homeAria: aiUi[lang].homeAria, tagline: aiUi[lang].tagline, contactAnchor: 'project' };
+  return { name: 'Viktorious Global', homeAria: ui[lang].homeAria, tagline: ui[lang].footer.tagline, contactAnchor: 'sales' };
 }
