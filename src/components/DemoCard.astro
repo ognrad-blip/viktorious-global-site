@@ -1,5 +1,7 @@
 ---
 // One Viktorious Studio demo. Live demos link out; the rest show as "coming".
+// A demo with choices opens a picker; without JavaScript it links to its url.
+import { Image } from 'astro:assets';
 import { rich } from '../lib/text';
 import { langFromUrl, t } from '../i18n';
 import type { Demo } from '../lib/studio';
@@ -7,9 +9,10 @@ interface Props { demo: Demo; n: string }
 const { demo, n } = Astro.props;
 const ui = t(langFromUrl(Astro.url)).studio;
 const Tag = demo.live ? 'a' : 'div';
+const picker = demo.live && demo.choices.length > 0 ? `pick-${demo.id}` : undefined;
 const link = demo.live ? { href: demo.url, target: '_blank', rel: 'noopener' } : {};
 ---
-<Tag {...link} class="card group flex h-full w-full flex-col overflow-hidden">
+<Tag {...link} data-picker={picker} class="card group flex h-full w-full flex-col overflow-hidden">
   <div class="relative flex h-40 items-end overflow-hidden border-b border-line bg-paper p-5" aria-hidden="true">
     <div class="grid-lines absolute inset-0 opacity-80"></div>
     <div class:list={['absolute -top-16 -right-10 h-44 w-44 rounded-full blur-3xl transition-opacity duration-700', demo.live ? 'bg-accent/30 group-hover:opacity-100 opacity-70' : 'bg-white/[0.06]']}></div>
@@ -26,8 +29,54 @@ const link = demo.live ? { href: demo.url, target: '_blank', rel: 'noopener' } :
     <p class="mt-3 flex-1 text-[0.95rem] leading-relaxed text-muted" set:html={rich(demo.summary)} />
     {demo.live && (
       <span class="mt-7 inline-flex items-center gap-2 text-[0.95rem] font-medium text-fjord transition-colors group-hover:text-accent-ink">
-        {ui.open} <span aria-hidden="true" class="transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+        {picker ? ui.choose : ui.open} <span aria-hidden="true" class="transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">{picker ? '→' : '↗'}</span>
       </span>
     )}
   </div>
 </Tag>
+{picker && (
+  <dialog id={picker} aria-labelledby={`${picker}-h`} class="picker">
+    <div class="flex items-start justify-between gap-4 border-b border-line p-5 sm:p-7">
+      <div>
+        <h2 id={`${picker}-h`} class="text-2xl font-medium tracking-tight text-fjord">{ui.choose}</h2>
+        <p class="mt-2 text-[0.95rem] text-muted">{ui.chooseLead}</p>
+      </div>
+      <form method="dialog">
+        <button class="flex h-11 w-11 cursor-pointer items-center justify-center rounded-lg border border-white/15 text-fjord transition-colors hover:border-accent/60" aria-label={ui.close}>
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </form>
+    </div>
+    <ul class="grid min-h-0 flex-1 gap-2 overflow-y-auto overscroll-contain p-5 sm:p-7 md:grid-cols-2 lg:grid-cols-3">
+      {demo.choices.map((c) => (
+        <li>
+          <a href={c.url} target="_blank" rel="noopener" class="group/pick flex h-full min-h-12 items-stretch overflow-hidden rounded-xl border border-line bg-paper text-[0.95rem] font-medium text-fjord transition-colors hover:border-accent/60 hover:text-accent-ink">
+            {c.image && (
+              <span class="aspect-[4/3] w-28 shrink-0 overflow-hidden">
+                <Image src={c.image} alt="" width={336} height={252} loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover/pick:scale-105" />
+              </span>
+            )}
+            <span class="flex min-w-0 flex-1 items-center justify-between gap-3 px-4 py-3">
+              <span>{c.label}</span> <span aria-hidden="true" class="text-muted">↗</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </dialog>
+)}
+
+<script>
+  // Cards with several examples open their picker instead of following the link.
+  document.querySelectorAll<HTMLAnchorElement>('a[data-picker]').forEach((card) => {
+    const dialog = document.getElementById(card.dataset.picker!) as HTMLDialogElement | null;
+    if (!dialog?.showModal) return;
+    card.setAttribute('role', 'button');
+    card.setAttribute('aria-haspopup', 'dialog');
+    const open = (e: Event) => { e.preventDefault(); dialog.showModal(); };
+    card.addEventListener('click', open);
+    card.addEventListener('keydown', (e) => { if (e.key === ' ') open(e); });
+    // A click on the backdrop lands on the dialog itself.
+    dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+  });
+</script>
