@@ -1,6 +1,6 @@
 # Tally forms to create
 
-Create all three in Tally (free plan includes file upload). Paste each form ID into `src/data/site.ts` (`forms.sales`, `forms.buyerRfq`, `forms.manufacturer`). Send notifications to the company email.
+Create all of them in Tally (free plan includes file upload). Paste each form ID into `src/data/site.ts` (`forms.sales`, `forms.buyerRfq`, `forms.manufacturer`, `forms.ai`). Send notifications to the company email.
 
 ## 0. Sales or customer service enquiry (main form, shown first)
 - Name (required), Company (required), Role
@@ -25,4 +25,15 @@ Create all three in Tally (free plan includes file upload). Paste each form ID i
 - Products you make (long text)
 - Certificates (e.g. ISO 9001, food-contact) (long text or multi-select + other)
 - Which market are you interested in? (Norway / Sweden / Denmark / Finland / Not sure)
+- Checkbox (required): privacy notice acknowledgement
+
+## 3. Viktorious AI enquiry (Serbian, for the AI site)
+Paste the ID into `forms.ai`.
+- Name (required), Company (required), Role
+- Email (required), Phone
+- What the company does and how many people it has
+- What takes up your time, or what do you want to build? (long text)
+- Software and systems you already use
+- A demo you liked, if any
+- When would you like to start?
 - Checkbox (required): privacy notice acknowledgement

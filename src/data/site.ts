@@ -20,12 +20,19 @@ export const company = {
   domain: 'viktoriousglobal.com',
 };
 
-// Tally form IDs. Create the three forms in Tally (see docs/forms.md) and paste
+// Where each of the two sites lives now. Both become the real domains
+// (viktoriousglobal.com and ai.viktoriousglobal.com) once those are connected.
+export const siteUrls = {
+  global: 'https://viktorious-global-site.vercel.app',
+};
+
+// Tally form IDs. Create the forms in Tally (see docs/forms.md) and paste
 // the ID from the share link, e.g. https://tally.so/r/wA1bCd -> 'wA1bCd'.
 export const forms = {
   sales: '',
   buyerRfq: '',
   manufacturer: '',
+  ai: '', // Viktorious AI site
 };
 
 // Company details in a given language. While a value is still a [placeholder],

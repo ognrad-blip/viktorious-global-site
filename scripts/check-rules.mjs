@@ -38,7 +38,7 @@ for (const f of files('.')) {
   lines.forEach((line, i) => {
     for (const [re, why, only] of banned) {
       if (only && !only.test(f)) continue;
-      if (f.startsWith('dist') && f.endsWith('.css')) continue;
+      if (/^(ai[\\/])?dist/.test(f) && f.endsWith('.css')) continue;
       // Prices/percentages only matter in visible text, not in CSS or markup sizes.
       if (why.startsWith('no prices') && !(f.endsWith('.md') || f.endsWith('site.ts'))) continue;
       if (re.test(line)) {
@@ -50,17 +50,17 @@ for (const f of files('.')) {
 }
 
 // Page weight: each HTML page plus the CSS/JS/fonts it references, under 1 MB.
-try {
-  for (const f of files('dist')) {
+for (const dist of ['dist', join('ai', 'dist')]) try {
+  for (const f of files(dist)) {
     if (!f.endsWith('.html')) continue;
     let total = statSync(f).size;
     const html = readFileSync(f, 'utf8');
-    for (const m of html.matchAll(/(?:href|src)="(\/_astro\/[^"]+)"/g)) total += statSync(join('dist', m[1])).size;
+    for (const m of html.matchAll(/(?:href|src)="(\/_astro\/[^"]+)"/g)) total += statSync(join(dist, m[1])).size;
     const kb = (total / 1024).toFixed(0);
     if (total > 1024 * 1024) { problems++; console.log(`${f}: ${kb} KB, over 1 MB`); }
     else console.log(`ok  ${f}  ${kb} KB (+ fonts on demand)`);
   }
-} catch { console.log('No dist/ yet. Run npm run build first.'); }
+} catch { console.log('No ' + dist + ' yet. Run npm run build and npm run build:ai first.'); }
 
 if (problems) { console.log(`\n${problems} problem(s).`); process.exit(1); }
 console.log('\nAll hard-rule checks passed.');

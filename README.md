@@ -45,3 +45,10 @@ templates, never fixed hex values, so both themes keep working.
 `/studio` is the landing page for Viktorious Studio. Each demo is one file in
 `src/content/studio/` (see the README there). The first three also show on the
 home page. Page text is in `src/content/pages/<lang>/studio.md`.
+
+## Two sites in this repo
+
+- **Viktorious Global** (repo root, `src/`): sales, customer service and trade. `npm run dev`, `npm run build`.
+- **Viktorious AI** (`ai/`): AI solutions and Viktorious Studio, in Serbian (default) and English. `npm run dev:ai`, `npm run build:ai`, `npm run check:ai`. Its Vercel project uses `ai` as root directory.
+
+Pages and texts of the AI site are in `ai/src/`. Components, styles, company details (`src/data/site.ts`) and the Studio demos (`src/content/studio/`) are shared from `src/`, so a change there shows on both sites. Interface text used only on the AI site is in `src/i18n/ai.ts`.

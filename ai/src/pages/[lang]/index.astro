@@ -1,0 +1,130 @@
+---
+// Home page of Viktorious AI. The service areas, examples and steps come from
+// services.md and examples.md, so each text is written once.
+import { getEntry } from 'astro:content';
+import Base from '../../../../src/layouts/Base.astro';
+import CtaBand from '../../../../src/components/CtaBand.astro';
+import DemoCard from '../../../../src/components/DemoCard.astro';
+import Steps from '../../../../src/components/Steps.astro';
+import { langPaths, t, type Lang } from '../../../../src/i18n';
+import { aiUi } from '../../../../src/i18n/ai';
+import { demosFor } from '../../../../src/lib/studio';
+import { rich } from '../../../../src/lib/text';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const ui = aiUi[lang].home;
+const ex = t(lang).services;
+const d = (await getEntry('pages', `${lang}/home`))!.data;
+const services = (await getEntry('pages', `${lang}/services`))!.data;
+const examples = (await getEntry('pages', `${lang}/examples`))!.data;
+const demos = (await demosFor(lang)).slice(0, 3);
+const combos = examples.combos!.items.slice(0, 2);
+const pad = (i: number) => String(i + 1).padStart(2, '0');
+---
+<Base title={d.title} description={d.description}>
+  <!-- Hero -->
+  <section class="on-dark hero-bg relative -mt-px overflow-hidden text-white">
+    <div aria-hidden="true" class="grid-lines pointer-events-none absolute inset-0"></div>
+    <div class="wrap relative grid gap-14 pt-16 pb-20 md:pt-28 md:pb-28 lg:grid-cols-12 lg:items-center lg:gap-10">
+      <div class="hero-in min-w-0 lg:col-span-7">
+        <p class="inline-flex items-center gap-3 rounded-full border border-white/12 bg-white/[0.05] py-1.5 pr-4 pl-2 text-[0.78rem] font-medium text-fjord-100">
+          <span class="pulse-dot inline-block h-2 w-2 rounded-full bg-accent" aria-hidden="true"></span>{ui.eyebrow}
+        </p>
+        <h1 class="display gradient-text mt-7 text-[2.5rem] sm:text-6xl lg:text-[4.4rem]">{d.heading}</h1>
+        <p class="mt-8 max-w-xl text-lg leading-relaxed text-fjord-100/85 sm:text-xl">{d.lead}</p>
+        <div class="mt-10 flex flex-col gap-3 sm:flex-row">
+          <a href={`/${lang}/studio/`} class="btn btn-primary">{ui.demosBtn} <span class="arr" aria-hidden="true">→</span></a>
+          <a href={`/${lang}/contact/#project`} class="btn btn-ghost-light">{ui.contactBtn} <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <aside class="hero-in min-w-0 lg:col-span-5" aria-label={ui.flowLabel}>
+        <div class="glass p-6 sm:p-8">
+          <p class="eyebrow">{ui.flowLabel}</p>
+          <ol class="mt-6">
+            {examples.together!.items.map((s, i, all) => (
+              <li class="relative flex gap-5 pb-6 last:pb-0">
+                {i < all.length - 1 && <span aria-hidden="true" class="absolute top-8 bottom-0 left-4 w-px bg-white/15"></span>}
+                <span aria-hidden="true" class="relative flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-accent/40 bg-fjord-950 font-mono text-xs text-accent-ink">{i + 1}</span>
+                <div class="min-w-0">
+                  <p class="font-semibold text-white">{s.title}</p>
+                  <p class="mt-1 text-sm leading-relaxed text-fjord-100/75">{s.text}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Demos -->
+  <section class="wrap section" aria-labelledby="studio">
+    <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+      <div>
+        <p class="eyebrow"><span class="n">01</span>{ui.studioEyebrow}</p>
+        <h2 id="studio" class="h-section mt-5 max-w-2xl">{ui.studioHeading}</h2>
+        <p class="lead mt-6 max-w-xl">{ui.studioText}</p>
+      </div>
+      <a href={`/${lang}/studio/`} class="btn btn-ghost self-start md:shrink-0 md:self-auto">{ui.studioLink} <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    <ul class="mt-14 grid gap-5 sm:grid-cols-2 md:mt-16 lg:grid-cols-3" data-stagger>
+      {demos.map((demo, i) => <li class="flex"><DemoCard demo={demo} n={pad(i)} /></li>)}
+    </ul>
+  </section>
+
+  <!-- Service areas -->
+  <section class="border-y border-line bg-stone" aria-labelledby="areas">
+    <div class="wrap section grid gap-12 md:grid-cols-12">
+      <div class="md:col-span-4">
+        <p class="eyebrow"><span class="n">02</span>{ui.areasEyebrow}</p>
+        <h2 id="areas" class="h-section mt-5">{ui.areasHeading}</h2>
+      </div>
+      <ul class="border-t border-line md:col-span-8">
+        {services.services!.map((s, i) => (
+          <li class="border-b border-line">
+            <a href={`/${lang}/services/#${s.id}`} class="group grid grid-cols-[3rem_1fr_auto] gap-x-4 py-6 sm:grid-cols-[3.5rem_minmax(0,14rem)_1fr_auto] sm:gap-x-6">
+              <span class="num pt-0.5 font-mono text-sm text-accent-ink">{pad(i)}</span>
+              <h3 class="text-lg font-medium tracking-tight text-fjord">{s.tag}</h3>
+              <p class="col-start-2 row-start-2 mt-2 leading-relaxed text-muted sm:col-start-3 sm:row-start-1 sm:mt-0">{s.summary}</p>
+              <span aria-hidden="true" class="col-start-3 row-start-1 text-fjord transition-transform duration-500 group-hover:translate-x-1 sm:col-start-4">→</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Two of the examples -->
+  <section class="wrap section" aria-labelledby="examples">
+    <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+      <div>
+        <p class="eyebrow"><span class="n">03</span>{ui.exampleEyebrow}</p>
+        <h2 id="examples" class="h-section mt-5 max-w-2xl">{ui.exampleHeading}</h2>
+      </div>
+      <a href={`/${lang}/examples/`} class="btn btn-ghost self-start md:shrink-0 md:self-auto">{ui.examplesLink} <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    <ul class="mt-14 grid gap-6 md:mt-16 lg:grid-cols-2">
+      {combos.map((c) => (
+        <li class="card flex flex-col p-6 sm:p-8">
+          <h3 class="text-xl font-semibold tracking-tight text-fjord">{c.title}</h3>
+          <dl class="mt-6 flex flex-1 flex-col gap-5 text-[0.95rem] leading-relaxed">
+            <div><dt class="eyebrow">{ex.before}</dt><dd class="mt-2 text-muted" set:html={rich(c.before)} /></div>
+            <div class="mt-auto border-l-2 border-accent pl-5"><dt class="eyebrow">{ex.focus}</dt><dd class="mt-2 text-ink" set:html={rich(c.focus)} /></div>
+          </dl>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- How we start -->
+  <section class="border-y border-line bg-stone" aria-labelledby="start">
+    <div class="wrap section">
+      <p class="eyebrow"><span class="n">04</span>{ui.startEyebrow}</p>
+      <h2 id="start" class="h-section mt-5 max-w-3xl">{d.startHeading}</h2>
+      <div class="mt-14 md:mt-20"><Steps steps={services.steps!} /></div>
+    </div>
+  </section>
+
+  <CtaBand heading={ui.ctaHeading} text={ui.ctaText} href={`/${lang}/contact/#project`} label={ui.contactBtn} />
+</Base>
