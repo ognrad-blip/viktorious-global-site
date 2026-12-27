@@ -1,6 +1,6 @@
 ---
 title: Selskapsopplysninger
-description: Juridiske opplysninger og registreringsopplysninger for Viktorious Global, registrert i Serbia.
+description: Juridiske opplysninger og registreringsopplysninger for Viktorious Global i Serbia.
 heading: Selskapsopplysninger
 lead: Viktorious Global er et serbisk selskap innen B2B-salg, kundeservice, konsulentbistand og handelsformidling.
 status: Registreringsopplysningene er plassholdere til selskapet er registrert hos APR.

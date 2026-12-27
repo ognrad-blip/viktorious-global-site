@@ -48,6 +48,7 @@ export function companyFor(lang: Lang) {
     legalForm: ph(company.legalForm, c.legalFormPh),
     seatAddress: `${ph(company.seatAddress, c.seatPh)}, ${t(lang).country}`,
     vat: ph(company.vat, c.vatPh),
-    registry: t(lang).registry,
+    // Says "registered" only once the real matični broj is typed in above.
+    registry: company.maticniBroj.startsWith('[') ? t(lang).registryPending : t(lang).registry,
   };
 }
