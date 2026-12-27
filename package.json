@@ -8,6 +8,9 @@
     "dev:ai": "astro dev --root ai",
     "build:ai": "astro build --root ai",
     "check:ai": "astro check --root ai",
+    "dev:us": "astro dev --root us",
+    "build:us": "astro build --root us",
+    "check:us": "astro check --root us",
     "preview": "astro preview",
     "check": "astro check",
     "check:rules": "node scripts/check-rules.mjs"

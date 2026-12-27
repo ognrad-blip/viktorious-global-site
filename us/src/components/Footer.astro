@@ -1,0 +1,39 @@
+---
+import Logo from './Logo.astro';
+import { nav } from '../nav';
+import { companyFor, siteUrls } from '../../../src/data/site';
+import { rich } from '../../../src/lib/text';
+const c = companyFor('en');
+const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
+const rows: [string, string][] = [
+  ['Company', c.legalName],
+  ['Address', c.seatAddress],
+  ['Registration no. (matični broj)', c.maticniBroj],
+  ['Tax no. (PIB)', c.pib],
+  ['VAT', c.vat],
+];
+---
+<footer class="inverse mt-24 border-t border-line bg-paper text-sm text-ink md:mt-32">
+  <div class="wrap grid gap-12 pt-16 pb-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_.7fr_1fr_1.6fr]">
+    <div>
+      <Logo />
+      <p class="body mt-5 max-w-xs">Outsourced B2B sales for US companies, run from Serbia. Part of <a class="underline underline-offset-4 hover:text-fjord" href={`${siteUrls.global}/en/`}>Viktorious Global</a>.</p>
+    </div>
+    <ul class="space-y-2.5">
+      {[...nav, { href: '/company/', label: 'Company' }, { href: '/privacy/', label: 'Privacy' }].map((n) => <li><a class="text-muted transition-colors hover:text-fjord" href={n.href}>{n.label}</a></li>)}
+    </ul>
+    <ul class="space-y-2.5">
+      <li set:html={rich(c.email)} />
+      <li><a class="num hover:text-fjord" href={tel(c.phoneRs)}>{c.phoneRs}</a> <span class="text-muted">Serbia</span></li>
+      <li><a class="num hover:text-fjord" href={tel(c.phoneNo)}>{c.phoneNo}</a> <span class="text-muted">Norway</span></li>
+      <li><a class="hover:text-fjord" href={c.linkedinUrl} rel="noopener">LinkedIn</a></li>
+    </ul>
+    <dl class="space-y-2.5">
+      {rows.map(([k, v]) => <div class="grid grid-cols-[8rem_1fr] gap-3"><dt class="text-muted">{k}</dt><dd set:html={rich(v)} /></div>)}
+    </dl>
+  </div>
+  <div class="wrap flex flex-col gap-2 border-t border-line py-6 text-xs text-muted sm:flex-row sm:justify-between">
+    <p set:html={rich(`[Once registered: ${c.registry}]`)} />
+    <p>© {new Date().getFullYear()} Viktorious Global. No tracking cookies.</p>
+  </div>
+</footer>

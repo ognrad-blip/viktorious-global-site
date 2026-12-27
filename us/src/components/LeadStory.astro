@@ -1,0 +1,79 @@
+---
+// One example lead, step by step. On wide screens a record stays in view and
+// fills in as you scroll. On phones each step carries its own part of the record.
+interface Props { heading: string; lead: string; note: string; steps: { title: string; text: string; rows: { k: string; v: string }[] }[] }
+const { heading, lead, note, steps } = Astro.props;
+---
+<section class="wrap sec" aria-labelledby="story">
+  <div class="max-w-3xl" data-reveal>
+    <h2 id="story" class="h-section">{heading}</h2>
+    <p class="lead mt-6">{lead}</p>
+  </div>
+  <div class="story" data-story>
+    <ol>
+      {steps.map((s, i) => (
+        <li class:list={['step', { now: i === 0 }]} data-step>
+          <h3 class="h-sub text-2xl!">{s.title}</h3>
+          <p class="body mt-3 max-w-lg text-[1.05rem]">{s.text}</p>
+          <dl class="part">{s.rows.map((r) => <div><dt>{r.k}</dt><dd>{r.v}</dd></div>)}</dl>
+        </li>
+      ))}
+    </ol>
+    <div class="side" aria-hidden="true">
+      <div class="record">
+        <div class="bar"><i data-bar></i></div>
+        <dl>
+          {steps.map((s, i) => s.rows.map((r) => <div class="row on" data-from={i}><dt>{r.k}</dt><dd>{r.v}</dd></div>))}
+        </dl>
+      </div>
+      <p class="note">{note}</p>
+    </div>
+    <p class="note phone">{note}</p>
+  </div>
+</section>
+
+<style>
+  .story { margin-top: 3rem; }
+  .step { padding-block: 1.75rem; border-top: 1px solid var(--color-line); }
+  .side { display: none; }
+  dt { color: var(--color-muted); }
+  dd { color: var(--color-fjord); font-weight: 500; }
+  .part { margin-top: 1.25rem; border-radius: .9rem; background: var(--color-elev); border: 1px solid var(--color-line); padding: .35rem 1rem; font-size: .92rem; }
+  .part div, .row { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; padding-block: .6rem; }
+  .note { margin-top: 1rem; font-size: .85rem; color: var(--color-muted); }
+  @media (min-width: 1024px) {
+    .story { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; margin-top: 2rem; }
+    .part, .note.phone { display: none; }
+    .step { min-height: 40vh; display: flex; flex-direction: column; justify-content: center; border: 0; opacity: .45; transition: opacity .6s; }
+    .step.now { opacity: 1; }
+    .side { display: block; position: sticky; top: calc(50vh - 16rem); align-self: start; margin-top: max(0px, calc(20vh - 14rem)); }
+    .record { border-radius: 1.25rem; border: 1px solid var(--color-line); background: var(--color-elev); overflow: hidden; }
+    .record dl { padding: 1rem 1.75rem 1.25rem; }
+    .row { grid-template-columns: 11rem 1fr; padding-block: .72rem; opacity: 0; transform: translateY(8px); transition: opacity .5s, transform .5s var(--ease-out-soft); }
+    .row.on { opacity: 1; transform: none; }
+    .bar { height: 3px; background: var(--color-line); }
+    .bar i { display: block; height: 100%; background: var(--color-accent); transform-origin: left; transition: transform .7s var(--ease-out-soft); }
+  }
+  /* Without scripts every step is readable at full strength. */
+  :global(html:not(.js)) .step { opacity: 1; }
+  @media (prefers-reduced-motion: reduce) { .step, .row, .bar i { transition: none; } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-story]').forEach((root) => {
+    const steps = [...root.querySelectorAll<HTMLElement>('[data-step]')];
+    const rows = root.querySelectorAll<HTMLElement>('[data-from]');
+    const bar = root.querySelector<HTMLElement>('[data-bar]');
+    const set = (n: number) => {
+      steps.forEach((s, i) => s.classList.toggle('now', i === n));
+      rows.forEach((r) => r.classList.toggle('on', +r.dataset.from! <= n));
+      if (bar) bar.style.transform = `scaleX(${(n + 1) / steps.length})`;
+    };
+    set(0);
+    // A step is current while it crosses the middle of the screen.
+    const io = new IntersectionObserver((es) => es.forEach((e) => {
+      if (e.isIntersecting) set(steps.indexOf(e.target as HTMLElement));
+    }), { rootMargin: '-50% 0px -50% 0px' });
+    steps.forEach((s) => io.observe(s));
+  });
+</script>

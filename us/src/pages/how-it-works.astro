@@ -1,0 +1,63 @@
+---
+import { getEntry } from 'astro:content';
+import Us from '../layouts/Us.astro';
+import Head from '../components/Head.astro';
+import Cta from '../components/Cta.astro';
+import Faq from '../../../src/components/Faq.astro';
+import { rich } from '../../../src/lib/text';
+const d = (await getEntry('pages', 'how-it-works'))!.data;
+---
+<Us title={d.title} description={d.description}>
+  <Head heading={d.heading} lead={d.lead} />
+
+  <section class="wrap" aria-labelledby="start">
+    <h2 id="start" class="sr-only">{d.startHeading}</h2>
+    <ol class="grid gap-10 md:grid-cols-2 lg:grid-cols-4 lg:gap-8" data-stagger>
+      {d.steps!.map((s, i) => (
+        <li class="border-t-2 border-accent pt-5"><span class="num text-3xl font-medium tracking-tight text-accent-ink" aria-hidden="true">{i + 1}</span><h3 class="h-sub mt-4">{s.title}</h3><p class="body mt-3">{s.text}</p></li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="wrap sec grid gap-12 lg:grid-cols-12" aria-labelledby="qualify">
+    <div class="lg:col-span-5" data-reveal>
+      <h2 id="qualify" class="h-section">{d.qualify!.heading}</h2>
+      <p class="body mt-6 max-w-md text-lg">{d.qualify!.text}</p>
+    </div>
+    <ul class="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:col-span-7" data-reveal>
+      {d.items!.map((q) => (
+        <li class="bg-elev p-7">
+          <svg class="text-accent-ink" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="9.5" stroke-width="1.5" /><path d="m7 11.5 3 3 5.5-6.5" /></svg>
+          <h3 class="h-sub mt-5">{q.title}</h3><p class="body mt-2">{q.text}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="border-y border-line bg-stone" aria-labelledby="approve">
+    <div class="wrap sec">
+      <div class="max-w-3xl" data-reveal>
+        <h2 id="approve" class="h-section">{d.approve!.heading}</h2>
+        <p class="lead mt-6">{d.approve!.text}</p>
+      </div>
+      <div class="mt-16 grid gap-10 border-t border-line pt-10 md:grid-cols-3" data-reveal>
+        <h2 class="text-2xl font-medium tracking-tight text-fjord">{d.lists!.heading}</h2>
+        {d.lists!.items.map((l) => <div><h3 class="h-sub">{l.title}</h3><p class="body mt-2">{l.text}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec grid gap-12 lg:grid-cols-12" aria-labelledby="rules">
+    <div class="lg:col-span-4" data-reveal>
+      <h2 id="rules" class="h-section">{d.rules!.heading}</h2>
+      <p class="body mt-6 text-lg">{d.rules!.lead}</p>
+      <p class="mt-4 text-sm" set:html={rich(d.rules!.note)} />
+    </div>
+    <dl class="border-t border-line lg:col-span-8">
+      {d.rules!.items.map((r) => <div class="grid gap-x-8 gap-y-2 border-b border-line py-6 sm:grid-cols-[10rem_1fr]"><dt class="h-sub">{r.title}</dt><dd class="body" set:html={rich(r.text)} /></div>)}
+    </dl>
+  </section>
+
+  <div class="border-t border-line bg-stone"><Faq items={d.faq!} /></div>
+  <Cta heading="Start with a conversation." text="The first meeting is free, and you commit to nothing until you say yes." />
+</Us>

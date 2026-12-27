@@ -1,0 +1,218 @@
+---
+// The main interactive piece: seven sales stages on two lanes, "Viktorious" and
+// "Your team". Choosing a way of working moves the stages between the lanes and
+// the line redraws itself. The small dot is one lead travelling along it.
+// The text under it says the same thing in words, for everyone.
+type Owner = 'us' | 'both' | 'you';
+interface Props { label: string; stages: string[]; modes: { name: string; owners: Owner[]; us: string; you: string }[] }
+const { label, stages, modes } = Astro.props;
+const who = { us: 'Viktorious', both: 'both of us', you: 'your team' };
+---
+<div class="ho" data-handoff data-modes={JSON.stringify(modes.map((m) => m.owners))}>
+  <fieldset class="modes">
+    <legend>{label}</legend>
+    <div class="seg">
+      <span class="thumb" aria-hidden="true"></span>
+      {modes.map((m, i) => (
+        <label><input type="radio" name="handoff" value={i} checked={i === 0} /><span>{m.name}</span></label>
+      ))}
+    </div>
+  </fieldset>
+
+  <div class="board" aria-hidden="true">
+    <div class="names"><span>Viktorious</span><span>Your team</span></div>
+    <ol class="stages">{stages.map((s) => <li>{s}</li>)}</ol>
+    <div class="lanes"><svg></svg></div>
+  </div>
+
+  <div class="panels" aria-live="polite">
+    {modes.map((m, i) => (
+      <div class="panel" data-panel class:list={[{ on: i === 0 }]}>
+        <h2 class="only-nojs">{m.name}</h2>
+        <div><h3>We do</h3><p>{m.us}</p></div>
+        <div><h3>You do</h3><p>{m.you}</p></div>
+        <p class="sr-only">{stages.map((s, k) => `${s}: ${who[m.owners[k]]}`).join('. ')}.</p>
+      </div>
+    ))}
+  </div>
+</div>
+
+<style>
+  .ho { border: 1px solid var(--color-line); border-radius: 1.25rem; background: var(--color-elev); padding: 1.25rem; }
+  .modes { display: flex; flex-direction: column; gap: .9rem; border: 0; padding: 0; margin: 0; min-width: 0; }
+  legend { float: left; font-size: 1.05rem; font-weight: 500; letter-spacing: -.015em; color: var(--color-fjord); }
+  .seg { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); padding: 4px; border-radius: .8rem; background: var(--color-paper); border: 1px solid var(--color-line); }
+  .seg label { position: relative; z-index: 1; cursor: pointer; }
+  .seg input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+  .seg label span { display: flex; min-height: 2.75rem; align-items: center; justify-content: center; text-align: center; padding: .4rem .6rem; font-size: .86rem; line-height: 1.2; font-weight: 500; color: var(--color-muted); border-radius: .6rem; transition: color .35s; }
+  .seg label:hover span { color: var(--color-fjord); }
+  .seg input:checked + span { color: var(--btn-fg); }
+  .seg input:focus-visible + span { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  .thumb { position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / 3); border-radius: .6rem; background: var(--btn-bg); transform: translateX(calc(var(--i, 0) * 100%)); transition: transform .55s var(--ease-out-soft); }
+
+  /* Phone: stages run downward, lanes are two columns on the right. */
+  .board { display: grid; grid-template-columns: 1fr 1.35fr; margin-top: 1.5rem; }
+  .names { grid-column: 2; display: flex; justify-content: space-between; font-size: .8rem; font-weight: 500; }
+  .names span:first-child { color: var(--color-accent-ink); }
+  .names span:last-child { color: var(--color-ink); }
+  .stages { grid-column: 1; grid-row: 2; display: grid; grid-auto-rows: 2.6rem; }
+  .stages li { display: flex; align-items: center; font-size: .98rem; font-weight: 500; letter-spacing: -.01em; color: var(--color-fjord); }
+  .lanes { grid-column: 2; grid-row: 2; position: relative; --pad: 2rem; }
+  .lanes svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+
+  .panels { display: grid; margin-top: 1.25rem; border-top: 1px solid var(--color-line); padding-top: 1.25rem; }
+  .panel { grid-area: 1 / 1; display: grid; gap: 1rem; opacity: 0; visibility: hidden; transform: translateY(6px); transition: opacity .2s, transform .2s, visibility 0s .2s; }
+  .panel.on { opacity: 1; visibility: visible; transform: none; transition: opacity .45s .15s, transform .45s .15s var(--ease-out-soft), visibility 0s; }
+  .panel h3 { font-size: .85rem; font-weight: 500; color: var(--color-accent-ink); }
+  .panel div + div h3 { color: var(--color-ink); }
+  .panel p:not(.sr-only) { margin-top: .3rem; line-height: 1.55; color: var(--color-muted); text-wrap: pretty; }
+  .only-nojs { display: none; }
+
+  /* Without scripts: plain text for all three ways of working. */
+  :global(html:not(.js)) .modes, :global(html:not(.js)) .board { display: none; }
+  :global(html:not(.js)) .panel { grid-area: auto; opacity: 1; visibility: visible; transform: none; padding-bottom: 1.5rem; }
+  :global(html:not(.js)) .only-nojs { display: block; font-size: 1.2rem; color: var(--color-fjord); }
+
+  @media (min-width: 768px) {
+    .ho { padding: 1.75rem 2rem; }
+    .modes { flex-direction: row; align-items: center; justify-content: space-between; }
+    .seg { width: min(34rem, 60%); }
+    .seg label span { font-size: .92rem; }
+    .board { grid-template-columns: 6.5rem 1fr; margin-top: 1.75rem; }
+    .names { grid-column: 1; grid-row: 2; flex-direction: column; padding-block: 1.1rem; font-size: .92rem; line-height: 1.4rem; }
+    .stages { grid-column: 2; grid-row: 1; grid-auto-rows: auto; grid-template-columns: repeat(7, 1fr); }
+    .stages li { justify-content: center; padding-bottom: .5rem; }
+    .lanes { grid-column: 2; grid-row: 2; height: 8.5rem; --pad: 1.8rem; }
+    .panel { grid-template-columns: 1fr 1fr; gap: 3rem; }
+    .panels { margin-top: 1rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { .thumb, .panel, .panel.on { transition: none; } }
+</style>
+
+<style is:global>
+  .lanes .guide { stroke: var(--color-line); stroke-width: 1; }
+  .lanes .seg-line { fill: none; stroke-width: 2.5; stroke-linecap: round; stroke: var(--color-accent); transition: stroke .5s; }
+  .lanes .seg-line.you { stroke: var(--color-muted); }
+  .lanes .node { stroke-width: 2.5; stroke: var(--color-accent); fill: var(--color-accent); transition: fill .5s, stroke .5s; }
+  .lanes .node.both { fill: var(--color-elev); }
+  .lanes .node.you { fill: var(--color-elev); stroke: var(--color-muted); }
+  .lanes .lead-dot { fill: var(--color-fjord); }
+</style>
+
+<script>
+  type Owner = 'us' | 'both' | 'you';
+  const NS = 'http://www.w3.org/2000/svg';
+  const lane: Record<Owner, number> = { us: 0, both: 0.5, you: 1 };
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+
+  document.querySelectorAll<HTMLElement>('[data-handoff]').forEach((root) => {
+    const modes: Owner[][] = JSON.parse(root.dataset.modes!);
+    const items = [...root.querySelectorAll<HTMLElement>('.stages li')];
+    const lanes = root.querySelector<HTMLElement>('.lanes')!;
+    const svg = lanes.querySelector('svg')!;
+    const seg = root.querySelector<HTMLElement>('.seg')!;
+    const panels = root.querySelectorAll('[data-panel]');
+    const n = items.length;
+    const make = (tag: string, cls: string) => {
+      const el = document.createElementNS(NS, tag);
+      el.setAttribute('class', cls);
+      return svg.appendChild(el);
+    };
+    const guides = [make('line', 'guide'), make('line', 'guide')];
+    const lines = items.slice(1).map(() => make('path', 'seg-line'));
+    const nodes = items.map(() => { const c = make('circle', 'node'); c.setAttribute('r', '7'); return c; });
+    const dot = make('circle', 'lead-dot');
+    dot.setAttribute('r', '4');
+
+    // Positions along the stage axis are measured; positions across are the animated lane values.
+    let along: number[] = [], pad = 0, cross = 0, end = 0, vertical = false;
+    const pos = modes[0].map((o) => lane[o]);
+    let goal = [...pos], from = [...pos], t0 = 0, moving = false, visible = false, raf = 0, clock = 0, last = 0;
+
+    const pt = (i: number): [number, number] => {
+      const c = pad + pos[i] * (cross - 2 * pad);
+      return vertical ? [c, along[i]] : [along[i], c];
+    };
+    const ctrl = (a: [number, number], b: [number, number]): [[number, number], [number, number]] => {
+      if (vertical) { const m = (a[1] + b[1]) / 2; return [[a[0], m], [b[0], m]]; }
+      const m = (a[0] + b[0]) / 2;
+      return [[m, a[1]], [m, b[1]]];
+    };
+    const draw = () => {
+      nodes.forEach((c, i) => { const [x, y] = pt(i); c.setAttribute('cx', `${x}`); c.setAttribute('cy', `${y}`); });
+      lines.forEach((l, i) => {
+        const a = pt(i), b = pt(i + 1), [p, q] = ctrl(a, b);
+        l.setAttribute('d', `M${a}C${p} ${q} ${b}`);
+      });
+    };
+    const measure = () => {
+      const box = lanes.getBoundingClientRect();
+      vertical = getComputedStyle(root.querySelector('.names')!).flexDirection === 'row';
+      along = items.map((el) => {
+        const r = el.getBoundingClientRect();
+        return vertical ? r.top + r.height / 2 - box.top : r.left + r.width / 2 - box.left;
+      });
+      cross = vertical ? box.width : box.height;
+      end = vertical ? box.height : box.width;
+      pad = parseFloat(getComputedStyle(lanes).getPropertyValue('--pad')) * 16;
+      guides.forEach((g, i) => {
+        const c = `${i ? cross - pad : pad}`;
+        const set = (k: string, v: string) => g.setAttribute(k, v);
+        if (vertical) { set('x1', c); set('x2', c); set('y1', '0'); set('y2', `${end}`); }
+        else { set('y1', c); set('y2', c); set('x1', '0'); set('x2', `${end}`); }
+      });
+      draw();
+    };
+    const placeDot = () => {
+      // About 0.9 s per stage, then a short pause before the next lead.
+      const total = n - 1, u = (clock / 900) % (total + 1.2);
+      if (u >= total) { dot.setAttribute('opacity', '0'); return; }
+      const i = Math.floor(u), k = u - i, s = k * k * (3 - 2 * k);
+      const a = pt(i), b = pt(i + 1), [p, q] = ctrl(a, b), r = 1 - s;
+      const at = (d: 0 | 1) => r ** 3 * a[d] + 3 * r * r * s * p[d] + 3 * r * s * s * q[d] + s ** 3 * b[d];
+      dot.setAttribute('opacity', '1');
+      dot.setAttribute('cx', `${at(0)}`);
+      dot.setAttribute('cy', `${at(1)}`);
+    };
+    const frame = (now: number) => {
+      raf = 0;
+      if (last) clock += Math.min(now - last, 60);
+      last = now;
+      if (moving) {
+        let busy = false;
+        goal.forEach((g, i) => {
+          // Stages move one after the other, so the line ripples into place.
+          const k = Math.min(1, Math.max(0, (now - t0 - i * 45) / 620));
+          pos[i] = from[i] + (g - from[i]) * (1 - (1 - k) ** 3);
+          if (k < 1) busy = true;
+        });
+        moving = busy;
+        draw();
+      }
+      placeDot();
+      run();
+    };
+    const run = () => { if (visible && !still.matches && !raf) raf = requestAnimationFrame(frame); };
+    const choose = (m: number) => {
+      seg.style.setProperty('--i', `${m}`);
+      panels.forEach((p, i) => p.classList.toggle('on', i === m));
+      modes[m].forEach((o, i) => {
+        nodes[i].setAttribute('class', `node ${o}`);
+        if (i) lines[i - 1].setAttribute('class', `seg-line ${o}`);
+      });
+      goal = modes[m].map((o) => lane[o]);
+      if (still.matches) { goal.forEach((g, i) => { pos[i] = g; }); draw(); return; }
+      from = [...pos]; t0 = performance.now(); moving = true;
+      run();
+    };
+
+    root.querySelectorAll<HTMLInputElement>('input[name="handoff"]').forEach((r) => r.addEventListener('change', () => choose(+r.value)));
+    new ResizeObserver(measure).observe(lanes);
+    document.fonts?.ready.then(measure);
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; last = 0; run(); }).observe(root);
+    dot.setAttribute('opacity', '0');
+    measure();
+    // The browser may restore an earlier choice after going back.
+    choose(+(root.querySelector<HTMLInputElement>('input[name="handoff"]:checked')?.value ?? 0));
+  });
+</script>
