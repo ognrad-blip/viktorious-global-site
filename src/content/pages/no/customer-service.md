@@ -26,7 +26,7 @@ steps:
   - title: Et skriftlig tilbud
     text: Hva vi skal håndtere, hvem som gjør det, åpningstider og hvordan dere betaler, tilpasset bedriften deres. Dere er ikke bundet til noe før dere har sagt ja.
   - title: Oppstart
-    text: Vi setter oss inn i produktene, systemene og tonen deres før vi svarer en eneste kunde. Så setter vi i gang, og jeg er kontaktpersonen deres. Svarmaler og rutiner godkjenner dere før vi svarer en eneste kunde.
+    text: Vi setter oss inn i produktene, systemene og tonen deres. Svarmaler og rutiner godkjenner dere før vi svarer en eneste kunde. Så setter vi i gang, og jeg er kontaktpersonen deres.
 guarantee: Dere betaler priser på serbisk nivå. Prisene står ikke på nettsiden. Etter det første møtet får dere et skriftlig tilbud tilpasset bedriften deres.
 compare:
   heading: "Egne ansatte i kundeservice, eller oss?"

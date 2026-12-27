@@ -1,17 +1,22 @@
 ---
+// The host serves this one file for every unknown address, in the site's default
+// language. Under another language (/en/...), the script swaps in that language's
+// version from [lang]/not-found.astro. The address and the 404 status stay.
 import Base from '../layouts/Base.astro';
-import { ui } from '../i18n';
-const others = [
-  { lang: 'nb', href: '/no/', u: ui.no.notFound },
-  { lang: 'sr-Latn', href: '/sr/', u: ui.sr.notFound },
-];
+import NotFound from '../components/NotFound.astro';
+import { ui, langs, defaultLang } from '../i18n';
+const nf = ui[defaultLang].notFound;
+const others = langs.filter((l) => l !== defaultLang);
 ---
-<Base title={ui.en.notFound.title} description={ui.en.notFound.desc} alternates={false}>
-  <div class="mx-auto max-w-3xl px-4 py-24 sm:px-8">
-    <h1 class="text-3xl font-semibold text-fjord">{ui.en.notFound.title}</h1>
-    <p class="mt-4 text-muted">{ui.en.notFound.text} <a class="text-fjord underline" href="/en/">{ui.en.notFound.link}</a>.</p>
-    {others.map((o) => (
-      <p class="mt-3 text-muted" lang={o.lang}>{o.u.text} <a class="text-fjord underline" href={o.href}>{o.u.link}</a>.</p>
-    ))}
-  </div>
+<Base title={nf.title} description={nf.desc} alternates={false}>
+  <NotFound lang={defaultLang} />
+  <script is:inline define:vars={{ others }}>
+    const l = location.pathname.split('/')[1];
+    if (others.includes(l)) {
+      fetch(`/${l}/not-found/`)
+        .then((r) => (r.ok ? r.text() : Promise.reject()))
+        .then((html) => { document.open(); document.write(html); document.close(); })
+        .catch(() => {});
+    }
+  </script>
 </Base>

@@ -26,7 +26,7 @@ steps:
   - title: Pisana ponuda
     text: Šta preuzimamo, ko radi, radno vreme i kako plaćate, prilagođeno vašoj firmi. Ni na šta se ne obavezujete dok ne kažete da.
   - title: Početak rada
-    text: Upoznajemo vaše proizvode, sisteme i način komunikacije pre nego što odgovorimo i jednom kupcu. Onda krećemo, a ja ostajem vaša kontakt osoba. Šablone odgovora i procedure odobravate vi pre nego što odgovorimo i jednom kupcu.
+    text: Upoznajemo vaše proizvode, sisteme i način komunikacije. Šablone odgovora i procedure odobravate vi pre nego što odgovorimo i jednom kupcu. Onda krećemo, a ja ostajem vaša kontakt osoba.
 guarantee: Plaćate po srpskim cenama. Cene nisu na sajtu. Posle prvog sastanka dobijate pisanu ponudu prilagođenu vašoj firmi.
 compare:
   heading: "Svoji zaposleni u korisničkoj podršci, ili mi?"

@@ -24,7 +24,7 @@ const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
       </ul>
     </nav>
     <div class="flex min-w-0 items-center gap-2 sm:gap-4">
-      <nav aria-label={ui.langLabel} class="hidden sm:block whitespace-nowrap text-[0.75rem] font-semibold tracking-[0.1em] text-fjord-100/55">
+      <nav aria-label={ui.langLabel} class="hidden sm:block whitespace-nowrap text-[0.75rem] font-semibold tracking-[0.1em] text-fjord-100/80">
         {langs.map((l, i) => (
           <>
             {i > 0 && <span aria-hidden="true" class="mx-1 text-white/20">/</span>}
@@ -36,8 +36,8 @@ const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
         <svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" /></svg>
         <svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" /></svg>
       </button></span>
-      <a href={bookHref} class="btn btn-primary min-w-0 text-center leading-tight sm:shrink-0 sm:whitespace-nowrap px-3 py-2 text-[0.78rem] sm:px-5 sm:py-2.5 sm:text-[0.85rem]" rel={company.calendarUrl ? 'noopener' : undefined}>{ui.book}</a>
-      <details class="relative xl:hidden">
+      <a href={bookHref} class="btn btn-primary max-sm:px-3! max-sm:py-2! max-sm:text-[0.78rem]! min-w-0 text-center leading-tight min-[22.5rem]:shrink-0 min-[22.5rem]:whitespace-nowrap" rel={company.calendarUrl ? 'noopener' : undefined}><span class="max-[26rem]:hidden">{ui.book}</span><span class="min-[26rem]:hidden">{ui.bookShort}</span></a>
+      <details data-menu class="relative xl:hidden">
         <summary class="flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-full border border-white/15 text-white transition-colors hover:bg-white/10 [&::-webkit-details-marker]:hidden" aria-label={ui.menu}>
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5h12M2 11h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </summary>
@@ -48,7 +48,7 @@ const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
           <li class="mt-1 border-t border-white/10 pt-1 sm:hidden">
             <button type="button" data-theme-toggle class="theme-toggle-row flex w-full cursor-pointer items-center justify-between rounded-xl px-4 py-3 text-left text-fjord-100 transition-colors hover:bg-white/[0.07]">{ui.theme} <span aria-hidden="true" class="font-mono text-xs text-muted">◐</span></button>
           </li>
-          <li class="border-t border-white/10 px-4 pt-3 pb-2 text-[0.78rem] font-semibold tracking-[0.1em] text-fjord-100/60 sm:hidden">
+          <li class="border-t border-white/10 px-4 pt-3 pb-2 text-[0.78rem] font-semibold tracking-[0.1em] text-fjord-100/80 sm:hidden">
             {langs.map((l, i) => (
               <>
                 {i > 0 && <span class="mx-1 text-white/20">/</span>}
@@ -61,3 +61,16 @@ const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
     </div>
   </div>
 </header>
+<script is:inline>
+  // The mobile menu is a <details>. Close it with Esc or a click outside it.
+  (() => {
+    const menu = document.querySelector('[data-menu]');
+    if (!menu) return;
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || !menu.open) return;
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    });
+    document.addEventListener('click', (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  })();
+</script>
