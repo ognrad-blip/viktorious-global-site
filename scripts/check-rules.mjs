@@ -1,6 +1,6 @@
 // Checks the source and the built site against the project's hard rules.
 // Run: npm run build && npm run check:rules
-import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, extname } from 'node:path';
 
 const banned = [
@@ -50,7 +50,13 @@ for (const f of files('.')) {
 }
 
 // Page weight: each HTML page plus the CSS/JS/fonts it references, under 1 MB.
-for (const dist of ['dist', join('ai', 'dist')]) try {
+// A missing build counts as a problem, so the check cannot pass without looking at the pages.
+for (const dist of ['dist', join('ai', 'dist')]) {
+  if (!existsSync(dist)) {
+    problems++;
+    console.log(`No ${dist} yet. Run npm run build and npm run build:ai first.`);
+    continue;
+  }
   for (const f of files(dist)) {
     if (!f.endsWith('.html')) continue;
     let total = statSync(f).size;
@@ -60,7 +66,7 @@ for (const dist of ['dist', join('ai', 'dist')]) try {
     if (total > 1024 * 1024) { problems++; console.log(`${f}: ${kb} KB, over 1 MB`); }
     else console.log(`ok  ${f}  ${kb} KB (+ fonts on demand)`);
   }
-} catch { console.log('No ' + dist + ' yet. Run npm run build and npm run build:ai first.'); }
+}
 
 if (problems) { console.log(`\n${problems} problem(s).`); process.exit(1); }
 console.log('\nAll hard-rule checks passed.');

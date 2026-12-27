@@ -1,0 +1,13 @@
+---
+// Loaded by 404.astro for unknown addresses under this language.
+import Base from '../../../../src/layouts/Base.astro';
+import NotFound from '../../../../src/components/NotFound.astro';
+import { langPaths, t, type Lang } from '../../../../src/i18n';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const nf = t(lang).notFound;
+---
+<Base title={nf.title} description={nf.desc} alternates={false}>
+  <NotFound lang={lang} />
+</Base>

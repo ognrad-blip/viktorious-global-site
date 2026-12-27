@@ -27,7 +27,7 @@ const sr = {
     ctaHeading: 'Šta vam oduzima najviše vremena?',
     ctaText: 'Napišite mi u nekoliko rečenica. Odgovaram u roku od jednog radnog dana i kažem vam otvoreno da li AI tu pomaže.',
   },
-  trades: { eyebrow: 'Sajtovi za majstore i servise', heading: 'Izaberite svoj zanat.', note: 'Firme u primerima su izmišljene. Svaki sajt se otvara u novoj kartici.' },
+  trades: { eyebrow: 'Sajtovi za majstore, servise i lokalne firme', heading: 'Izaberite svoju delatnost.', note: 'Firme u primerima su izmišljene. Svaki sajt se otvara u novoj kartici.' },
   productsHeading: 'Sistemi i asistenti.',
   form: {
     eyebrow: 'AI, sajtovi i automatizacija',
@@ -71,7 +71,7 @@ const en: AiUi = {
     ctaHeading: 'What takes up most of your time?',
     ctaText: 'Write me a few sentences. I reply within one working day and tell you plainly whether AI helps there.',
   },
-  trades: { eyebrow: 'Websites for trades and repair shops', heading: 'Pick your trade.', note: 'The businesses in the examples are made up. Each site opens in a new tab and is in Serbian.' },
+  trades: { eyebrow: 'Websites for tradespeople, repair shops and local businesses', heading: 'Pick your line of business.', note: 'The businesses in the examples are made up. Each site opens in a new tab and is in Serbian.' },
   productsHeading: 'Systems and assistants.',
   form: {
     eyebrow: 'AI, websites and automation',

@@ -33,12 +33,12 @@ choices:
   - { url: "https://majstor-demo.vercel.app/demo/ordinacija/", image: ../../assets/studio/ordinacija.jpg, en: "Small practice", no: "Liten praksis", sr: "Mala ordinacija" }
   - { url: "https://majstor-demo.vercel.app/demo/pogrebne-usluge/", image: ../../assets/studio/pogrebne-usluge.jpg, en: "Funeral services", no: "Begravelsesbyrå", sr: "Pogrebne usluge" }
 en:
-  title: "Websites for tradespeople and repair shops"
-  summary: "Fifteen trades, one site for each, every one with its own look: from car repair, plumbing and electrical work to painters, tilers and carpenters. Services, opening hours, Google reviews and, on a phone, a call button that is always within reach. The businesses in the examples are made up. The demo is in Serbian."
+  title: "Websites for tradespeople, repair shops and local businesses"
+  summary: "One site for each line of business, every one with its own look: from car repair, plumbing and electrical work to accounting, a veterinary clinic and holiday rentals. Services, opening hours, Google reviews and, on a phone, a call button that is always within reach. The businesses in the examples are made up. The demo is in Serbian."
 no:
-  title: "Nettsider for håndverkere og verksteder"
-  summary: "Femten fag, én nettside for hvert, hver med sitt eget utseende: fra bilverksted, rørlegger og elektriker til maler, flislegger og snekker. Tjenester, åpningstider, Google-anmeldelser og, på mobil, en ringeknapp som alltid er innen rekkevidde. Bedriftene i eksemplene er oppdiktet. Demoen er på serbisk."
+  title: "Nettsider for håndverkere, verksteder og lokale bedrifter"
+  summary: "Én nettside for hver bransje, hver med sitt eget utseende: fra bilverksted, rørlegger og elektriker til regnskap, veterinærklinikk og feriebolig. Tjenester, åpningstider, Google-anmeldelser og, på mobil, en ringeknapp som alltid er innen rekkevidde. Bedriftene i eksemplene er oppdiktet. Demoen er på serbisk."
 sr:
-  title: "Sajtovi za majstore i servise"
-  summary: "Petnaest delatnosti, za svaku poseban sajt sa svojim izgledom: od auto servisa, vodoinstalatera i električara do molera, keramičara i stolara. Usluge, radno vreme, Google recenzije i dugme „Pozovi“ koje je na telefonu uvek pod prstom. Biznisi u primerima su izmišljeni."
+  title: "Sajtovi za majstore, servise i lokalne firme"
+  summary: "Za svaku delatnost poseban sajt sa svojim izgledom: od auto servisa, vodoinstalatera i električara do knjigovodstva, veterinara i privatnog smeštaja. Usluge, radno vreme, Google recenzije i dugme „Pozovi“ koje je na telefonu uvek pod prstom. Biznisi u primerima su izmišljeni."
 ---

@@ -26,7 +26,7 @@ steps:
   - title: A written proposal
     text: What we will handle, who does it, opening hours and how you pay, made for your company. You commit to nothing until you say yes.
   - title: Set-up and start
-    text: We learn your products, your systems and your tone of voice before we answer a single customer. Then we start, and I stay your contact. You approve the reply templates and routines before we answer a single customer.
+    text: We learn your products, your systems and your tone of voice. You approve the reply templates and routines before we answer a single customer. Then we start, and I stay your contact.
 guarantee: You pay prices at Serbian cost levels. Prices are not on the website. After the first meeting you get a written proposal made for your company.
 compare:
   heading: "Your own customer service staff, or us?"

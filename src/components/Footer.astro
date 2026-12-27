@@ -40,8 +40,8 @@ const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
         <p class="eyebrow">{f.contact}</p>
         <ul class="mt-4 space-y-2 text-sm">
           <li set:html={rich(company.email)} />
-          <li><a class="num transition-colors hover:text-white" href={tel(company.phoneNo)}>{company.phoneNo}</a> <span class="text-fjord-100/55">{f.norway}</span></li>
-          <li><a class="num transition-colors hover:text-white" href={tel(company.phoneRs)}>{company.phoneRs}</a> <span class="text-fjord-100/55">{f.serbia}</span></li>
+          <li><a class="num transition-colors hover:text-white" href={tel(company.phoneNo)}>{company.phoneNo}</a> <span class="text-fjord-100/70">{f.norway}</span></li>
+          <li><a class="num transition-colors hover:text-white" href={tel(company.phoneRs)}>{company.phoneRs}</a> <span class="text-fjord-100/70">{f.serbia}</span></li>
           <li><a class="transition-colors hover:text-white" href={company.linkedinUrl} rel="noopener">LinkedIn ↗</a></li>
         </ul>
       </div>
@@ -49,12 +49,12 @@ const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
         <p class="eyebrow">{f.company}</p>
         <dl class="mt-4 space-y-1.5 text-sm">
           {rows.map(([k, v]) => (
-            <div class="flex gap-3"><dt class="w-24 shrink-0 text-fjord-100/55">{k}</dt><dd set:html={rich(v)} /></div>
+            <div class="flex gap-3"><dt class="w-24 shrink-0 text-fjord-100/70">{k}</dt><dd set:html={rich(v)} /></div>
           ))}
         </dl>
       </div>
     </div>
-    <div class="mt-16 md:mt-20 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-fjord-100/55 sm:flex-row sm:justify-between">
+    <div class="mt-16 md:mt-20 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-fjord-100/70 sm:flex-row sm:justify-between">
       <p>{company.registry}.</p>
       <p>© {year} Viktorious Global · {f.noCookies}</p>
     </div>
