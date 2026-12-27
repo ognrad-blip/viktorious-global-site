@@ -1,0 +1,67 @@
+---
+// Page shell for the US site. English only, so there is no language switcher.
+import '../styles/us.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props { title: string; description: string }
+const { title, description } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const fullTitle = `${title} | Viktorious Sales`;
+---
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content={canonical} />
+    <meta name="theme-color" content="#0B0B0B" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="robots" content="noindex" />
+    <script is:inline>
+      // Before first paint, so the chosen theme shows without a flash. Dark is the default.
+      (() => {
+        const d = document.documentElement;
+        d.classList.add('js');
+        let th = 'dark';
+        try { if (localStorage.getItem('theme') === 'light') th = 'light'; } catch {}
+        d.dataset.theme = th;
+      })();
+    </script>
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-fjord focus:px-3 focus:py-2 focus:text-paper">Skip to content</a>
+    <Header />
+    <main id="main" class="flex-1"><slot /></main>
+    <Footer />
+    <script>
+      const root = document.documentElement;
+      const meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+      const paint = () => { if (meta) meta.content = root.dataset.theme === 'light' ? '#E3D2BD' : '#0B0B0B'; };
+      paint();
+      document.querySelectorAll('[data-theme-toggle]').forEach((b) => b.addEventListener('click', () => {
+        const next = root.dataset.theme === 'light' ? 'dark' : 'light';
+        root.classList.add('theme-fade');
+        root.dataset.theme = next;
+        setTimeout(() => root.classList.remove('theme-fade'), 450);
+        try { localStorage.setItem('theme', next); } catch {}
+        paint();
+      }));
+
+      // Reveal on scroll, only where a template asks for it.
+      const els = document.querySelectorAll('[data-reveal],[data-stagger]');
+      const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      }), { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+      els.forEach((e) => io.observe(e));
+    </script>
+  </body>
+</html>

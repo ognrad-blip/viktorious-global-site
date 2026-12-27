@@ -1,0 +1,44 @@
+---
+import { getEntry } from 'astro:content';
+import Us from '../layouts/Us.astro';
+import Head from '../components/Head.astro';
+import TallyForm from '../../../src/components/TallyForm.astro';
+import { company, forms } from '../../../src/data/site';
+import { rich } from '../../../src/lib/text';
+const d = (await getEntry('pages', 'contact'))!.data;
+const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
+// Same list as the US site section in docs/forms.md.
+const fields = [
+  'Name, company, role',
+  'Email and phone',
+  'What you sell and who your customers are',
+  'Where you want us to hand over: booked meetings, sell together, full sales cycle or not sure',
+  'The CRM you use, if any',
+  'When you would like to start',
+];
+---
+<Us title={d.title} description={d.description}>
+  <Head heading={d.heading} lead={d.lead} />
+  <div class="wrap grid gap-14 lg:grid-cols-12">
+    <section class="lg:col-span-7" aria-labelledby="form">
+      <h2 id="form" class="text-2xl font-medium tracking-tight text-fjord">Book a first meeting</h2>
+      <div class="mt-6"><TallyForm formId={forms.us} title="Sales inquiry" fields={fields} /></div>
+      <p class="body mt-5 text-sm">How I handle what you send: <a class="underline underline-offset-4" href="/privacy/">privacy notice</a>.</p>
+    </section>
+    <section class="lg:col-span-4 lg:col-start-9" aria-labelledby="direct">
+      <h2 id="direct" class="text-2xl font-medium tracking-tight text-fjord">Or reach me directly</h2>
+      <dl class="mt-6 border-t border-line">
+        <div class="row"><dt>Calendar</dt><dd>{company.calendarUrl ? <a class="link-arrow" href={company.calendarUrl} rel="noopener">Pick a time</a> : <mark class="ph">[calendar link]</mark>}</dd></div>
+        <div class="row"><dt>Email</dt><dd set:html={rich(company.email)} /></div>
+        <div class="row"><dt>Phone, Serbia</dt><dd><a class="hover:text-accent-ink" href={tel(company.phoneRs)}>{company.phoneRs}</a></dd></div>
+        <div class="row"><dt>Phone, Norway</dt><dd><a class="hover:text-accent-ink" href={tel(company.phoneNo)}>{company.phoneNo}</a></dd></div>
+        <div class="row"><dt>LinkedIn</dt><dd><a class="hover:text-accent-ink" href={company.linkedinUrl} rel="noopener">Ognjen Radaković</a></dd></div>
+      </dl>
+    </section>
+  </div>
+</Us>
+<style>
+  .row { display: grid; grid-template-columns: 8rem 1fr; gap: 1rem; border-bottom: 1px solid var(--color-line); padding-block: .95rem; }
+  dt { color: var(--color-muted); }
+  dd { color: var(--color-fjord); overflow-wrap: anywhere; }
+</style>

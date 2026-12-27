@@ -1,0 +1,84 @@
+---
+// US business hours laid over a day in Belgrade. Rendered with the usual
+// offsets; the script corrects them for daylight saving and adds the time now.
+import { rich } from '../../../src/lib/text';
+interface Props { heading: string; text: string; note: string }
+const { heading, text, note } = Astro.props;
+const START = 8, SPAN = 19; // 8 a.m. to 3 a.m. in Belgrade
+const zones = [
+  { tz: 'Europe/Belgrade', name: 'Belgrade', off: 0 },
+  { tz: 'America/New_York', name: 'New York', off: 6 },
+  { tz: 'America/Chicago', name: 'Chicago', off: 7 },
+  { tz: 'America/Denver', name: 'Denver', off: 8 },
+  { tz: 'America/Los_Angeles', name: 'Los Angeles', off: 9 },
+];
+const pct = (h: number) => `${((h / SPAN) * 100).toFixed(3)}%`;
+const ticks = [9, 13, 17, 21, 25].map((h) => ({ h, label: `${((h + 11) % 12) + 1} ${h % 24 < 12 ? 'am' : 'pm'}` }));
+---
+<section class="wrap sec grid gap-12 lg:grid-cols-12 lg:items-center" aria-labelledby="hours">
+  <div class="lg:col-span-5" data-reveal>
+    <h2 id="hours" class="h-section">{heading}</h2>
+    <p class="body mt-6 max-w-md text-lg">{text}</p>
+    <p class="mt-5 text-sm" set:html={rich(note)} />
+  </div>
+  <figure class="lg:col-span-7" data-hours data-start={START} data-span={SPAN}>
+    <div class="chart">
+      {zones.map((z) => (
+        <div class:list={['row', { home: z.off === 0 }]} data-tz={z.tz}>
+          <span class="city">{z.name} <time data-now></time></span>
+          <span class="rail"><i style={`left:${pct(9 + z.off - START)};width:${pct(8)}`}></i></span>
+        </div>
+      ))}
+      <div class="row axis"><span class="city">Belgrade time</span><span class="rail">{ticks.map((t) => <b style={`left:${pct(t.h - START)}`}>{t.label}</b>)}</span></div>
+    </div>
+    <figcaption>Bars show 9 to 5 in each city, placed on a day in Belgrade.</figcaption>
+  </figure>
+</section>
+
+<style>
+  .chart { display: grid; gap: .9rem; }
+  .row { display: grid; gap: .4rem; }
+  .city { display: flex; justify-content: space-between; font-size: .95rem; font-weight: 500; color: var(--color-fjord); }
+  time { font-weight: 400; color: var(--color-muted); font-variant-numeric: tabular-nums; }
+  .rail { position: relative; display: block; height: 1.5rem; border-radius: .45rem; background: var(--color-elev); }
+  .rail i { position: absolute; top: 0; bottom: 0; border-radius: .45rem; background: var(--color-accent); transform-origin: left; }
+  .home .rail i { background: var(--color-muted); }
+  .axis .city { font-weight: 400; color: var(--color-muted); font-size: .8rem; }
+  .axis .rail { background: none; height: 1.2rem; }
+  .axis b { position: absolute; font-size: .8rem; font-weight: 400; white-space: nowrap; color: var(--color-muted); transform: translateX(-50%); }
+  figcaption { margin-top: 1rem; font-size: .85rem; color: var(--color-muted); }
+  @media (min-width: 640px) {
+    .row { grid-template-columns: 11.5rem 1fr; align-items: center; gap: 1.25rem; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    :global(html.js) .rail i { transform: scaleX(0); transition: transform 1s var(--ease-out-soft); }
+    :global(html.js) .in .rail i { transform: none; }
+    .row:nth-child(2) i { transition-delay: .1s !important; }
+    .row:nth-child(3) i { transition-delay: .2s !important; }
+    .row:nth-child(4) i { transition-delay: .3s !important; }
+    .row:nth-child(5) i { transition-delay: .4s !important; }
+  }
+</style>
+
+<script>
+  const wall = (tz: string, d: Date) => {
+    const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric' }).formatToParts(d).map((x) => [x.type, +x.value]));
+    return Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute);
+  };
+  document.querySelectorAll<HTMLElement>('[data-hours]').forEach((fig) => {
+    const start = +fig.dataset.start!, span = +fig.dataset.span!;
+    const rows = fig.querySelectorAll<HTMLElement>('[data-tz]');
+    const tick = () => {
+      const d = new Date(), home = wall('Europe/Belgrade', d);
+      rows.forEach((r) => {
+        const tz = r.dataset.tz!;
+        const off = (home - wall(tz, d)) / 36e5;
+        r.querySelector<HTMLElement>('i')!.style.left = `${((9 + off - start) / span) * 100}%`;
+        r.querySelector('[data-now]')!.textContent = new Intl.DateTimeFormat('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit' }).format(d);
+      });
+    };
+    tick();
+    setInterval(tick, 15000);
+    new IntersectionObserver(([e], io) => { if (e.isIntersecting) { fig.classList.add('in'); io.disconnect(); } }, { threshold: 0.3 }).observe(fig);
+  });
+</script>

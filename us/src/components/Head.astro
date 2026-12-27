@@ -1,0 +1,10 @@
+---
+// Page head for the inner pages.
+interface Props { heading: string; lead?: string; status?: string }
+const { heading, lead, status } = Astro.props;
+---
+<section class="wrap hero-in pt-16 pb-14 md:pt-28 md:pb-20">
+  <h1 class="display max-w-4xl text-[2.6rem] text-fjord sm:text-6xl lg:text-[4.25rem]">{heading}</h1>
+  {lead && <p class="lead mt-7 max-w-2xl">{lead}</p>}
+  {status && <p class="status-pill">{status}</p>}
+</section>
