@@ -12,7 +12,7 @@ The mark is the letter V: two navy arms that meet in one copper point. It is als
 | `vg-app-icon-square.svg`, `vg-app-icon-1024.png` | App store master (iOS rounds the corners itself) |
 | `vg-app-icon-light.svg` | Light app icon variant |
 
-Text in the logos is outlined from Manrope (600 / 400), so no font is needed.
+Text in the logos is outlined from Manrope 600, so no font is needed.
 
 ## Colors
 
@@ -26,5 +26,5 @@ Text in the logos is outlined from Manrope (600 / 400), so no font is needed.
 ## Email signature
 
 `docs/email-signature.html` is the email-safe signature (tables, inline styles). It loads the icon from
-`https://viktoriousglobal.com/email/vg-icon.png` (file: `public/email/vg-icon.png`), so it works once the domain is live.
+`https://viktoriousgroup.com/email/vg-icon.png` (file: `public/email/vg-icon.png`), so it works once the domain is live.
 Replace the `[placeholders]`, open the file in a browser, copy the signature and paste it into Gmail > Settings > Signature.

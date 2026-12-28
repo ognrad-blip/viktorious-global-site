@@ -9,6 +9,7 @@ const banned = [
   [/zakazano/i, 'banned company name'],
   [/deltaplast/i, 'client must not be named'],
   [/\bnordi(c|cs|ja|sk)\b/i, 'say Scandinavia/Scandinavian, never Nordic'],
+  [/viktorious[-_. ]*global/i, 'the company is Viktorious Group'],
   [/victorious/i, 'brand is spelled Viktorious, with a K'],
   [/\bpallets?\b|wood(en)? packaging/i, 'never offer pallets or wood packaging'],
   [/\badvis[eo]r/i, 'in M&A I am intermediary and coordinator, never adviser'],

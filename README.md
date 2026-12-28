@@ -1,4 +1,4 @@
-# viktoriousglobal.com
+# viktoriousgroup.com
 
 Website for Viktorious Group. Astro (static) + TypeScript + Tailwind, hosted on Vercel.
 

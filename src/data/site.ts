@@ -12,18 +12,18 @@ export const company = {
   maticniBroj: '[matični broj]',
   pib: '[PIB]',
   vat: '[VAT (PDV) number, if registered]',
-  email: '[email]@viktoriousglobal.com',
+  email: '[email]@viktoriousgroup.com',
   phoneNo: '+47 458 94 807',
   phoneRs: '+381 65 244 8410',
   calendarUrl: '', // e.g. a Google Calendar or Cal.com booking link
   linkedinUrl: 'https://www.linkedin.com/in/ognjen-radakovic-53067319b/', // Ognjen's LinkedIn profile
-  domain: 'viktoriousglobal.com',
+  domain: 'viktoriousgroup.com',
 };
 
 // Where the sites live now. Both become the real domains
-// (viktoriousglobal.com and ai.viktoriousglobal.com) once those are connected.
+// (viktoriousgroup.com and ai.viktoriousgroup.com) once those are connected.
 export const siteUrls = {
-  global: 'https://viktorious-global-site.vercel.app',
+  global: 'https://viktorious-group.vercel.app',
   ai: 'https://viktorious-ai.vercel.app', // also in the redirects in vercel.json and in links in src/content/pages
   us: 'https://viktorious-sales.vercel.app', // sales outsourcing for the US market; no domain chosen yet
 };

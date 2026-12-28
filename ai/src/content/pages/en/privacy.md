@@ -8,7 +8,7 @@ status: Draft, for lawyer review. Not yet legally checked.
 
 ## Who is responsible
 
-The controller is [Legal name of the company], [Seat address, postcode, city], Serbia, matični broj [matični broj], PIB [PIB]. Contact: [email]@viktoriousglobal.com.
+The controller is [Legal name of the company], [Seat address, postcode, city], Serbia, matični broj [matični broj], PIB [PIB]. Contact: [email]@viktoriousgroup.com.
 
 This notice is written to meet both the EU General Data Protection Regulation ([GDPR, Regulation (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)), which applies in Norway through the EEA Agreement, and Serbia's *Zakon o zaštiti podataka o ličnosti* (Law on Personal Data Protection, *Službeni glasnik RS* 87/2018).
 
@@ -55,7 +55,7 @@ The demos open at their own addresses, outside this website. Please do not enter
 
 ## Your rights
 
-You can ask for access to your data, correction, deletion, restriction of processing, a copy in a portable format, and you can object to processing based on legitimate interest. Write to [email]@viktoriousglobal.com. I answer within one month.
+You can ask for access to your data, correction, deletion, restriction of processing, a copy in a portable format, and you can object to processing based on legitimate interest. Write to [email]@viktoriousgroup.com. I answer within one month.
 
 ## Complaints
 
