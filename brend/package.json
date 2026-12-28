@@ -1,0 +1,6 @@
+{
+  "name": "viktorious-brend",
+  "description": "Vercel installs the functions in api/ from here. The site itself uses ../package.json.",
+  "private": true,
+  "type": "module"
+}
