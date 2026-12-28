@@ -1,10 +1,10 @@
 ---
 order: 2
-url: https://majstor-demo.vercel.app/
+url: https://majstor-demo.vercel.app/izlog/
 status: live
 tags: ["Web", "Trades"]
 draft: false
-# With choices, the card opens a picker instead of going straight to the url.
+# The card opens the showcase above. The choices are the photo list on the Studio page.
 choices:
   - { url: "https://majstor-demo.vercel.app/demo/automehanicar/", image: ../../assets/studio/automehanicar.jpg, en: "Car repair shop", no: "Bilverksted", sr: "Auto servis" }
   - { url: "https://majstor-demo.vercel.app/demo/vodoinstalater/", image: ../../assets/studio/vodoinstalater.jpg, en: "Plumber", no: "Rørlegger", sr: "Vodoinstalater" }
