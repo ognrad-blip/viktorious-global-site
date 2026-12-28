@@ -1,8 +1,8 @@
 ---
 title: Company details
-description: Legal and registration details for Viktorious Global, based in Serbia.
+description: Legal and registration details for Viktorious Group, based in Serbia.
 heading: Company details
-lead: Viktorious Global is a Serbian company for B2B sales, customer service, consulting and trade intermediation.
+lead: Viktorious Group is a Serbian company for B2B sales, customer service, consulting and trade intermediation.
 status: Registration details are placeholders until the company is registered with APR.
 ---
 

@@ -1,7 +1,7 @@
 {
   "name": "viktorious-global-site",
   "version": "1.0.0",
-  "description": "Website for Viktorious Global (viktoriousglobal.com)",
+  "description": "Website for Viktorious Group (viktoriousglobal.com)",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

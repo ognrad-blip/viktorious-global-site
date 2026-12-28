@@ -1,6 +1,6 @@
 # viktoriousglobal.com
 
-Website for Viktorious Global. Astro (static) + TypeScript + Tailwind, hosted on Vercel.
+Website for Viktorious Group. Astro (static) + TypeScript + Tailwind, hosted on Vercel.
 
 ## Edit text
 
@@ -48,7 +48,7 @@ on that site's home page. Page text is in `ai/src/content/pages/<lang>/studio.md
 
 ## Three sites in this repo
 
-- **Viktorious Global** (repo root, `src/`): sales, customer service and trade. `npm run dev`, `npm run build`.
+- **Viktorious Group** (repo root, `src/`): sales, customer service and trade. `npm run dev`, `npm run build`.
 - **Viktorious AI** (`ai/`): AI solutions and Viktorious Studio, in Serbian (default) and English. `npm run dev:ai`, `npm run build:ai`, `npm run check:ai`. Its Vercel project uses `ai` as root directory.
 - **Viktorious Sales** (`us/`): sales outsourcing for the US market, in American English only, without a language prefix in the address. `npm run dev:us`, `npm run build:us`, `npm run check:us`. Its Vercel project uses `us` as root directory. "Viktorious Sales" is a working name and no domain is chosen yet.
 

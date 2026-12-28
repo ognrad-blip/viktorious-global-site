@@ -1,4 +1,4 @@
-# Viktorious Global brand files
+# Viktorious Group brand files
 
 The mark is the letter V: two navy arms that meet in one copper point. It is also the app icon.
 

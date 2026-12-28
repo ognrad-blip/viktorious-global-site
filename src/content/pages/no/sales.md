@@ -32,7 +32,7 @@ steps:
 guarantee: "Betalingen avtaler vi individuelt, ut fra arbeidet og hvordan vi jobber sammen. Der det passer, kan en del være provisjon eller et fast beløp per avtale eller ny kunde. Prisene står ikke på nettsiden. Etter det første møtet får dere et skriftlig tilbud tilpasset bedriften deres."
 compare:
   heading: "Egen selger i Norge, eller oss?"
-  columns: ["Egen ansatt", "Viktorious Global"]
+  columns: ["Egen ansatt", "Viktorious Group"]
   rows:
     - label: "Kostnad"
       hire: "Norsk lønn for én person."

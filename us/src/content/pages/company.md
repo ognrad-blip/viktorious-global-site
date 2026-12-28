@@ -1,8 +1,8 @@
 ---
 title: Company details
-description: Legal and registration details for Viktorious Global, the Serbian company behind Viktorious Sales.
+description: Legal and registration details for Viktorious Group, the Serbian company behind Viktorious Sales.
 heading: Company details
-lead: Viktorious Sales is not a separate company. It is part of Viktorious Global, a company in Serbia, and that is who you sign with.
+lead: Viktorious Sales is not a separate company. It is part of Viktorious Group, a company in Serbia, and that is who you sign with.
 status: Registration details are placeholders until the company is registered with APR.
 ---
 
@@ -15,5 +15,5 @@ Serbian law requires a company website to show its legal name, seat address, reg
 
 ## The rest of Viktorious
 
-- [Viktorious Global](https://viktorious-global-site.vercel.app/en/): B2B sales and customer service in Norwegian, and trade between Serbia and Scandinavia.
+- [Viktorious Group](https://viktorious-global-site.vercel.app/en/): B2B sales and customer service in Norwegian, and trade between Serbia and Scandinavia.
 - [Viktorious AI](https://viktorious-ai.vercel.app/en/): websites, AI assistants and automation.

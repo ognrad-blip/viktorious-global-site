@@ -1,8 +1,8 @@
 ---
 title: Teamet og slik jobber vi
-description: Menneskene bak Viktorious Global og reglene vi jobber etter. Én kontaktperson, fabrikker besøkt på stedet, ærlige beskjeder og streng konfidensialitet.
+description: Menneskene bak Viktorious Group og reglene vi jobber etter. Én kontaktperson, fabrikker besøkt på stedet, ærlige beskjeder og streng konfidensialitet.
 heading: Et lite team, én kontaktperson.
-lead: Bak Viktorious Global står et lite team av folk jeg stoler på. Hver av oss gjør det vi kan best, og dere har alltid én person å forholde dere til. Dere kan gjerne møte oss, hver for seg eller samlet, før dere bestemmer dere.
+lead: Bak Viktorious Group står et lite team av folk jeg stoler på. Hver av oss gjør det vi kan best, og dere har alltid én person å forholde dere til. Dere kan gjerne møte oss, hver for seg eller samlet, før dere bestemmer dere.
 members:
   - name: Ognjen Radaković
     initials: OR

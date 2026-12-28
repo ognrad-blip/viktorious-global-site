@@ -1,6 +1,6 @@
 ---
 title: Personvernerklæring
-description: Slik behandler Viktorious Global personopplysninger som sendes via denne nettsiden, etter GDPR og Serbias lov om vern av personopplysninger.
+description: Slik behandler Viktorious Group personopplysninger som sendes via denne nettsiden, etter GDPR og Serbias lov om vern av personopplysninger.
 heading: Personvernerklæring
 lead: Denne erklæringen forklarer hvilke personopplysninger jeg samler inn via denne nettsiden, hvorfor, og hvilke rettigheter du har.
 status: Utkast til juridisk gjennomgang. Ikke kontrollert av advokat ennå.

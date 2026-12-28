@@ -30,7 +30,7 @@ steps:
 guarantee: Dere betaler priser på serbisk nivå. Prisene står ikke på nettsiden. Etter det første møtet får dere et skriftlig tilbud tilpasset bedriften deres.
 compare:
   heading: "Egne ansatte i kundeservice, eller oss?"
-  columns: ["Egne ansatte", "Viktorious Global"]
+  columns: ["Egne ansatte", "Viktorious Group"]
   rows:
     - label: "Kostnad"
       hire: "Norsk lønn for hver person."

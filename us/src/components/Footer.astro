@@ -17,7 +17,7 @@ const rows: [string, string][] = [
   <div class="wrap grid gap-12 pt-16 pb-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_.7fr_1fr_1.6fr]">
     <div>
       <Logo />
-      <p class="body mt-5 max-w-xs">Outsourced B2B sales for US companies, run from Serbia. Part of <a class="underline underline-offset-4 hover:text-fjord" href={`${siteUrls.global}/en/`}>Viktorious Global</a>.</p>
+      <p class="body mt-5 max-w-xs">Outsourced B2B sales for US companies, run from Serbia. Part of <a class="underline underline-offset-4 hover:text-fjord" href={`${siteUrls.global}/en/`}>Viktorious Group</a>.</p>
     </div>
     <ul class="space-y-2.5">
       {[...nav, { href: '/company/', label: 'Company' }, { href: '/privacy/', label: 'Privacy' }].map((n) => <li><a class="text-muted transition-colors hover:text-fjord" href={n.href}>{n.label}</a></li>)}
@@ -34,6 +34,6 @@ const rows: [string, string][] = [
   </div>
   <div class="wrap flex flex-col gap-2 border-t border-line py-6 text-xs text-muted sm:flex-row sm:justify-between">
     <p>{c.registry}.</p>
-    <p>© {new Date().getFullYear()} Viktorious Global. No tracking cookies.</p>
+    <p>© {new Date().getFullYear()} Viktorious Group. No tracking cookies.</p>
   </div>
 </footer>

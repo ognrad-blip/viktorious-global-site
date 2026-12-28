@@ -32,7 +32,7 @@ steps:
 guarantee: "We agree payment individually, based on the work and how we work together. Where it fits, part of it can be a commission or a fixed amount per deal or new customer. Prices are not on the website. After the first meeting you get a written proposal made for your company."
 compare:
   heading: "Your own seller in Norway, or us?"
-  columns: ["Your own hire", "Viktorious Global"]
+  columns: ["Your own hire", "Viktorious Group"]
   rows:
     - label: "Cost"
       hire: "A Norwegian salary for one person."

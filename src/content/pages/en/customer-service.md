@@ -30,7 +30,7 @@ steps:
 guarantee: You pay prices at Serbian cost levels. Prices are not on the website. After the first meeting you get a written proposal made for your company.
 compare:
   heading: "Your own customer service staff, or us?"
-  columns: ["Your own staff", "Viktorious Global"]
+  columns: ["Your own staff", "Viktorious Group"]
   rows:
     - label: "Cost"
       hire: "A Norwegian salary for each person."

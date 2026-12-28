@@ -1,6 +1,6 @@
 ---
 title: Privacy notice
-description: How Viktorious Global handles personal data sent through the Viktorious AI website, under the GDPR and Serbia's Law on Personal Data Protection.
+description: How Viktorious Group handles personal data sent through the Viktorious AI website, under the GDPR and Serbia's Law on Personal Data Protection.
 heading: Privacy notice
 lead: This notice explains what personal data I collect through this website, why, and what rights you have.
 status: Draft, for lawyer review. Not yet legally checked.

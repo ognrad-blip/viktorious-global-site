@@ -5,7 +5,7 @@ import { t, type Lang } from '../i18n';
 // on the site until replaced with the real value.
 
 export const company = {
-  brand: 'Viktorious Global',
+  brand: 'Viktorious Group',
   legalName: '[Legal name of the company]',
   legalForm: '[legal form, e.g. d.o.o. or preduzetnik]',
   seatAddress: '[Seat address, postcode, city]', // the country is added per language

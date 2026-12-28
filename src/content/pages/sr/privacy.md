@@ -1,6 +1,6 @@
 ---
 title: Obaveštenje o privatnosti
-description: Kako Viktorious Global obrađuje podatke o ličnosti poslate preko ovog sajta, u skladu sa GDPR-om i Zakonom o zaštiti podataka o ličnosti.
+description: Kako Viktorious Group obrađuje podatke o ličnosti poslate preko ovog sajta, u skladu sa GDPR-om i Zakonom o zaštiti podataka o ličnosti.
 heading: Obaveštenje o privatnosti
 lead: Ovo obaveštenje objašnjava koje podatke o ličnosti prikupljam preko ovog sajta, zašto, i koja prava imate.
 status: Nacrt, za pregled advokata. Još nije pravno provereno.

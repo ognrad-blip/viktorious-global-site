@@ -1,8 +1,8 @@
 ---
 title: Podaci o firmi
-description: Pravni i registracioni podaci firme Viktorious Global iz Srbije.
+description: Pravni i registracioni podaci firme Viktorious Group iz Srbije.
 heading: Podaci o firmi
-lead: Viktorious AI nije posebna firma. To je deo firme Viktorious Global iz Srbije, pa su podaci isti.
+lead: Viktorious AI nije posebna firma. To je deo firme Viktorious Group iz Srbije, pa su podaci isti.
 status: Registracioni podaci su privremeni dok se firma ne registruje u APR-u.
 ---
 
@@ -19,6 +19,6 @@ Zakon u Srbiji propisuje da veb-sajt privrednog društva mora da sadrži poslovn
 
 Sajtovi i aplikacije, AI asistenti i agenti, automatizacija poslovanja, podaci i rešenja po meri. Razvoj radi Srđanov tim.
 
-### Viktorious Global
+### Viktorious Group
 
 B2B prodaja i korisnička podrška na norveškom jeziku i trgovina između Srbije i Skandinavije.
