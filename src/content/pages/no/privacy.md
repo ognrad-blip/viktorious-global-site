@@ -8,7 +8,7 @@ status: Utkast til juridisk gjennomgang. Ikke kontrollert av advokat ennå.
 
 ## Hvem som er ansvarlig
 
-Behandlingsansvarlig er [Selskapets juridiske navn], [Forretningsadresse, postnummer, by], Serbia, matični broj [matični broj], PIB [PIB]. Kontakt: [email]@viktoriousglobal.com.
+Behandlingsansvarlig er [Selskapets juridiske navn], [Forretningsadresse, postnummer, by], Serbia, matični broj [matični broj], PIB [PIB]. Kontakt: [email]@viktoriousgroup.com.
 
 Erklæringen er skrevet for å oppfylle både EUs personvernforordning ([GDPR, forordning (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)), som gjelder i Norge gjennom EØS-avtalen og personopplysningsloven, og Serbias *Zakon o zaštiti podataka o ličnosti* (lov om vern av personopplysninger, *Službeni glasnik RS* 87/2018).
 
@@ -56,7 +56,7 @@ Denne erklæringen gjelder opplysningene du sender meg via dette nettstedet. Nå
 
 ## Dine rettigheter
 
-Du kan be om innsyn i opplysningene dine, retting, sletting, begrensning av behandlingen og en kopi i et maskinlesbart format, og du kan protestere mot behandling som bygger på berettiget interesse. Skriv til [email]@viktoriousglobal.com. Jeg svarer innen én måned.
+Du kan be om innsyn i opplysningene dine, retting, sletting, begrensning av behandlingen og en kopi i et maskinlesbart format, og du kan protestere mot behandling som bygger på berettiget interesse. Skriv til [email]@viktoriousgroup.com. Jeg svarer innen én måned.
 
 ## Klage
 

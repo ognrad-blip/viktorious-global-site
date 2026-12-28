@@ -7,7 +7,7 @@ import { rehypePlaceholders } from '../src/lib/rehype-placeholders.mjs';
 process.env.PUBLIC_SITE = 'ai';
 
 export default defineConfig({
-  site: 'https://ai.viktoriousglobal.com',
+  site: 'https://ai.viktoriousgroup.com',
   publicDir: '../public',
   trailingSlash: 'always',
   build: { format: 'directory' },

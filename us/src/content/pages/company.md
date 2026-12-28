@@ -15,5 +15,5 @@ Serbian law requires a company website to show its legal name, seat address, reg
 
 ## The rest of Viktorious
 
-- [Viktorious Group](https://viktorious-global-site.vercel.app/en/): B2B sales and customer service in Norwegian, and trade between Serbia and Scandinavia.
+- [Viktorious Group](https://viktorious-group.vercel.app/en/): B2B sales and customer service in Norwegian, and trade between Serbia and Scandinavia.
 - [Viktorious AI](https://viktorious-ai.vercel.app/en/): websites, AI assistants and automation.

@@ -51,11 +51,11 @@ extras:
   items:
     - title: Customer service in English
       text: Phone, email, chat and social media, run day to day by Milica Miljus.
-      href: https://viktorious-global-site.vercel.app/en/customer-service/
+      href: https://viktorious-group.vercel.app/en/customer-service/
       label: See customer service
     - title: Sales in Norway
       text: The same work, in Norwegian, led by a native speaker.
-      href: https://viktorious-global-site.vercel.app/en/sales/
+      href: https://viktorious-group.vercel.app/en/sales/
       label: See sales in Norway
     - title: AI tools for sales
       text: Tools that find companies, prepare the first contact and keep your CRM up to date.

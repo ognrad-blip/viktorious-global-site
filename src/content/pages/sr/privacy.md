@@ -8,7 +8,7 @@ status: Nacrt, za pregled advokata. Još nije pravno provereno.
 
 ## Ko je odgovoran
 
-Rukovalac je [Poslovno ime firme], [Adresa sedišta, poštanski broj, mesto], Srbija, matični broj [matični broj], PIB [PIB]. Kontakt: [email]@viktoriousglobal.com.
+Rukovalac je [Poslovno ime firme], [Adresa sedišta, poštanski broj, mesto], Srbija, matični broj [matični broj], PIB [PIB]. Kontakt: [email]@viktoriousgroup.com.
 
 Ovo obaveštenje je sačinjeno tako da ispuni zahteve i Opšte uredbe EU o zaštiti podataka ([GDPR, Uredba (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)), koja se u Norveškoj primenjuje na osnovu Sporazuma o Evropskom ekonomskom prostoru, i *Zakona o zaštiti podataka o ličnosti* (*Službeni glasnik RS*, br. 87/2018).
 
@@ -56,7 +56,7 @@ Ovo obaveštenje se odnosi na podatke koje mi šaljete preko ovog sajta. Kada za
 
 ## Vaša prava
 
-Možete da zatražite pristup svojim podacima, ispravku, brisanje, ograničenje obrade i kopiju u prenosivom obliku, i možete da uložite prigovor na obradu zasnovanu na legitimnom interesu. Pišite na [email]@viktoriousglobal.com. Odgovaram u roku od mesec dana.
+Možete da zatražite pristup svojim podacima, ispravku, brisanje, ograničenje obrade i kopiju u prenosivom obliku, i možete da uložite prigovor na obradu zasnovanu na legitimnom interesu. Pišite na [email]@viktoriousgroup.com. Odgovaram u roku od mesec dana.
 
 ## Pritužbe
 
