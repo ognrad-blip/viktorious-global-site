@@ -1,6 +1,6 @@
 ---
 // Every service area and what each service does. Text: ai/src/content/pages/<lang>/services.md.
-// Links that start with "global:" go to Viktorious Group.
+// Links that start with "global:" go to Viktorious Group, "studio:" to Viktorious Studio.
 import { getEntry } from 'astro:content';
 import Base from '../../../../src/layouts/Base.astro';
 import CtaBand from '../../../../src/components/CtaBand.astro';
@@ -59,7 +59,7 @@ const jumps = [
           <h2 id={`${s.id}-h`} class="h-section mt-5">{s.title}</h2>
           <p class="mt-6 leading-relaxed text-muted" set:html={rich(s.lead)} />
           {s.note && <p class="mt-8 border-l-2 border-accent pl-5 text-[0.95rem] leading-relaxed text-ink" set:html={rich(s.note)} />}
-          {s.link && <a href={s.link.href.replace(/^global:/, siteUrls.global)} class="link-arrow mt-8 inline-flex items-center gap-2 text-sm font-medium text-accent-ink">{s.link.label} <span class="arr" aria-hidden="true">→</span></a>}
+          {s.link && <a href={s.link.href.replace(/^(global|studio):/, (_, s: 'global' | 'studio') => siteUrls[s])} class="link-arrow mt-8 inline-flex items-center gap-2 text-sm font-medium text-accent-ink">{s.link.label} <span class="arr" aria-hidden="true">→</span></a>}
         </div>
         <div class="md:col-span-7">
           <p class="eyebrow">{ui.howEyebrow}</p>

@@ -16,7 +16,7 @@ This notice is written to meet both the EU General Data Protection Regulation ([
 
 ## What the form collects
 
-**Viktorious AI enquiry:** name, company, role, email, phone, what the company does and how many people it has, what you want to solve, the software you use, a demo you liked and when you would like to start.
+**Viktorious AI enquiry:** name, company, role, email, phone, what the company does and how many people it has, what you want to solve, the software you use and when you would like to start.
 
 **Email and phone:** whatever you choose to send me.
 
@@ -42,12 +42,6 @@ I do not sell personal data or use it for advertising.
 This notice covers the data you send me through this website. When we build or maintain a solution for a client that holds data about people, we handle that data on the client's behalf and on their instructions, as their data processor, under a written data processing agreement. The client's own privacy notice tells those people how their data is used.
 
 > **For lawyer review:** the data processing agreement template, and the terms on which AI model providers process client data.
-
-## Demos in the Studio
-
-The demos open at their own addresses, outside this website. Please do not enter real personal data in them.
-
-> **For lawyer review:** what data each demo collects, above all the conversations in the CHAT4U demo, and whether each demo needs its own notice.
 
 ## How long I keep it
 

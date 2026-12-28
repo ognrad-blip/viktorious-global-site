@@ -1,6 +1,6 @@
 # Tally forms to create
 
-Create all of them in Tally (free plan includes file upload). Paste each form ID into `src/data/site.ts` (`forms.sales`, `forms.buyerRfq`, `forms.manufacturer`, `forms.ai`, `forms.us`). Send notifications to the company email.
+Create all of them in Tally (free plan includes file upload). Paste each form ID into `src/data/site.ts` (`forms.sales`, `forms.buyerRfq`, `forms.manufacturer`, `forms.ai`, `forms.studio`, `forms.us`). Send notifications to the company email.
 
 ## 0. Sales or customer service enquiry (main form, shown first)
 - Name (required), Company (required), Role
@@ -34,7 +34,17 @@ Paste the ID into `forms.ai`.
 - What the company does and how many people it has
 - What takes up your time, or what do you want to build? (long text)
 - Software and systems you already use
-- A demo you liked, if any
+- When would you like to start?
+- Checkbox (required): privacy notice acknowledgement
+
+## 4. Viktorious Studio enquiry (Serbian, for the Studio site)
+Paste the ID into `forms.studio`.
+- Name (required), Company (required)
+- Email (required), Phone
+- What the company does
+- The demo you liked
+- What should be different in your version? (long text)
+- The website or software you already use
 - When would you like to start?
 - Checkbox (required): privacy notice acknowledgement
 

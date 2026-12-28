@@ -62,7 +62,7 @@ const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
   </div>
 </header>
 <script is:inline>
-  // The mobile menu is a <details>. Close it with Esc or a click outside it.
+  // The mobile menu is a <details>. Close it with Esc, a click outside it, or a click on a link (some links stay on the page).
   (() => {
     const menu = document.querySelector('[data-menu]');
     if (!menu) return;
@@ -71,6 +71,6 @@ const title = { en: 'English', no: 'Norsk', sr: 'Srpski' } as const;
       menu.open = false;
       menu.querySelector('summary').focus();
     });
-    document.addEventListener('click', (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+    document.addEventListener('click', (e) => { if (menu.open && (!menu.contains(e.target) || e.target.closest('a'))) menu.open = false; });
   })();
 </script>
