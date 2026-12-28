@@ -88,7 +88,10 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
           <p class="eyebrow">{a.trades.eyebrow}</p>
           <h2 id={`g-${g.id}`} class="h-section mt-5">{a.trades.heading}</h2>
         </div>
-        <p class="text-muted md:col-span-4 md:col-start-9 md:text-right">{a.trades.note}</p>
+        <div class="md:col-span-4 md:col-start-9 md:text-right">
+          <p class="text-muted">{a.trades.note}</p>
+          {g.live && <a href={g.url} target="_blank" rel="noopener" class="btn btn-primary mt-6">{a.trades.showcase} <span class="arr" aria-hidden="true">↗</span></a>}
+        </div>
       </div>
       <ul class="mt-12 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-5">
         {g.choices.map((c) => (
