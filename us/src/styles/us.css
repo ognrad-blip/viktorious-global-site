@@ -1,0 +1,22 @@
+@import "../../../src/styles/global.css";
+
+/* Smooth page changes in browsers that support them; others load the page as usual.
+   The header keeps its place, the page content cross-fades with a short lift. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root) { animation: vt-out .22s cubic-bezier(.4, 0, 1, 1) both; }
+  ::view-transition-new(root) { animation: vt-in .5s var(--ease-out-soft) .08s both; }
+  @keyframes vt-out { to { opacity: 0; } }
+  @keyframes vt-in { from { opacity: 0; transform: translateY(14px); } }
+  /* The theme change fades instead of flashing. */
+  html.theme-fade, html.theme-fade * { transition: background-color .4s, border-color .4s, color .4s, fill .4s, stroke .4s !important; }
+}
+.site-header { view-transition-name: site-header; }
+
+/* A quieter primary button than on the sister sites: no glow. */
+.btn-primary, .btn-primary:hover { box-shadow: none; }
+
+/* Section rhythm for this site. */
+.sec { padding-block: clamp(5rem, 3rem + 7vw, 9rem); }
+.h-sub { @apply text-xl text-fjord; font-weight: 500; letter-spacing: -0.02em; line-height: 1.25; }
+.body { @apply text-muted leading-relaxed; text-wrap: pretty; }

@@ -9,12 +9,15 @@ import { aiUi } from './ai';
 
 export type Lang = 'en' | 'no' | 'sr';
 
-// The repo builds two sites from the same components: Viktorious Global (this
-// folder) and Viktorious AI (the ai/ folder, whose astro.config.mjs sets
-// PUBLIC_SITE). See README.md.
-export const site: 'global' | 'ai' = import.meta.env.PUBLIC_SITE === 'ai' ? 'ai' : 'global';
-export const langs: Lang[] = site === 'ai' ? ['sr', 'en'] : ['en', 'no', 'sr'];
-export const defaultLang: Lang = site === 'ai' ? 'sr' : 'no';
+// The repo builds three sites from the same components: Viktorious Global (this
+// folder), Viktorious AI (ai/) and Viktorious Sales for the US market (us/, English
+// only, no language prefix in the address). The astro.config.mjs in ai/ and us/
+// sets PUBLIC_SITE. See README.md.
+export type SiteId = 'global' | 'ai' | 'us';
+const siteEnv = import.meta.env.PUBLIC_SITE;
+export const site: SiteId = siteEnv === 'ai' || siteEnv === 'us' ? siteEnv : 'global';
+export const langs: Lang[] = site === 'us' ? ['en'] : site === 'ai' ? ['sr', 'en'] : ['en', 'no', 'sr'];
+export const defaultLang: Lang = site === 'us' ? 'en' : site === 'ai' ? 'sr' : 'no';
 
 // <html lang>: Norwegian Bokmål, Serbian in Latin script.
 export const htmlLang: Record<Lang, string> = { en: 'en', no: 'nb', sr: 'sr-Latn' };

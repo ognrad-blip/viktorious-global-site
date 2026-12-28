@@ -1,6 +1,6 @@
 # Tally forms to create
 
-Create all of them in Tally (free plan includes file upload). Paste each form ID into `src/data/site.ts` (`forms.sales`, `forms.buyerRfq`, `forms.manufacturer`, `forms.ai`). Send notifications to the company email.
+Create all of them in Tally (free plan includes file upload). Paste each form ID into `src/data/site.ts` (`forms.sales`, `forms.buyerRfq`, `forms.manufacturer`, `forms.ai`, `forms.us`). Send notifications to the company email.
 
 ## 0. Sales or customer service enquiry (main form, shown first)
 - Name (required), Company (required), Role
@@ -35,5 +35,14 @@ Paste the ID into `forms.ai`.
 - What takes up your time, or what do you want to build? (long text)
 - Software and systems you already use
 - A demo you liked, if any
+- When would you like to start?
+- Checkbox (required): privacy notice acknowledgement
+
+## US site (Viktorious Sales): sales inquiry (`forms.us`, English)
+- Name (required), Company (required), Role
+- Email (required), Phone
+- What do you sell, and who are your customers? (long text)
+- Where do you want us to hand over? (Booked meetings / Sell together / Full sales cycle / Not sure)
+- Which CRM do you use, if any?
 - When would you like to start?
 - Checkbox (required): privacy notice acknowledgement

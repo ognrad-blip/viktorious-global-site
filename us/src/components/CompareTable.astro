@@ -1,0 +1,21 @@
+---
+interface Props { data: { heading: string; columns: [string, string]; rows: { label: string; hire: string; me: string }[] } }
+const { data } = Astro.props;
+---
+<section class="wrap sec" aria-labelledby="compare">
+  <h2 id="compare" class="h-section max-w-2xl" data-reveal>{data.heading}</h2>
+  <div class="mt-12" role="table" aria-labelledby="compare" data-reveal>
+    <div role="row" class="hidden gap-8 pb-3 text-[0.95rem] font-medium md:grid md:grid-cols-[12rem_1fr_1fr]">
+      <span role="columnheader"><span class="sr-only">Topic</span></span>
+      <span role="columnheader" class="text-muted">{data.columns[0]}</span>
+      <span role="columnheader" class="text-accent-ink">{data.columns[1]}</span>
+    </div>
+    {data.rows.map((r) => (
+      <div role="row" class="grid gap-x-8 gap-y-3 border-t border-line py-6 md:grid-cols-[12rem_1fr_1fr]">
+        <h3 role="rowheader" class="h-sub text-lg!">{r.label}</h3>
+        <p role="cell" class="body"><span class="block text-sm md:hidden">{data.columns[0]}</span>{r.hire}</p>
+        <p role="cell" class="leading-relaxed text-fjord"><span class="block text-sm text-accent-ink md:hidden">{data.columns[1]}</span>{r.me}</p>
+      </div>
+    ))}
+  </div>
+</section>

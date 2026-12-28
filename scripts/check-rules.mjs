@@ -14,7 +14,7 @@ const banned = [
   [/\badvis[eo]r/i, 'in M&A I am intermediary and coordinator, never adviser'],
   [/rådgiv|savetni|savjetni/i, 'never adviser (NO: rådgiver, SR: savetnik); say mellomledd og koordinator / posrednik i koordinator'],
   [/\bNorden\b|\bnordisk/i, 'say Skandinavia/skandinavisk, never Norden/nordisk'],
-  [/(€|\bEUR\b|\bNOK\b|\bRSD\b|\bkr\b)\s?\d|\d\s?(€|EUR|NOK|RSD)\b|\d+\s?%/, 'no prices, fees or commission rates'],
+  [/(€|\bEUR\b|\bNOK\b|\bRSD\b|\bkr\b)\s?\d|\d\s?(€|EUR|NOK|RSD)\b|\d+\s?%|(US)?\$\s?\d/, 'no prices, fees or commission rates'],
 ];
 const skip = new Set(['node_modules', '.git', '.astro', '.vercel']);
 const exts = new Set(['.astro', '.md', '.mdx', '.ts', '.mjs', '.js', '.json', '.html', '.css', '.svg', '.txt', '.xml']);
@@ -38,7 +38,7 @@ for (const f of files('.')) {
   lines.forEach((line, i) => {
     for (const [re, why, only] of banned) {
       if (only && !only.test(f)) continue;
-      if (/^(ai[\\/])?dist/.test(f) && f.endsWith('.css')) continue;
+      if (/^((ai|us)[\\/])?dist/.test(f) && f.endsWith('.css')) continue;
       // Prices/percentages only matter in visible text, not in CSS or markup sizes.
       if (why.startsWith('no prices') && !(f.endsWith('.md') || f.endsWith('site.ts'))) continue;
       if (re.test(line)) {
@@ -51,10 +51,10 @@ for (const f of files('.')) {
 
 // Page weight: each HTML page plus the CSS/JS/fonts it references, under 1 MB.
 // A missing build counts as a problem, so the check cannot pass without looking at the pages.
-for (const dist of ['dist', join('ai', 'dist')]) {
+for (const dist of ['dist', join('ai', 'dist'), join('us', 'dist')]) {
   if (!existsSync(dist)) {
     problems++;
-    console.log(`No ${dist} yet. Run npm run build and npm run build:ai first.`);
+    console.log(`No ${dist} yet. Run npm run build, npm run build:ai and npm run build:us first.`);
     continue;
   }
   for (const f of files(dist)) {

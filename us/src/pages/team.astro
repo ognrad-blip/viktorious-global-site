@@ -1,0 +1,37 @@
+---
+import { getEntry } from 'astro:content';
+import { Image } from 'astro:assets';
+import Us from '../layouts/Us.astro';
+import Head from '../components/Head.astro';
+import Cta from '../components/Cta.astro';
+import office from '../../../src/assets/photos/ognjen-office.jpg';
+const photos: Record<string, ImageMetadata> = { 'ognjen-office': office };
+const d = (await getEntry('pages', 'team'))!.data;
+---
+<Us title={d.title} description={d.description}>
+  <Head heading={d.heading} lead={d.lead} />
+  <!-- Photos: add files to src/assets/photos/ in the repo root, list them above and name them in team.md. -->
+  <ul class="wrap">
+    {d.members!.map((m) => (
+      <li class="grid gap-x-10 gap-y-6 border-t border-line py-10 sm:grid-cols-[11rem_1fr] lg:grid-cols-[13rem_18rem_1fr]" data-reveal>
+        {m.photo && photos[m.photo]
+          ? <Image src={photos[m.photo]} alt={m.name} widths={[220, 440]} sizes="13rem" format="webp" quality={76} class="aspect-square w-40 rounded-2xl object-cover object-[50%_20%] sm:w-full" />
+          : <div class="flex aspect-square w-40 flex-col items-center justify-center rounded-2xl bg-elev sm:w-full"><span class="text-4xl font-medium tracking-tight text-muted" aria-hidden="true">{m.initials}</span><span class="mt-2 text-xs text-muted">Photo coming soon</span></div>}
+        <div><h2 class="text-2xl font-medium tracking-tight text-fjord">{m.name}</h2><p class="mt-1.5 text-accent-ink">{m.role}</p></div>
+        <div class="sm:col-start-2 lg:col-start-3">
+          <p class="max-w-xl text-lg leading-relaxed text-ink">{m.text}</p>
+          {m.links && <p class="mt-4 flex gap-6">{m.links.map((l) => <a class="link-arrow" href={l.href} rel="noopener">{l.label}</a>)}</p>}
+        </div>
+      </li>
+    ))}
+  </ul>
+  <section class="mt-16 border-y border-line bg-stone" aria-labelledby="how">
+    <div class="wrap py-20 md:py-28">
+      <h2 id="how" class="h-section">What you can hold us to.</h2>
+      <ul class="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
+        {d.items!.map((it) => <li><h3 class="h-sub">{it.title}</h3><p class="body mt-2">{it.text}</p></li>)}
+      </ul>
+    </div>
+  </section>
+  <Cta heading="Put us to the test." text="Bring your hardest questions to the first meeting. It is free." />
+</Us>
