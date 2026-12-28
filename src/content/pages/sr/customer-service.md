@@ -30,7 +30,7 @@ steps:
 guarantee: Plaćate po srpskim cenama. Cene nisu na sajtu. Posle prvog sastanka dobijate pisanu ponudu prilagođenu vašoj firmi.
 compare:
   heading: "Svoji zaposleni u korisničkoj podršci, ili mi?"
-  columns: ["Svoji zaposleni", "Viktorious Global"]
+  columns: ["Svoji zaposleni", "Viktorious Group"]
   rows:
     - label: "Trošak"
       hire: "Norveška plata za svaku osobu."

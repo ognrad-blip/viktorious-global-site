@@ -1,8 +1,8 @@
 ---
 title: Podaci o firmi
-description: Pravni i registracioni podaci firme Viktorious Global iz Srbije.
+description: Pravni i registracioni podaci firme Viktorious Group iz Srbije.
 heading: Podaci o firmi
-lead: Viktorious Global je firma iz Srbije koja se bavi B2B prodajom, korisničkom podrškom, konsaltingom i posredovanjem u trgovini.
+lead: Viktorious Group je firma iz Srbije koja se bavi B2B prodajom, korisničkom podrškom, konsaltingom i posredovanjem u trgovini.
 status: Registracioni podaci su privremeni dok se firma ne registruje u APR-u.
 ---
 

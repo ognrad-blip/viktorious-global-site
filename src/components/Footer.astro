@@ -27,7 +27,7 @@ const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
         <Logo light />
         <p class="mt-5 max-w-xs text-sm leading-relaxed text-fjord-100/75">{brandFor(lang).tagline}</p>
         {site === 'global' && <p class="mt-4 max-w-xs text-sm leading-relaxed text-fjord-100/75">{f.aiNote} <a class="underline underline-offset-4 transition-colors hover:text-white" href={`${siteUrls.ai}/${lang === 'sr' ? 'sr' : 'en'}/`}>Viktorious AI</a>.</p>}
-        {site === 'ai' && <p class="mt-4 max-w-xs text-sm leading-relaxed text-fjord-100/75">{aiUi[lang].partOf} <a class="underline underline-offset-4 transition-colors hover:text-white" href={`${siteUrls.global}/${lang}/`}>Viktorious Global</a>.</p>}
+        {site === 'ai' && <p class="mt-4 max-w-xs text-sm leading-relaxed text-fjord-100/75">{aiUi[lang].partOf} <a class="underline underline-offset-4 transition-colors hover:text-white" href={`${siteUrls.global}/${lang}/`}>Viktorious Group</a>.</p>}
       </div>
       <div class="md:col-span-2">
         <p class="eyebrow">{f.site}</p>
@@ -56,7 +56,7 @@ const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
     </div>
     <div class="mt-16 md:mt-20 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-fjord-100/70 sm:flex-row sm:justify-between">
       <p>{company.registry}.</p>
-      <p>© {year} Viktorious Global · {f.noCookies}</p>
+      <p>© {year} Viktorious Group · {f.noCookies}</p>
     </div>
   </div>
 </footer>

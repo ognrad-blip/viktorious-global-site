@@ -1,8 +1,8 @@
 ---
 title: Team and how we work
-description: The people behind Viktorious Global and the rules we work by. One contact, factories seen in person, honest news, strict confidentiality.
+description: The people behind Viktorious Group and the rules we work by. One contact, factories seen in person, honest news, strict confidentiality.
 heading: A small team, one contact.
-lead: Behind Viktorious Global is a small team of people I trust. Each of us does what we do best, and you always deal with one person. You are welcome to meet us, one by one or together, before you decide.
+lead: Behind Viktorious Group is a small team of people I trust. Each of us does what we do best, and you always deal with one person. You are welcome to meet us, one by one or together, before you decide.
 members:
   - name: Ognjen Radaković
     initials: OR

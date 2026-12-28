@@ -1,5 +1,5 @@
 ---
-title: Viktorious Global
+title: Viktorious Group
 description: B2B-salg og kundeservice på norsk, drevet fra Serbia. Vi finner nye kunder, booker møter, følger opp og tar oss av kundeservicen, med én fast kontaktperson.
 heading: B2B-salg og kundeservice på norsk. Drevet fra Serbia.
 lead: Vi finner nye kunder, booker møter, følger opp og tar vare på kundene dere allerede har. Et norsktalende team gjør jobben, og jeg er kontaktpersonen deres hele veien.

@@ -1,5 +1,5 @@
 ---
-title: Viktorious Global
+title: Viktorious Group
 description: B2B prodaja i korisnička podrška na norveškom jeziku, iz Srbije. Pronalazimo nove kupce, zakazujemo sastanke, pratimo prodaju i brinemo o vašim kupcima, uz jednu kontakt osobu.
 heading: B2B prodaja i korisnička podrška na norveškom. Iz Srbije.
 lead: Pronalazimo nove kupce, zakazujemo sastanke, pratimo svaki kontakt i brinemo o kupcima koje već imate. Posao radi tim koji govori norveški, a ja sam vaša kontakt osoba od početka do kraja.

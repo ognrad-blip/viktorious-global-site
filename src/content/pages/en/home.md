@@ -1,5 +1,5 @@
 ---
-title: Viktorious Global
+title: Viktorious Group
 description: B2B sales and customer service in Norwegian, run from Serbia. Prospecting, booked meetings, follow-up and customer care by a Norwegian-speaking team, with one contact.
 heading: B2B sales and customer service in Norwegian. Run from Serbia.
 lead: We find new customers, book meetings, follow up and look after the customers you already have. A Norwegian-speaking team does the work, and I am your one contact throughout.

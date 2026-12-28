@@ -9,7 +9,7 @@ import { aiUi } from './ai';
 
 export type Lang = 'en' | 'no' | 'sr';
 
-// The repo builds three sites from the same components: Viktorious Global (this
+// The repo builds three sites from the same components: Viktorious Group (this
 // folder), Viktorious AI (ai/) and Viktorious Sales for the US market (us/, English
 // only, no language prefix in the address). The astro.config.mjs in ai/ and us/
 // sets PUBLIC_SITE. See README.md.
@@ -47,7 +47,7 @@ const en = {
   menu: 'Menu',
   theme: 'Switch between light and dark',
   mainNav: 'Main',
-  homeAria: 'Viktorious Global, home',
+  homeAria: 'Viktorious Group, home',
   nav: { sales: 'Sales', customerService: 'Customer service', trade: 'Trade with Serbia', buyers: 'For buyers', manufacturers: 'For manufacturers', team: 'Team', company: 'Company', contact: 'Contact', privacy: 'Privacy' },
   book: 'Book a meeting',
   bookShort: 'Book', // header button on narrow phones
@@ -121,7 +121,7 @@ const en = {
     route: 'Serbia ⇄ Norway · Sweden · Denmark · Finland',
     buyBtn: 'I buy in Scandinavia',
     makeBtn: 'I manufacture in Serbia',
-    portraitAlt: 'Ognjen Radaković, founder of Viktorious Global',
+    portraitAlt: 'Ognjen Radaković, founder of Viktorious Group',
     founder: 'Founder',
     whyEyebrow: 'Why work with me',
     whyHeading: 'One person who knows both sides, in their own languages.',
@@ -287,7 +287,7 @@ const no: Ui = {
   menu: 'Meny',
   theme: 'Bytt mellom lyst og mørkt',
   mainNav: 'Hovedmeny',
-  homeAria: 'Viktorious Global, forsiden',
+  homeAria: 'Viktorious Group, forsiden',
   nav: { sales: 'Salg', customerService: 'Kundeservice', trade: 'Handel med Serbia', buyers: 'For innkjøpere', manufacturers: 'For produsenter', team: 'Teamet', company: 'Selskapet', contact: 'Kontakt', privacy: 'Personvern' },
   book: 'Book et møte',
   bookShort: 'Book møte',
@@ -361,7 +361,7 @@ const no: Ui = {
     route: 'Serbia ⇄ Norge · Sverige · Danmark · Finland',
     buyBtn: 'Jeg kjøper inn i Skandinavia',
     makeBtn: 'Jeg produserer i Serbia',
-    portraitAlt: 'Ognjen Radaković, grunnlegger av Viktorious Global',
+    portraitAlt: 'Ognjen Radaković, grunnlegger av Viktorious Group',
     founder: 'Grunnlegger',
     whyEyebrow: 'Hvorfor jobbe med meg',
     whyHeading: 'Én person som kjenner begge sider, på deres eget språk.',
@@ -525,7 +525,7 @@ const sr: Ui = {
   menu: 'Meni',
   theme: 'Promenite svetlu ili tamnu temu',
   mainNav: 'Glavni meni',
-  homeAria: 'Viktorious Global, početna strana',
+  homeAria: 'Viktorious Group, početna strana',
   nav: { sales: 'Prodaja', customerService: 'Korisnička podrška', trade: 'Trgovina sa Skandinavijom', buyers: 'Za kupce', manufacturers: 'Za proizvođače', team: 'Tim', company: 'O firmi', contact: 'Kontakt', privacy: 'Privatnost' },
   book: 'Zakažite sastanak',
   bookShort: 'Zakažite',
@@ -599,7 +599,7 @@ const sr: Ui = {
     route: 'Srbija ⇄ Norveška · Švedska · Danska · Finska',
     buyBtn: 'Kupujem u Skandinaviji',
     makeBtn: 'Proizvodim u Srbiji',
-    portraitAlt: 'Ognjen Radaković, osnivač firme Viktorious Global',
+    portraitAlt: 'Ognjen Radaković, osnivač firme Viktorious Group',
     founder: 'Osnivač',
     whyEyebrow: 'Zašto sa mnom',
     whyHeading: 'Jedna osoba koja poznaje obe strane, i govori jezik svake od njih.',
@@ -802,5 +802,5 @@ export function footerNavFor(lang: Lang) {
 // What the shared header, footer and page title need to know about the current site.
 export function brandFor(lang: Lang) {
   if (site === 'ai') return { name: 'Viktorious AI', homeAria: aiUi[lang].homeAria, tagline: aiUi[lang].tagline, contactAnchor: 'project' };
-  return { name: 'Viktorious Global', homeAria: ui[lang].homeAria, tagline: ui[lang].footer.tagline, contactAnchor: 'sales' };
+  return { name: 'Viktorious Group', homeAria: ui[lang].homeAria, tagline: ui[lang].footer.tagline, contactAnchor: 'sales' };
 }

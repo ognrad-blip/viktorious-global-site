@@ -1,8 +1,8 @@
 ---
 title: Company details
-description: Legal and registration details for Viktorious Global, based in Serbia.
+description: Legal and registration details for Viktorious Group, based in Serbia.
 heading: Company details
-lead: Viktorious AI is not a separate company. It is part of Viktorious Global, a Serbian company, so the details are the same.
+lead: Viktorious AI is not a separate company. It is part of Viktorious Group, a Serbian company, so the details are the same.
 status: Registration details are placeholders until the company is registered with APR.
 ---
 
@@ -19,6 +19,6 @@ Serbian law requires a company website to show its legal name, seat address, reg
 
 Websites and applications, AI assistants and agents, business automation, data and custom solutions. Srdjan's team does the development.
 
-### Viktorious Global
+### Viktorious Group
 
 B2B sales and customer service in Norwegian, and trade between Serbia and Scandinavia.

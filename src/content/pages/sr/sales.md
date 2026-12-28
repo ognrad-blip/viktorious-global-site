@@ -32,7 +32,7 @@ steps:
 guarantee: "Plaćanje dogovaramo pojedinačno, prema poslu i načinu saradnje. Gde ima smisla, deo može biti provizija ili fiksni iznos po zaključenom poslu ili novom kupcu. Cene nisu na sajtu. Posle prvog sastanka dobijate pisanu ponudu prilagođenu vašoj firmi."
 compare:
   heading: "Svoj prodavac u Norveškoj, ili mi?"
-  columns: ["Svoj zaposleni", "Viktorious Global"]
+  columns: ["Svoj zaposleni", "Viktorious Group"]
   rows:
     - label: "Trošak"
       hire: "Norveška plata za jednu osobu."

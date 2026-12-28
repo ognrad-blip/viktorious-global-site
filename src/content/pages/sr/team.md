@@ -1,8 +1,8 @@
 ---
 title: Tim i kako radimo
-description: Ljudi iza firme Viktorious Global i pravila po kojima radimo. Jedna kontakt osoba, fabrike posećene uživo, iskrene vesti i stroga poverljivost.
+description: Ljudi iza firme Viktorious Group i pravila po kojima radimo. Jedna kontakt osoba, fabrike posećene uživo, iskrene vesti i stroga poverljivost.
 heading: Mali tim, jedna kontakt osoba.
-lead: Iza firme Viktorious Global stoji mali tim ljudi kojima verujem. Svako radi ono što najbolje zna, a vi uvek razgovarate sa jednom osobom. Pre nego što odlučite, možete da upoznate svakog od nas, pojedinačno ili zajedno.
+lead: Iza firme Viktorious Group stoji mali tim ljudi kojima verujem. Svako radi ono što najbolje zna, a vi uvek razgovarate sa jednom osobom. Pre nego što odlučite, možete da upoznate svakog od nas, pojedinačno ili zajedno.
 members:
   - name: Ognjen Radaković
     initials: OR
