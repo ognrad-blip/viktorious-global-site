@@ -46,15 +46,24 @@ Viktorious Studio is its own site (`studio/`) that shows the demos. Each demo is
 one file in `src/content/studio/` (see the README there). Page text is in
 `studio/src/content/pages/<lang>/`, with the home page in `home.md`.
 
-## Four sites in this repo
+## Five sites in this repo
 
 - **Viktorious Group** (repo root, `src/`): sales, customer service and trade. `npm run dev`, `npm run build`.
 - **Viktorious AI** (`ai/`): AI solutions, in Serbian (default) and English. `npm run dev:ai`, `npm run build:ai`, `npm run check:ai`. Its Vercel project uses `ai` as root directory.
 - **Viktorious Studio** (`studio/`): the demos, in Serbian (default) and English. `npm run dev:studio`, `npm run build:studio`, `npm run check:studio`. Its Vercel project uses `studio` as root directory.
+- **Online brending** (`brend/`): what people see when they look up a business, with a ten-question self-check and a free review, in Serbian (default) and English. It leads to Studio, and Studio leads to AI. `npm run dev:brend`, `npm run build:brend`, `npm run check:brend`. Its Vercel project uses `brend` as root directory. Planned address: brend.viktoriousgroup.com.
 - **Viktorious Sales** (`us/`): sales outsourcing for the US market, in American English only, without a language prefix in the address. `npm run dev:us`, `npm run build:us`, `npm run check:us`. Its Vercel project uses `us` as root directory. "Viktorious Sales" is a working name and no domain is chosen yet.
 
 Texts of the US site are in `us/src/content/pages/`. It has its own header, footer and page templates in `us/src/`, and shares the colours, fonts, a few small components and the company details with `src/`. The interactive track on its home page (who does which stage) is set by `track` in `home.md`.
 
 Pages and texts of the AI and Studio sites are in `ai/src/` and `studio/src/`. Components, styles and company details (`src/data/site.ts`) are shared from `src/`, so a change there shows on every site. Interface text used only on one of them is in `src/i18n/ai.ts` and `src/i18n/studio.ts`. Norwegian drafts, not published, are in `ai/drafts/no/` and `studio/drafts/no/`.
+
+### Online brending
+
+- Home page text: `brend/src/content/pages/<lang>/home.md`. Both languages must have the same fields, or the build stops.
+- Statistics: only the ones in `brend/src/data/facts.ts`, each with its source. Do not add others without Ognjen's approval.
+- It has its own header, footer and light blue theme (`brend/src/styles/brend.css`) and opens light. Links for campaigns: `#provera` and `#besplatan-pregled`.
+- The free-review form posts to `brend/api/pregled.mjs`, a Vercel function that sends the request by email through Resend. Set `RESEND_API_KEY` and `REVIEW_TO` on the Vercel project. Until `viktoriousgroup.com` is verified in Resend, email only reaches the address of the Resend account itself; after that set `REVIEW_FROM`. Without the variables the form shows an error with the phone number. `npm run dev:brend` does not run the function.
+- Sharing pictures: `public/og/brend-sr.png` and `brend-en.png`.
 
 The sites link to each other through `siteUrls` in `src/data/site.ts`. When the real domains are connected, change them there, in the redirects in `vercel.json` and `ai/vercel.json`, and in the Viktorious AI links in `src/content/pages/`.

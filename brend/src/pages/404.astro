@@ -1,0 +1,22 @@
+---
+// The host serves this one file for every unknown address, in the site's default
+// language. Under another language (/en/...), the script swaps in that language's
+// version from [lang]/not-found.astro. The address and the 404 status stay.
+import Brend from '../layouts/Brend.astro';
+import NotFound from '../../../src/components/NotFound.astro';
+import { ui, langs, defaultLang } from '../../../src/i18n';
+const nf = ui[defaultLang].notFound;
+const others = langs.filter((l) => l !== defaultLang);
+---
+<Brend title={nf.title} description={nf.desc} alternates={false}>
+  <NotFound lang={defaultLang} />
+  <script is:inline define:vars={{ others }}>
+    const l = location.pathname.split('/')[1];
+    if (others.includes(l)) {
+      fetch(`/${l}/not-found/`)
+        .then((r) => (r.ok ? r.text() : Promise.reject()))
+        .then((html) => { document.open(); document.write(html); document.close(); })
+        .catch(() => {});
+    }
+  </script>
+</Brend>

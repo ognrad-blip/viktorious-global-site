@@ -1,0 +1,248 @@
+---
+import { getEntry } from 'astro:content';
+import Brend from '../../layouts/Brend.astro';
+import HeroPhone from '../../components/HeroPhone.astro';
+import Switch from '../../components/Switch.astro';
+import Van from '../../components/Van.astro';
+import Shop from '../../components/Shop.astro';
+import SelfCheck from '../../components/SelfCheck.astro';
+import ReviewForm from '../../components/ReviewForm.astro';
+import { langPaths, type Lang } from '../../../../src/i18n';
+import { company, siteUrls } from '../../../../src/data/site';
+import { factsFor } from '../../data/facts';
+import { uiFor } from '../../data/ui';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const d = (await getEntry('homes', `${lang}/home`))!.data;
+const ui = uiFor(lang);
+const facts = factsFor(lang);
+const tel = `tel:${company.phoneRs.replace(/\s/g, '')}`;
+const trades = `${siteUrls.studio}/${lang}/#trades`;
+---
+<Brend title={d.title} description={d.description}>
+  <!-- 1. The customer's phone -->
+  <section class="bg-(--sky)">
+    <div class="wrap grid items-center gap-14 pt-14 pb-20 md:pt-20 lg:min-h-[calc(100svh-4.25rem)] lg:grid-cols-[1.25fr_1fr] lg:gap-16 lg:py-14">
+      <div class="hero-in min-w-0">
+        <h1 class="text-[clamp(2.6rem,1.5rem+4.7vw,5.25rem)] leading-[1.03] font-semibold tracking-[-.035em] text-balance text-fjord">{d.hero.heading}</h1>
+        <p class="mt-7 max-w-lg text-xl leading-relaxed text-ink">{d.hero.lead}</p>
+        <div class="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
+          <a href="#provera" class="btn btn-primary px-7! text-lg!">{d.hero.button}</a>
+          <p class="text-ink">{d.hero.second}</p>
+        </div>
+      </div>
+      <HeroPhone ui={ui.phone} sw={d.hero.switch} />
+    </div>
+  </section>
+
+  <!-- 2. The customer's path -->
+  <section id="put" class="wrap sec" aria-labelledby="put-h">
+    <h2 id="put-h" class="h2 max-w-4xl">{d.path.heading}</h2>
+    <ol class="path mt-14 md:mt-20" data-path>
+      {d.path.steps.map((s) => (
+        <li>
+          <h3 class="text-3xl leading-tight font-semibold tracking-tight text-fjord">{s.name}</h3>
+          <p class="text-lg leading-relaxed text-ink">{s.does}</p>
+          <p class="text-lg leading-relaxed text-ink"><span class="font-semibold text-(--warn)">{d.path.lose}</span> {s.lose}</p>
+        </li>
+      ))}
+    </ol>
+    <p class="mt-16 max-w-3xl text-2xl leading-snug font-semibold tracking-tight text-balance text-fjord md:mt-24 md:ml-12 md:text-4xl">{d.path.closing}</p>
+  </section>
+
+  <!-- 3. AI recommends too -->
+  <section id="ai" class="border-y border-line bg-stone" aria-labelledby="ai-h">
+    <div class="wrap sec">
+      <h2 id="ai-h" class="h2 max-w-4xl">{d.ai.heading}</h2>
+      <div class="mt-14 grid gap-14 lg:grid-cols-2 lg:gap-20">
+        <div>
+          <p class="text-2xl leading-snug font-semibold tracking-tight text-fjord md:text-3xl" data-then>{d.ai.then.map((x) => <><span class="block py-1.5">{x}</span></>)}</p>
+          <p class="body mt-6 max-w-lg text-lg">{d.ai.after}</p>
+          <h3 class="h3 mt-12">{d.ai.usesHeading}</h3>
+          <ul class="mt-3 max-w-lg border-t border-line">
+            {d.ai.uses.map((u) => <li class="flex items-center gap-3 border-b border-line py-3 text-lg text-ink first-letter:uppercase"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="var(--color-accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 4.5 4.500L17 5"/></svg><span class="first-letter:uppercase">{u}</span></li>)}
+          </ul>
+        </div>
+        <div data-two>
+          <Switch name="ai" {...d.ai.switch} />
+          <div class="mt-5 rounded-3xl border border-line bg-elev p-5 sm:p-7">
+            <p class="ml-auto w-fit max-w-[85%] rounded-3xl rounded-br-md bg-(--btn-bg) px-5 py-3.5 text-lg text-(--btn-fg)">{d.ai.question}</p>
+            <div class="panes mt-5">
+              {([['bad', d.ai.badAnswer, d.ai.badNote], ['good', d.ai.goodAnswer, d.ai.goodNote]] as const).map(([k, a, n]) => (
+                <div class={`pane-${k}`}>
+                  <p class="pop max-w-[92%] rounded-3xl rounded-bl-md bg-stone px-5 py-3.5 text-lg leading-relaxed text-ink" style="--i:0">{a}</p>
+                  <p class:list={['pop mt-5 text-lg leading-relaxed font-medium', k === 'bad' ? 'text-(--warn)' : 'text-accent-ink']} style="--i:3">{n}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+          <p class="example mt-3">{d.ai.label}</p>
+        </div>
+      </div>
+
+      <p class="mt-20 max-w-4xl text-2xl leading-snug font-semibold tracking-tight text-balance text-fjord md:text-4xl">{d.ai.key}</p>
+
+      <div class="mt-16 grid gap-14 border-t border-line pt-14 lg:grid-cols-2 lg:gap-20">
+        <div data-copybox data-done={d.ai.copied} data-fail={d.ai.copyFail}>
+          <h3 class="h3 text-2xl!">{d.ai.tryHeading}</h3>
+          <p class="mt-5 text-2xl leading-relaxed text-fjord" data-copy>{d.ai.tryBefore}<span class="border-b-2 border-dashed border-accent text-accent-ink">{d.ai.blank1}</span>{d.ai.tryMid}<span class="border-b-2 border-dashed border-accent text-accent-ink">{d.ai.blank2}</span>{d.ai.tryAfter}</p>
+          <p class="mt-4 text-lg text-ink">{d.ai.tryEnd}</p>
+          <div class="mt-6 flex flex-wrap items-center gap-4"><button type="button" class="btn btn-ghost cursor-pointer" data-copy-btn hidden>{d.ai.copy}</button><p role="status" class="font-medium text-accent-ink"></p></div>
+        </div>
+        <div>
+          <h3 class="h3 text-2xl!">{d.ai.factsHeading}</h3>
+          <ul class="mt-4 border-t border-line">
+            {facts.map((f) => (
+              <li class="grid gap-x-6 gap-y-1 border-b border-line py-4 sm:grid-cols-[6.5rem_1fr]">
+                <p class="num text-xl font-semibold text-fjord">{f.figure}</p>
+                <div><p class="text-ink">{f.text}</p><p class="mt-1 text-sm"><a class="link" href={f.href} rel="noopener">{f.source}</a></p></div>
+              </li>
+            ))}
+          </ul>
+          <p class="mt-4 text-ink">{d.ai.factsNote}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. What a brand is -->
+  <section class="wrap sec" aria-labelledby="brend-h">
+    <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+      <div>
+        <h2 id="brend-h" class="h2">{d.brand.heading}</h2>
+        {d.brand.text.map((p) => <p class="body mt-6 max-w-xl text-lg">{p}</p>)}
+      </div>
+      <Van />
+    </div>
+    <dl class="mt-16 grid border-t border-line md:mt-20 md:grid-cols-3 md:gap-10">
+      {d.brand.parts.map((p) => <div class="border-b border-line py-6 md:border-0"><dt class="h3">{p.title}</dt><dd class="body mt-2">{p.text}</dd></div>)}
+    </dl>
+  </section>
+
+  <!-- 5. What the online identity consists of -->
+  <section id="identitet" class="border-y border-line bg-stone" aria-labelledby="id-h">
+    <div class="wrap sec grid gap-12 lg:grid-cols-[1fr_1.45fr] lg:gap-20">
+      <div class="lg:sticky lg:top-28 lg:self-start">
+        <h2 id="id-h" class="h2">{d.identity.heading}</h2>
+        <p class="body mt-6 max-w-md text-lg">{d.identity.lead}</p>
+        <div class="mt-10 max-w-[13rem] lg:max-w-xs"><Shop open={lang === 'sr' ? 'OTVORENO' : 'OPEN'} /></div>
+      </div>
+      <ul class="border-t border-line">
+        {d.identity.items.map((x) => (
+          <li class="border-b border-line py-7">
+            <h3 class="text-2xl font-semibold tracking-tight text-fjord">{x.title}</h3>
+            <p class="body mt-2 text-lg">{x.why}</p>
+            <p class="mt-4 flex items-baseline gap-3 text-lg text-ink"><span class="shrink-0 rounded-lg bg-(--btn-bg) px-2.5 py-1 text-sm font-semibold text-(--btn-fg)">{d.identity.today}</span>{x.today}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. Same business, two impressions -->
+  <section class="wrap sec" aria-labelledby="utisak-h">
+    <h2 id="utisak-h" class="h2 max-w-4xl">{d.compare.heading}</h2>
+    <div class="mt-12 grid items-start gap-6 md:mt-16 md:grid-cols-[1fr_1.35fr] md:gap-8">
+      {([['before', d.compare.before], ['after', d.compare.after]] as const).map(([k, title]) => (
+        <div class="h-full">
+          <article class:list={['h-full overflow-hidden rounded-3xl border', k === 'before' ? 'border-dashed border-muted/60 bg-stone' : 'border-transparent bg-(--deep) text-(--deep-ink)']} data-wipe={k === 'after' ? '' : undefined}>
+            <h3 class="px-6 pt-6 text-xl font-semibold sm:px-8 sm:pt-8">{title}</h3>
+            <div class="px-6 pt-5 sm:px-8">
+              {k === 'before' ? (
+                <svg viewBox="0 0 360 130" class="block w-full rounded-xl" role="img" aria-label={d.compare.photoBefore}><defs><filter id="blur"><feGaussianBlur stdDeviation="9" /></filter></defs><path fill="#59636B" d="M0 0h360v130H0z"/><g filter="url(#blur)"><path fill="#3E474E" d="M60 30h80v110H60z"/><path fill="#76818A" d="M190 20h90v70h-90z"/><circle cx="110" cy="60" r="26" fill="#8A949C"/></g></svg>
+              ) : (
+                <svg viewBox="0 0 480 170" class="block w-full rounded-xl" role="img" aria-label={d.compare.photoAfter}><path fill="#CFE6F6" d="M0 0h232v170H0z"/><path fill="#fff" stroke="#46799D" stroke-width="5" d="M36 24h84v84a42 42 0 0 1-84 0z"/><path fill="#8CCBF5" d="M46 34h64v72a32 32 0 0 1-64 0z"/><path fill="#D0702E" d="M146 78h56v36h-56z"/><path fill="#12354F" d="M138 110h72v14h-72zM168 124h12v26h-12zM150 150h48v7h-48z"/><path fill="#F6DDCB" d="M242 0h114v170H242z"/><path fill="#6B3A20" d="M264 170V74a35 35 0 0 1 70 0v96z"/><path fill="#F2C5A5" d="M279 76a20 20 0 0 1 40 0v14a20 20 0 0 1-40 0z"/><path fill="#6B3A20" d="M277 78c4-20 34-22 44-2-14 2-30 0-44 2z"/><path fill="#46799D" d="M262 170c0-32 14-46 37-46s37 14 37 46z"/><path fill="#DCEBF6" d="M366 0h114v170H366z"/><path fill="#2B2320" d="M394 82a29 29 0 0 1 58 0v16h-58z"/><path fill="#E8B48F" d="M403 78a20 20 0 0 1 40 0v20a20 20 0 0 1-40 0z"/><path fill="#2B2320" d="M400 74c8-22 40-20 46 0z"/><path fill="#12354F" d="M386 170c0-34 14-46 37-46s37 12 37 46z"/></svg>
+              )}
+            </div>
+            <dl class="px-6 pt-3 pb-7 sm:px-8 sm:pb-9">
+              {d.compare.rows.map((r) => (
+                <div class:list={['border-b py-4 last:border-0', k === 'before' ? 'border-line' : 'border-(--deep-line)']}>
+                  <dt class:list={['text-sm', k === 'before' ? 'text-muted' : 'text-(--deep-soft)']}>{r.label}</dt>
+                  <dd class:list={['mt-1 leading-snug', k === 'before' ? 'text-lg text-muted' : 'text-xl font-medium']}>{r[k]}</dd>
+                </div>
+              ))}
+            </dl>
+          </article>
+        </div>
+      ))}
+    </div>
+    <p class="example mt-4">{d.compare.label}</p>
+    <p class="mt-8 max-w-2xl text-xl leading-relaxed text-ink">{d.compare.closing}</p>
+  </section>
+
+  <!-- 7. Self-check -->
+  <section id="provera" class="deep -scroll-mt-5" aria-labelledby="provera-h">
+    <div class="wrap sec">
+      <SelfCheck c={d.check} ui={ui.phone}>
+        <a href={trades} class="min-h-11 content-center font-medium underline underline-offset-4 hover:text-[#6EC2FF]">{d.studio.link}</a>
+      </SelfCheck>
+    </div>
+  </section>
+
+  <!-- 8. When you don't need a website -->
+  <section class="wrap sec grid gap-12 lg:grid-cols-[1fr_1.45fr] lg:gap-20" aria-labelledby="ne-h">
+    <div>
+      <h2 id="ne-h" class="h2">{d.skip.heading}</h2>
+      <p class="body mt-6 text-lg">{d.skip.lead}</p>
+    </div>
+    <div>
+      <dl class="border-t border-line">
+        {d.skip.cases.map((x) => <div class="grid gap-x-8 gap-y-1 border-b border-line py-6 sm:grid-cols-[1fr_1.3fr]"><dt class="h3">{x.title}</dt><dd class="body">{x.text}</dd></div>)}
+      </dl>
+      <h3 class="h3 mt-10 text-2xl!">{d.skip.stillHeading}</h3>
+      <p class="mt-3 text-lg text-ink">{d.skip.still}</p>
+    </div>
+  </section>
+
+  <!-- 9. Free review -->
+  <section id="besplatan-pregled" class="-scroll-mt-5 bg-(--sky)" aria-labelledby="pregled-h">
+    <div class="wrap sec grid gap-12 lg:grid-cols-2 lg:gap-20">
+      <div>
+        <h2 id="pregled-h" class="h2">{d.review.heading}</h2>
+        <p class="mt-6 max-w-lg text-xl leading-relaxed text-ink">{d.review.text}</p>
+        <p class="mt-8 text-lg text-ink">{d.review.phoneBefore}<br /><a class="num mt-1 inline-block text-2xl font-semibold text-fjord underline decoration-accent/50 underline-offset-8 hover:decoration-accent" href={tel}>{company.phoneRs}</a></p>
+      </div>
+      <div class="rounded-3xl bg-paper p-6 sm:p-9"><ReviewForm r={d.review} lang={lang} /></div>
+    </div>
+  </section>
+
+  <!-- On to Viktorious Studio -->
+  <section class="wrap sec grid gap-8 lg:grid-cols-[1.45fr_1fr] lg:items-end" aria-labelledby="studio-h">
+    <div>
+      <h2 id="studio-h" class="h2">{d.studio.heading}</h2>
+      <p class="body mt-6 max-w-2xl text-lg">{d.studio.text}</p>
+    </div>
+    <p class="lg:text-right"><a class="btn btn-primary px-7! text-lg!" href={trades}>{d.studio.link}</a></p>
+  </section>
+</Brend>
+<script>
+  // The line along the customer's path fills in as the visitor scrolls.
+  const path = document.querySelector<HTMLElement>('[data-path]');
+  if (path && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const steps = [...path.children] as HTMLElement[];
+    let queued = false;
+    const draw = () => {
+      queued = false;
+      const r = path.getBoundingClientRect();
+      const mark = innerHeight * 0.62;
+      path.style.setProperty('--p', String(Math.min(1, Math.max(0, (mark - r.top) / r.height))));
+      steps.forEach((s) => s.classList.toggle('on', s.getBoundingClientRect().top + 12 < mark));
+    };
+    addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(draw); } }, { passive: true });
+    addEventListener('resize', draw);
+    draw();
+  } else path?.querySelectorAll('li').forEach((s) => s.classList.add('on'));
+
+  const copy = document.querySelector<HTMLElement>('[data-copybox]');
+  if (copy) {
+    const btn = copy.querySelector<HTMLButtonElement>('[data-copy-btn]')!;
+    const status = copy.querySelector<HTMLElement>('[role="status"]')!;
+    btn.hidden = false;
+    btn.addEventListener('click', async () => {
+      status.textContent = '';
+      try { await navigator.clipboard.writeText(copy.querySelector('[data-copy]')!.textContent!.trim()); status.textContent = copy.dataset.done!; }
+      catch { status.textContent = copy.dataset.fail!; }
+    });
+  }
+</script>

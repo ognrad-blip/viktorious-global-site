@@ -1,0 +1,65 @@
+---
+// The customer's phone: a search for a plumber, before and after the business
+// puts its details in order. A plain search screen, not a copy of a real one.
+import Switch from './Switch.astro';
+import Stars from './Stars.astro';
+import JobPhotos from './JobPhotos.astro';
+import type { BrendUi } from '../data/ui';
+interface Props { ui: BrendUi['phone']; sw: { legend: string; bad: string; good: string } }
+const { ui, sw } = Astro.props;
+const i = (n: number) => `--i:${n}`;
+---
+<div data-two data-hero-phone>
+  <div class="phone">
+    <div class="screen">
+      <p class="q"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#46799D" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg>{ui.query}</p>
+      <div class="panes min-h-[30rem] px-4 pt-5 pb-6">
+        <div class="pane-bad flex flex-col">
+          <p class="text-lg font-semibold text-[#3F4E5A]">{ui.name}</p>
+          <p class="mt-3 flex flex-wrap gap-1.5"><span class="tag-off">{ui.noPhotos}</span><span class="tag-off">{ui.noSite}</span><span class="tag-off">{ui.noReviews}</span></p>
+          <div class="mt-5 rounded-2xl bg-[#EEF1F3] p-4">
+            <p class="font-medium text-[#3F4E5A]">{ui.oldPhone}</p>
+            <p class="mt-1 text-sm text-[#97400F]">{ui.oldNote}</p>
+          </div>
+          <div class="mt-6 space-y-6" aria-hidden="true">
+            {[88, 70, 78].map((w) => <div class="space-y-2.5"><span class="block h-3 rounded-full bg-[#DCE4EA]" style={`width:${w - 25}%`}></span><span class="block h-2.5 rounded-full bg-[#EBF0F3]" style={`width:${w}%`}></span><span class="block h-2.5 rounded-full bg-[#EBF0F3]" style={`width:${w - 12}%`}></span></div>)}
+          </div>
+        </div>
+        <div class="pane-good flex flex-col">
+          <div class="pop" style={i(0)}><JobPhotos label={ui.photos} /></div>
+          <div class="pop mt-4" style={i(1)}>
+            <p class="text-xl leading-snug font-semibold text-[#0E1E2A]">{ui.name}</p>
+            <p class="dim mt-0.5 text-sm">{ui.profile} · {ui.trade}</p>
+          </div>
+          <div class="pop mt-3" style={i(2)}><Stars label={ui.stars} /><p class="mt-1 text-[.95rem]">{ui.review}</p></div>
+          <p class="pop mt-3 text-sm font-medium text-[#1E6B45]" style={i(3)}>{ui.open}</p>
+          <p class="pop mt-4 flex min-h-12 items-center justify-center gap-2.5 rounded-2xl bg-[#12354F] text-lg font-semibold text-[#fff]" style={i(4)}>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 2.5 9.8 3l1.4 4.6-2.2 1.900a13 13 0 0 0 5.5 5.500l1.9-2.2 4.6 1.4.5 3.200c.2 1.8-1.2 3.6-3 3.600C10.3 21 3 13.7 3 5.500c0-1.8 1.8-3.2 3.6-3z"/></svg>{ui.call}
+          </p>
+          <div class="pop mt-4 border-t border-[#D9E3EA] pt-4" style={i(5)}>
+            <p class="text-sm font-semibold text-[#1B628F]">{ui.site}</p>
+            <p class="mt-0.5 text-[.95rem] leading-snug">{ui.siteText}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="mx-auto mt-6 max-w-md"><Switch name="hero" {...sw} /></div>
+  <p class="example mt-3 text-center">{ui.label}</p>
+</div>
+<script>
+  // Shows the difference once by itself, unless the visitor was quicker or prefers no motion.
+  const box = document.querySelector<HTMLElement>('[data-hero-phone]');
+  if (box && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const good = box.querySelector<HTMLInputElement>('input[value="good"]')!;
+    let touched = false;
+    box.addEventListener('pointerdown', () => { touched = true; });
+    box.addEventListener('focusin', () => { touched = true; });
+    const io = new IntersectionObserver((e) => {
+      if (!e[0].isIntersecting) return;
+      io.disconnect();
+      setTimeout(() => { if (!touched) good.checked = true; }, 2400);
+    }, { threshold: 0.45 });
+    io.observe(box.querySelector('.phone')!);
+  }
+</script>
