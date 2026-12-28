@@ -1,6 +1,6 @@
 ---
 title: Podaci o firmi
-description: Pravni i registracioni podaci firme Viktorious Global, registrovane u Srbiji.
+description: Pravni i registracioni podaci firme Viktorious Global iz Srbije.
 heading: Podaci o firmi
 lead: Viktorious AI nije posebna firma. To je deo firme Viktorious Global iz Srbije, pa su podaci isti.
 status: Registracioni podaci su privremeni dok se firma ne registruje u APR-u.

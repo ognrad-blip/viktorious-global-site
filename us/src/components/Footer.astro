@@ -33,7 +33,7 @@ const rows: [string, string][] = [
     </dl>
   </div>
   <div class="wrap flex flex-col gap-2 border-t border-line py-6 text-xs text-muted sm:flex-row sm:justify-between">
-    <p set:html={rich(`[Once registered: ${c.registry}]`)} />
+    <p>{c.registry}.</p>
     <p>© {new Date().getFullYear()} Viktorious Global. No tracking cookies.</p>
   </div>
 </footer>
