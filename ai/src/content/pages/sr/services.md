@@ -12,7 +12,7 @@ services:
     note: "Samostalno: brže porudžbine i manje telefoniranja. U kombinaciji: ovo je ulaz kroz koji podaci stižu do AI asistenata, automatizacije i dashboarda."
     link:
       label: Pogledajte primere u Studiju
-      href: /sr/studio/
+      href: studio:/sr/
     points:
       - title: Sajtovi, webshopovi, porudžbine i rezervacije
         text: Kupac sam bira proizvod ili termin, plaća ili potvrđuje, a vi dobijate gotovu porudžbinu bez prepisivanja sa telefona ili iz poruka.
@@ -30,7 +30,7 @@ services:
     note: "Samostalno: odgovor za nekoliko sekundi, u bilo koje doba. U kombinaciji: asistent prima zahtev, agent ga sprovodi kroz porudžbine, kalendar ili CRM, a čovek dobija samo ono što traži odluku."
     link:
       label: Pogledajte CHAT4U demo
-      href: /sr/studio/
+      href: studio:/sr/
     points:
       - title: Chat asistenti
         text: Na sajtu, Viberu, WhatsAppu i Instagramu. Odgovaraju na pitanja o proizvodima, cenama, radnom vremenu i statusu porudžbine, i primaju porudžbine i upite.

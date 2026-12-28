@@ -1,5 +1,5 @@
 // Viktorious AI: the second site in this repo. It has its own pages and texts
-// and shares components, styles, demos and company details with ../src.
+// and shares components, styles and company details with ../src.
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import { rehypePlaceholders } from '../src/lib/rehype-placeholders.mjs';

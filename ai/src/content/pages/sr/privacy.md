@@ -16,7 +16,7 @@ Ovo obaveštenje je sačinjeno tako da ispuni zahteve i Opšte uredbe EU o zašt
 
 ## Šta obrazac prikuplja
 
-**Upit za Viktorious AI:** ime, firma, funkcija, imejl, telefon, čime se firma bavi i koliko ljudi ima, šta želite da rešite, programi koje koristite, demo koji vam se dopao i kada želite da počnete.
+**Upit za Viktorious AI:** ime, firma, funkcija, imejl, telefon, čime se firma bavi i koliko ljudi ima, šta želite da rešite, programi koje koristite i kada želite da počnete.
 
 **Imejl i telefon:** ono što sami odlučite da mi pošaljete.
 
@@ -42,12 +42,6 @@ Ne prodajem podatke o ličnosti i ne koristim ih za reklamiranje.
 Ovo obaveštenje se odnosi na podatke koje mi šaljete preko ovog sajta. Kada za klijenta pravimo ili održavamo rešenje koje sadrži podatke o ljudima, te podatke obrađujemo u ime klijenta i po njegovim uputstvima, kao obrađivač, na osnovu pisanog ugovora o obradi podataka. Klijentovo obaveštenje o privatnosti govori tim ljudima kako se njihovi podaci koriste.
 
 > **Za pregled advokata:** obrazac ugovora o obradi podataka, i uslovi pod kojima dobavljači AI modela obrađuju podatke klijenata.
-
-## Demoi u Studiju
-
-Demoi se otvaraju na sopstvenim adresama, van ovog sajta. Ne unosite u njih prave podatke o ljudima.
-
-> **Za pregled advokata:** koje podatke svaki demo prikuplja, pre svega razgovori u demou CHAT4U, i da li svaki demo mora da ima svoje obaveštenje.
 
 ## Koliko dugo ih čuvam
 

@@ -9,6 +9,11 @@
       "source": "/",
       "destination": "/sr/",
       "permanent": false
+    },
+    {
+      "source": "/:lang(sr|en)/studio/",
+      "destination": "https://viktorious-studio.vercel.app/:lang/",
+      "permanent": false
     }
   ],
   "headers": [

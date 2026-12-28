@@ -18,12 +18,12 @@
     },
     {
       "source": "/sr/studio/",
-      "destination": "https://viktorious-ai.vercel.app/sr/studio/",
+      "destination": "https://viktorious-studio.vercel.app/sr/",
       "permanent": false
     },
     {
       "source": "/:lang(en|no)/studio/",
-      "destination": "https://viktorious-ai.vercel.app/en/studio/",
+      "destination": "https://viktorious-studio.vercel.app/en/",
       "permanent": false
     },
     {

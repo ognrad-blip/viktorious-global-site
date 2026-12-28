@@ -20,11 +20,12 @@ export const company = {
   domain: 'viktoriousgroup.com',
 };
 
-// Where the sites live now. Both become the real domains
-// (viktoriousgroup.com and ai.viktoriousgroup.com) once those are connected.
+// Where the sites live now. They become the real domains
+// (viktoriousgroup.com, ai.viktoriousgroup.com, studio.viktoriousgroup.com) once those are connected.
 export const siteUrls = {
   global: 'https://viktorious-group.vercel.app',
   ai: 'https://viktorious-ai.vercel.app', // also in the redirects in vercel.json and in links in src/content/pages
+  studio: 'https://viktorious-studio.vercel.app', // the demos; also in the redirects in vercel.json and ai/vercel.json
   us: 'https://viktorious-sales.vercel.app', // sales outsourcing for the US market; no domain chosen yet
 };
 
@@ -35,6 +36,7 @@ export const forms = {
   buyerRfq: '',
   manufacturer: '',
   ai: '', // Viktorious AI site
+  studio: '', // Viktorious Studio site
   us: '', // Viktorious Sales, US site
 };
 

@@ -42,18 +42,19 @@ templates, never fixed hex values, so both themes keep working.
 
 ## Viktorious Studio
 
-Viktorious Studio is part of Viktorious AI (`/studio` there). Each demo is one
-file in `src/content/studio/` (see the README there). The first three also show
-on that site's home page. Page text is in `ai/src/content/pages/<lang>/studio.md`.
+Viktorious Studio is its own site (`studio/`) that shows the demos. Each demo is
+one file in `src/content/studio/` (see the README there). Page text is in
+`studio/src/content/pages/<lang>/`, with the home page in `home.md`.
 
-## Three sites in this repo
+## Four sites in this repo
 
 - **Viktorious Group** (repo root, `src/`): sales, customer service and trade. `npm run dev`, `npm run build`.
-- **Viktorious AI** (`ai/`): AI solutions and Viktorious Studio, in Serbian (default) and English. `npm run dev:ai`, `npm run build:ai`, `npm run check:ai`. Its Vercel project uses `ai` as root directory.
+- **Viktorious AI** (`ai/`): AI solutions, in Serbian (default) and English. `npm run dev:ai`, `npm run build:ai`, `npm run check:ai`. Its Vercel project uses `ai` as root directory.
+- **Viktorious Studio** (`studio/`): the demos, in Serbian (default) and English. `npm run dev:studio`, `npm run build:studio`, `npm run check:studio`. Its Vercel project uses `studio` as root directory.
 - **Viktorious Sales** (`us/`): sales outsourcing for the US market, in American English only, without a language prefix in the address. `npm run dev:us`, `npm run build:us`, `npm run check:us`. Its Vercel project uses `us` as root directory. "Viktorious Sales" is a working name and no domain is chosen yet.
 
 Texts of the US site are in `us/src/content/pages/`. It has its own header, footer and page templates in `us/src/`, and shares the colours, fonts, a few small components and the company details with `src/`. The interactive track on its home page (who does which stage) is set by `track` in `home.md`.
 
-Pages and texts of the AI site are in `ai/src/`. Components, styles, company details (`src/data/site.ts`) and the Studio demos (`src/content/studio/`) are shared from `src/`, so a change there shows on both sites. Interface text used only on the AI site is in `src/i18n/ai.ts`. Norwegian drafts of the AI and Studio pages, not published, are in `ai/drafts/no/`.
+Pages and texts of the AI and Studio sites are in `ai/src/` and `studio/src/`. Components, styles and company details (`src/data/site.ts`) are shared from `src/`, so a change there shows on every site. Interface text used only on one of them is in `src/i18n/ai.ts` and `src/i18n/studio.ts`. Norwegian drafts, not published, are in `ai/drafts/no/` and `studio/drafts/no/`.
 
-The two sites link to each other through `siteUrls` in `src/data/site.ts`. When the real domains are connected, change them there, in the redirects in `vercel.json`, and in the Viktorious AI links in `src/content/pages/`.
+The sites link to each other through `siteUrls` in `src/data/site.ts`. When the real domains are connected, change them there, in the redirects in `vercel.json` and `ai/vercel.json`, and in the Viktorious AI links in `src/content/pages/`.

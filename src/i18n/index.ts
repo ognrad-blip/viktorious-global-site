@@ -6,18 +6,19 @@
 // docs/translations.md.
 
 import { aiUi } from './ai';
+import { studioUi } from './studio';
 
 export type Lang = 'en' | 'no' | 'sr';
 
-// The repo builds three sites from the same components: Viktorious Group (this
-// folder), Viktorious AI (ai/) and Viktorious Sales for the US market (us/, English
-// only, no language prefix in the address). The astro.config.mjs in ai/ and us/
-// sets PUBLIC_SITE. See README.md.
-export type SiteId = 'global' | 'ai' | 'us';
+// The repo builds four sites from the same components: Viktorious Group (this
+// folder), Viktorious AI (ai/), Viktorious Studio (studio/) and Viktorious Sales for the US market (us/, English
+// only, no language prefix in the address). The astro.config.mjs in each
+// of those folders sets PUBLIC_SITE. See README.md.
+export type SiteId = 'global' | 'ai' | 'studio' | 'us';
 const siteEnv = import.meta.env.PUBLIC_SITE;
-export const site: SiteId = siteEnv === 'ai' || siteEnv === 'us' ? siteEnv : 'global';
-export const langs: Lang[] = site === 'us' ? ['en'] : site === 'ai' ? ['sr', 'en'] : ['en', 'no', 'sr'];
-export const defaultLang: Lang = site === 'us' ? 'en' : site === 'ai' ? 'sr' : 'no';
+export const site: SiteId = siteEnv === 'ai' || siteEnv === 'studio' || siteEnv === 'us' ? siteEnv : 'global';
+export const langs: Lang[] = site === 'us' ? ['en'] : site === 'ai' || site === 'studio' ? ['sr', 'en'] : ['en', 'no', 'sr'];
+export const defaultLang: Lang = site === 'us' ? 'en' : site === 'ai' || site === 'studio' ? 'sr' : 'no';
 
 // <html lang>: Norwegian Bokmål, Serbian in Latin script.
 export const htmlLang: Record<Lang, string> = { en: 'en', no: 'nb', sr: 'sr-Latn' };
@@ -762,6 +763,7 @@ export const t = (lang: Lang): Ui => ui[lang];
 
 export function navFor(lang: Lang) {
   if (site === 'ai') return aiNavFor(lang);
+  if (site === 'studio') return studioNavFor(lang);
   const n = ui[lang].nav;
   return [
     { href: `/${lang}/sales/`, label: n.sales },
@@ -777,15 +779,24 @@ function aiNavFor(lang: Lang) {
   return [
     { href: `/${lang}/services/`, label: n.services },
     { href: `/${lang}/examples/`, label: n.examples },
-    { href: `/${lang}/studio/`, label: n.studio },
     { href: `/${lang}/team/`, label: n.team },
+    { href: `/${lang}/contact/`, label: n.contact },
+  ];
+}
+
+function studioNavFor(lang: Lang) {
+  const n = studioUi[lang].nav;
+  return [
+    { href: `/${lang}/#demos`, label: n.demos },
+    { href: `/${lang}/#trades`, label: n.trades },
+    { href: `/${lang}/#how`, label: n.how },
     { href: `/${lang}/contact/`, label: n.contact },
   ];
 }
 
 // The footer lists every page, including the ones under trade.
 export function footerNavFor(lang: Lang) {
-  if (site === 'ai') return [...aiNavFor(lang), { href: `/${lang}/company/`, label: ui[lang].nav.company }];
+  if (site === 'ai' || site === 'studio') return [...navFor(lang), { href: `/${lang}/company/`, label: ui[lang].nav.company }];
   const n = ui[lang].nav;
   return [
     { href: `/${lang}/sales/`, label: n.sales },
@@ -802,5 +813,6 @@ export function footerNavFor(lang: Lang) {
 // What the shared header, footer and page title need to know about the current site.
 export function brandFor(lang: Lang) {
   if (site === 'ai') return { name: 'Viktorious AI', homeAria: aiUi[lang].homeAria, tagline: aiUi[lang].tagline, contactAnchor: 'project' };
+  if (site === 'studio') return { name: 'Viktorious Studio', homeAria: studioUi[lang].homeAria, tagline: studioUi[lang].tagline, contactAnchor: 'project' };
   return { name: 'Viktorious Group', homeAria: ui[lang].homeAria, tagline: ui[lang].footer.tagline, contactAnchor: 'sales' };
 }

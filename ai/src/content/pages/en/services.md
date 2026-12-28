@@ -12,7 +12,7 @@ services:
     note: "On its own: faster orders and fewer calls. Combined: this is the entry point that feeds the AI assistants, the automation and the dashboards."
     link:
       label: See examples in the Studio
-      href: /en/studio/
+      href: studio:/en/
     points:
       - title: Websites, online shops, orders and bookings
         text: The customer picks the product or time slot, pays or confirms, and you get a finished order without copying it from a phone call or a message.
@@ -30,7 +30,7 @@ services:
     note: "On its own: an answer within seconds, at any hour. Combined: the assistant takes the request, the agent carries it through orders, calendar or CRM, and a person only gets what needs a decision."
     link:
       label: See the CHAT4U demo
-      href: /en/studio/
+      href: studio:/en/
     points:
       - title: Chat assistants
         text: On your website, WhatsApp, Messenger and Instagram. They answer questions about products, prices, opening hours and order status, and take orders and enquiries.

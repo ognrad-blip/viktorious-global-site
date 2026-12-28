@@ -3,6 +3,7 @@ import { companyFor, siteUrls } from '../data/site';
 import { langFromUrl, footerNavFor, brandFor, site, t } from '../i18n';
 import { rich } from '../lib/text';
 import { aiUi } from '../i18n/ai';
+import { studioUi } from '../i18n/studio';
 import Logo from './Logo.astro';
 const year = new Date().getFullYear();
 const lang = langFromUrl(Astro.url);
@@ -28,6 +29,9 @@ const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
         <p class="mt-5 max-w-xs text-sm leading-relaxed text-fjord-100/75">{brandFor(lang).tagline}</p>
         {site === 'global' && <p class="mt-4 max-w-xs text-sm leading-relaxed text-fjord-100/75">{f.aiNote} <a class="underline underline-offset-4 transition-colors hover:text-white" href={`${siteUrls.ai}/${lang === 'sr' ? 'sr' : 'en'}/`}>Viktorious AI</a>.</p>}
         {site === 'ai' && <p class="mt-4 max-w-xs text-sm leading-relaxed text-fjord-100/75">{aiUi[lang].partOf} <a class="underline underline-offset-4 transition-colors hover:text-white" href={`${siteUrls.global}/${lang}/`}>Viktorious Group</a>.</p>}
+        {site === 'ai' && <p class="mt-4 max-w-xs text-sm leading-relaxed text-fjord-100/75">{aiUi[lang].studioNote} <a class="underline underline-offset-4 transition-colors hover:text-white" href={`${siteUrls.studio}/${lang}/`}>Viktorious Studio</a>.</p>}
+        {site === 'studio' && <p class="mt-4 max-w-xs text-sm leading-relaxed text-fjord-100/75">{studioUi[lang].aiNote} <a class="underline underline-offset-4 transition-colors hover:text-white" href={`${siteUrls.ai}/${lang}/`}>Viktorious AI</a>.</p>}
+        {site === 'studio' && <p class="mt-4 max-w-xs text-sm leading-relaxed text-fjord-100/75">{studioUi[lang].partOf} <a class="underline underline-offset-4 transition-colors hover:text-white" href={`${siteUrls.global}/${lang}/`}>Viktorious Group</a>.</p>}
       </div>
       <div class="md:col-span-2">
         <p class="eyebrow">{f.site}</p>
