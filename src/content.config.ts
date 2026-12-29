@@ -92,4 +92,13 @@ const studio = defineCollection({
   schema: studioSchema,
 });
 
-export const collections = { pages, studio };
+// Terms, cookie policy and refund policy: one text per language, shown on all
+// five sites. Links between them are relative (../privacy/), so they work with
+// and without a language in the address.
+export const legalFrom = (base: string) => defineCollection({
+  loader: glob({ pattern: '*/*.md', base }),
+  schema: z.object({ title: z.string(), description: z.string(), heading: z.string(), lead: z.string(), status: z.string() }),
+});
+const legal = legalFrom('./src/content/legal');
+
+export const collections = { pages, studio, legal };

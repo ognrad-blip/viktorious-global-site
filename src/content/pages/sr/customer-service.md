@@ -1,8 +1,8 @@
 ---
 title: Korisnička podrška na norveškom
-description: Korisnička podrška za norveške firme telefonom, imejlom, četom i na društvenim mrežama, iz Srbije, po srpskim cenama, uz jednu kontakt osobu koja govori norveški.
+description: Korisnička podrška za norveške firme telefonom, imejlom, četom i na društvenim mrežama, iz Srbije, uz srpski nivo troškova i jednu kontakt osobu koja govori norveški.
 heading: Korisnička podrška na norveškom, iz Srbije.
-lead: Odgovaramo vašim kupcima telefonom, imejlom, četom i na društvenim mrežama, kao deo vaše firme. Posao radi naš tim u Srbiji, po srpskim cenama, a ja sam vaša kontakt osoba, na norveškom.
+lead: Odgovaramo vašim kupcima telefonom, imejlom, četom i na društvenim mrežama, kao deo vaše firme. Posao radi naš tim u Srbiji, uz srpski nivo troškova, a ja sam vaša kontakt osoba, na norveškom.
 whatHeading: Šta preuzimamo.
 startHeading: Četiri koraka. Upoznajete nas pre nego što odlučite.
 items:
@@ -27,14 +27,14 @@ steps:
     text: Šta preuzimamo, ko radi, radno vreme i kako plaćate, prilagođeno vašoj firmi. Ni na šta se ne obavezujete dok ne kažete da.
   - title: Početak rada
     text: Upoznajemo vaše proizvode, sisteme i način komunikacije. Šablone odgovora i procedure odobravate vi pre nego što odgovorimo i jednom kupcu. Onda krećemo, a ja ostajem vaša kontakt osoba.
-guarantee: Plaćate po srpskim cenama. Cene nisu na sajtu. Posle prvog sastanka dobijate pisanu ponudu prilagođenu vašoj firmi.
+guarantee: Posao se radi u Srbiji, uz srpski nivo troškova. Cene nisu na sajtu. Posle prvog sastanka dobijate pisanu ponudu prilagođenu vašoj firmi.
 compare:
   heading: "Svoji zaposleni u korisničkoj podršci, ili mi?"
   columns: ["Svoji zaposleni", "Viktorious Group"]
   rows:
     - label: "Trošak"
       hire: "Norveška plata za svaku osobu."
-      me: "Za otprilike trošak jedne osobe u Norveškoj dobijate tim sa vođom."
+      me: "Pisana cena za posao koji vam treba, uz srpski nivo troškova."
     - label: "Početak"
       hire: "Oglas, razgovori, otkazni rok i obuka pre nego što prvi kupac dobije odgovor."
       me: "Tim već postoji. Treba samo da naučimo vaše proizvode i procedure."
@@ -43,7 +43,7 @@ compare:
       me: "Norveški kao maternji jezik u vođstvu, a tim intervjuišete pre nego što odlučite."
     - label: "Odmor i bolovanje"
       hire: "Red čekanja raste."
-      me: "Na poslu je više ljudi, pa uvek neko može da preuzme."
+      me: "Više ljudi poznaje posao, pa drugi mogu da uskoče."
     - label: "Energija"
       hire: "Ista pitanja iz dana u dan iscrpe jednu osobu."
       me: "Posao se deli, pa odgovori ostaju sveži."

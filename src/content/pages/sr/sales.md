@@ -19,7 +19,7 @@ items:
   - title: Posao do potpisa
     text: Ako biste radije prepustili nama, vodimo pregovore sve do potpisanog ugovora. U Norveškoj se Åsmund lično sastaje sa vašim kupcima.
   - title: Praćenje i prodajni proces
-    text: Svaki kontakt ima sledeći korak i nekog ko je za njega zadužen, tako da ništa ne propadne. Radimo u vašem CRM-u ili vam pomažemo da ga uvedete.
+    text: Svaki kontakt ima sledeći korak i nekog ko je za njega zadužen, tako da je jasno šta je sledeće. Radimo u vašem CRM-u ili vam pomažemo da ga uvedete.
 steps:
   - title: Besplatan prvi sastanak
     text: Kažete mi šta prodajete, ko su vam kupci i gde prodaja danas zapinje. Ne prihvatamo svakoga. Na prvom sastanku vidimo da li odgovaramo jedni drugima i dogovaramo osnovu saradnje pre nego što bilo šta počne.
@@ -36,7 +36,7 @@ compare:
   rows:
     - label: "Trošak"
       hire: "Norveška plata za jednu osobu."
-      me: "Za otprilike isti trošak dobijate tim sa vođom."
+      me: "Pisana cena za posao koji vam treba, uz srpski nivo troškova."
     - label: "Početak"
       hire: "Oglas, razgovori, otkazni rok i obuka pre prvog poziva."
       me: "Tim već postoji. Treba samo da naučimo vaš proizvod."
@@ -45,7 +45,7 @@ compare:
       me: "Norveški kao maternji jezik u vođstvu, a tim intervjuišete pre nego što odlučite."
     - label: "Odmor i bolovanje"
       hire: "Posao stoji."
-      me: "Na poslu je više ljudi, pa uvek neko može da preuzme."
+      me: "Više ljudi poznaje posao, pa drugi mogu da uskoče."
     - label: "Energija"
       hire: "Jedna osoba se iscrpi od istih razgovora iz dana u dan."
       me: "Posao se deli, pa razgovori ostaju sveži."

@@ -27,14 +27,14 @@ steps:
     text: Hva vi skal håndtere, hvem som gjør det, åpningstider og hvordan dere betaler, tilpasset bedriften deres. Dere er ikke bundet til noe før dere har sagt ja.
   - title: Oppstart
     text: Vi setter oss inn i produktene, systemene og tonen deres. Svarmaler og rutiner godkjenner dere før vi svarer en eneste kunde. Så setter vi i gang, og jeg er kontaktpersonen deres.
-guarantee: Dere betaler priser på serbisk nivå. Prisene står ikke på nettsiden. Etter det første møtet får dere et skriftlig tilbud tilpasset bedriften deres.
+guarantee: Arbeidet gjøres i Serbia, med serbisk kostnadsnivå. Prisene står ikke på nettsiden. Etter det første møtet får dere et skriftlig tilbud tilpasset bedriften deres.
 compare:
   heading: "Egne ansatte i kundeservice, eller oss?"
   columns: ["Egne ansatte", "Viktorious Group"]
   rows:
     - label: "Kostnad"
       hire: "Norsk lønn for hver person."
-      me: "Omtrent kostnaden for én person i Norge gir dere et team med en leder."
+      me: "En skriftlig pris for arbeidet dere trenger, gjort med serbisk kostnadsnivå."
     - label: "Oppstart"
       hire: "Utlysning, intervjuer, oppsigelsestid og opplæring før første kunde får svar."
       me: "Teamet finnes allerede. Vi trenger bare å lære produktene og rutinene deres."
@@ -43,7 +43,7 @@ compare:
       me: "Norsk morsmål i ledelsen, og dere intervjuer teamet før dere bestemmer dere."
     - label: "Ferie og sykdom"
       hire: "Køen vokser."
-      me: "Flere folk på oppdraget, så noen kan alltid ta over."
+      me: "Flere kjenner oppdraget, så andre kan tre inn."
     - label: "Energi"
       hire: "De samme spørsmålene dag etter dag sliter ut én person."
       me: "Arbeidet deles, så svarene holder seg friske."

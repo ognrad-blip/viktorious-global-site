@@ -12,10 +12,6 @@ Rukovalac je [Poslovno ime firme], [Adresa sedišta, poštanski broj, mesto], Sr
 
 Ovo obaveštenje je sačinjeno tako da ispuni zahteve i Opšte uredbe EU o zaštiti podataka ([GDPR, Uredba (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)), koja se u Norveškoj primenjuje na osnovu Sporazuma o Evropskom ekonomskom prostoru, i *Zakona o zaštiti podataka o ličnosti* (*Službeni glasnik RS*, br. 87/2018).
 
-> **Za pregled advokata:** Resend obrađuje podatke u SAD, pa treba proveriti osnov za taj prenos.
-
-> **Za pregled advokata:** da li je potreban predstavnik u EU/EEP prema članu 27 GDPR-a, i koji osnov za prenos važi za podatke koji se šalju između Srbije i EEP.
-
 ## Šta obrazac prikuplja
 
 **Zahtev za besplatan pregled:** ime firme, mesto i telefon ili imejl. Da bismo uradili pregled, gledamo ono što je o firmi već javno na internetu.
@@ -24,7 +20,11 @@ Ovo obaveštenje je sačinjeno tako da ispuni zahteve i Opšte uredbe EU o zašt
 
 **Imejl i telefon:** ono što sami odlučite da mi pošaljete.
 
-Ne koristim kolačiće za praćenje. Ako se doda analitika posećenosti, biće bez kolačića i neće vas identifikovati. Ako promenite svetli ili tamni izgled sajta, taj izbor se čuva u vašem pregledaču da bi ga sajt zapamtio. Ne šalje se meni i ne koristi se za vašu identifikaciju.
+**Poseta sajtu:** hosting servis obrađuje tehničke podatke, kao što su IP adresa, strana koju otvarate i vrsta pregledača, da bi vam prikazao strane i da bi sajt bio bezbedan. Ne koristim ih za utvrđivanje vašeg identiteta.
+
+Sami odlučujete šta ćete mi poslati. Bez broja telefona ili imejl adrese ne mogu da odgovorim. O vama ne donosim automatizovane odluke.
+
+Ne koristim kolačiće za praćenje. Ako se doda analitika posećenosti, biće bez kolačića i neće vas identifikovati. Šta sajt čuva u vašem pregledaču, piše u [politici kolačića](../cookies/).
 
 ## Zašto ih koristim, i pravni osnov
 
@@ -32,6 +32,7 @@ Ne koristim kolačiće za praćenje. Ako se doda analitika posećenosti, biće b
 | --- | --- |
 | Odgovor na vaš upit i izrada besplatnog pregleda | Radnje preduzete na vaš zahtev pre zaključenja ugovora (član 6 stav 1 tačka b GDPR-a; član 12 stav 1 tačka 2 Zakona o zaštiti podataka o ličnosti) |
 | Nastavak postojećeg poslovnog kontakta | Legitimni interes za vođenje mog posla (član 6 stav 1 tačka f GDPR-a; član 12 stav 1 tačka 6 Zakona) |
+| Prikaz sajta i njegova bezbednost | Legitimni interes da sajt radi (član 6 stav 1 tačka f GDPR-a; član 12 stav 1 tačka 6 Zakona) |
 | Čuvanje evidencija koje zakon propisuje | Zakonska obaveza (član 6 stav 1 tačka c GDPR-a; član 12 stav 1 tačka 3 Zakona) |
 
 ## Ko ih prima
@@ -40,6 +41,10 @@ Ne koristim kolačiće za praćenje. Ako se doda analitika posećenosti, biće b
 - **Pružaoci usluga** koji za mene obrađuju podatke: servis koji nam prosleđuje zahtev imejlom ([Resend](https://resend.com/legal/privacy-policy)), imejl ([Google Workspace ili Zoho, nije još odlučeno]) i hosting sajta (Vercel).
 
 Ne prodajem podatke o ličnosti i ne koristim ih za reklamiranje.
+
+## Gde se obrađuju
+
+U Srbiji, Norveškoj i EU, i kod pružalaca usluga koji podatke mogu da obrađuju i u SAD. Pravni osnov za prenos između ovih zemalja: [biće naveden pre nego što obrasci počnu da rade].
 
 ## Koliko dugo ih čuvam
 
@@ -59,4 +64,4 @@ Pritužbu možete da podnesete organu za zaštitu podataka u zemlji u kojoj živ
 
 ## Izmene
 
-Poslednja izmena: [datum]. Ako izmenim ovo obaveštenje, nova verzija biće objavljena ovde.
+Poslednja izmena: 29. decembar 2026. Ako izmenim ovo obaveštenje, nova verzija biće objavljena ovde.

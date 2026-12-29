@@ -19,7 +19,7 @@ items:
   - title: Vi tar salget i mål
     text: Vil dere heller overlate det til oss, fører vi dialogen helt frem til signert avtale. I Norge møter Åsmund kundene deres ansikt til ansikt.
   - title: Oppfølging og salgspipeline
-    text: Hvert lead får et neste steg og en ansvarlig, så ingenting faller mellom to stoler. Vi jobber i CRM-systemet deres, eller hjelper dere med å sette opp et.
+    text: Hvert lead får et neste steg og en ansvarlig, så det er klart hva som skjer videre. Vi jobber i CRM-systemet deres, eller hjelper dere med å sette opp et.
 steps:
   - title: Et gratis første møte
     text: Dere forteller hva dere selger, hvem kundene er og hvor salgsarbeidet stopper opp i dag. Vi sier ikke ja til alle. I det første møtet finner vi ut om vi passer for hverandre, og vi blir enige om grunnlaget for samarbeidet før noe arbeid starter.
@@ -36,7 +36,7 @@ compare:
   rows:
     - label: "Kostnad"
       hire: "Norsk lønn for én person."
-      me: "Omtrent samme kostnad gir dere et team med en leder."
+      me: "En skriftlig pris for arbeidet dere trenger, gjort med serbisk kostnadsnivå."
     - label: "Oppstart"
       hire: "Utlysning, intervjuer, oppsigelsestid og opplæring før første samtale."
       me: "Teamet finnes allerede. Vi trenger bare å lære produktet deres."
@@ -45,7 +45,7 @@ compare:
       me: "Norsk morsmål i ledelsen, og dere intervjuer teamet før dere bestemmer dere."
     - label: "Ferie og sykdom"
       hire: "Arbeidet stopper opp."
-      me: "Flere folk på oppdraget, så noen kan alltid ta over."
+      me: "Flere kjenner oppdraget, så andre kan tre inn."
     - label: "Energi"
       hire: "Én person blir sliten av de samme samtalene dag etter dag."
       me: "Arbeidet deles, så samtalene holder seg friske."

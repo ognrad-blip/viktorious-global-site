@@ -12,15 +12,17 @@ Rukovalac je [Poslovno ime firme], [Adresa sedišta, poštanski broj, mesto], Sr
 
 Ovo obaveštenje je sačinjeno tako da ispuni zahteve i Opšte uredbe EU o zaštiti podataka ([GDPR, Uredba (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)), koja se u Norveškoj primenjuje na osnovu Sporazuma o Evropskom ekonomskom prostoru, i *Zakona o zaštiti podataka o ličnosti* (*Službeni glasnik RS*, br. 87/2018).
 
-> **Za pregled advokata:** da li je potreban predstavnik u EU/EEP prema članu 27 GDPR-a, i koji osnov za prenos važi za podatke koji se šalju između Srbije i EEP.
-
 ## Šta obrazac prikuplja
 
-**Upit za Viktorious AI:** ime, firma, funkcija, imejl, telefon, čime se firma bavi i koliko ljudi ima, šta želite da rešite, programi koje koristite i kada želite da počnete.
+**Upit za Viktorious AI:** ime, firma, imejl, telefon ako ga navedete, čime se firma bavi, šta želite da rešite i, ako želite, programi koje koristite i kada biste da počnete.
 
 **Imejl i telefon:** ono što sami odlučite da mi pošaljete.
 
-Ne koristim kolačiće za praćenje. Ako se doda analitika posećenosti, biće bez kolačića i neće vas identifikovati. Ako promenite svetli ili tamni izgled sajta, taj izbor se čuva u vašem pregledaču da bi ga sajt zapamtio. Ne šalje se meni i ne koristi se za vašu identifikaciju.
+**Poseta sajtu:** hosting servis obrađuje tehničke podatke, kao što su IP adresa, strana koju otvarate i vrsta pregledača, da bi vam prikazao strane i da bi sajt bio bezbedan. Ne koristim ih za utvrđivanje vašeg identiteta.
+
+Sami odlučujete šta ćete mi poslati. Bez broja telefona ili imejl adrese ne mogu da odgovorim. O vama ne donosim automatizovane odluke.
+
+Ne koristim kolačiće za praćenje. Ako se doda analitika posećenosti, biće bez kolačića i neće vas identifikovati. Šta sajt čuva u vašem pregledaču, piše u [politici kolačića](../cookies/).
 
 ## Zašto ih koristim, i pravni osnov
 
@@ -28,6 +30,7 @@ Ne koristim kolačiće za praćenje. Ako se doda analitika posećenosti, biće b
 | --- | --- |
 | Odgovor na vaš upit i priprema ponude ili sastanka | Radnje preduzete na vaš zahtev pre zaključenja ugovora (član 6 stav 1 tačka b GDPR-a; član 12 stav 1 tačka 2 Zakona o zaštiti podataka o ličnosti) |
 | Nastavak postojećeg poslovnog kontakta | Legitimni interes za vođenje mog posla (član 6 stav 1 tačka f GDPR-a; član 12 stav 1 tačka 6 Zakona) |
+| Prikaz sajta i njegova bezbednost | Legitimni interes da sajt radi (član 6 stav 1 tačka f GDPR-a; član 12 stav 1 tačka 6 Zakona) |
 | Čuvanje evidencija koje zakon propisuje | Zakonska obaveza (član 6 stav 1 tačka c GDPR-a; član 12 stav 1 tačka 3 Zakona) |
 
 ## Ko ih prima
@@ -41,7 +44,9 @@ Ne prodajem podatke o ličnosti i ne koristim ih za reklamiranje.
 
 Ovo obaveštenje se odnosi na podatke koje mi šaljete preko ovog sajta. Kada za klijenta pravimo ili održavamo rešenje koje sadrži podatke o ljudima, te podatke obrađujemo u ime klijenta i po njegovim uputstvima, kao obrađivač, na osnovu pisanog ugovora o obradi podataka. Klijentovo obaveštenje o privatnosti govori tim ljudima kako se njihovi podaci koriste.
 
-> **Za pregled advokata:** obrazac ugovora o obradi podataka, i uslovi pod kojima dobavljači AI modela obrađuju podatke klijenata.
+## Gde se obrađuju
+
+U Srbiji, Norveškoj i EU, i kod pružalaca usluga koji podatke mogu da obrađuju i u SAD. Pravni osnov za prenos između ovih zemalja: [biće naveden pre nego što obrasci počnu da rade].
 
 ## Koliko dugo ih čuvam
 
@@ -61,4 +66,4 @@ Pritužbu možete da podnesete organu za zaštitu podataka u zemlji u kojoj živ
 
 ## Izmene
 
-Poslednja izmena: [datum]. Ako izmenim ovo obaveštenje, nova verzija biće objavljena ovde.
+Poslednja izmena: 29. decembar 2026. Ako izmenim ovo obaveštenje, nova verzija biće objavljena ovde.

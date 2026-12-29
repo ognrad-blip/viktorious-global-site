@@ -1,6 +1,6 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
-import { pageSchema, studioSchema } from '../../src/content.config';
+import { legalFrom, pageSchema, studioSchema } from '../../src/content.config';
 
 // Paths are relative to the studio/ folder. The demo files are in ../src/content/studio.
 const pages = defineCollection({
@@ -12,4 +12,5 @@ const studio = defineCollection({
   schema: studioSchema,
 });
 
-export const collections = { pages, studio };
+const legal = legalFrom('../src/content/legal');
+export const collections = { pages, studio, legal };

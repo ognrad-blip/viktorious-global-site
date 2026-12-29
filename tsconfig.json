@@ -7,6 +7,8 @@
   "exclude": [
     "dist",
     "ai",
+    "studio",
+    "brend",
     "us"
   ]
 }

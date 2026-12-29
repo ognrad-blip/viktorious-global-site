@@ -9,6 +9,7 @@ before launch. The draft status is not shown on the public pages.
 | What | File |
 | --- | --- |
 | Page text (headlines, tiles, steps, FAQ, body) | `src/content/pages/no/*.md`, `src/content/pages/sr/*.md` |
+| Terms, cookies, cancellation and refunds (added 29 Dec 2026) | `src/content/legal/no/*.md`, `src/content/legal/sr/*.md` |
 | Short interface text (menu, buttons, section headings, footer, form field lists) | `src/i18n/index.ts` (`no` and `sr` blocks) |
 | Company details (one place for all languages) | `src/data/site.ts` |
 

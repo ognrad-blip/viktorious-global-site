@@ -35,7 +35,8 @@ names `fjord`, `paper` and `stone` are kept from the earlier light design.
 There is also a light theme in browns (`#2B1B16`, `#4A2C24`, `#704A35`, `#A77850`,
 `#BCA38A`, `#E3D2BD`), set in the same file under `:root[data-theme="light"]`.
 Visitors switch with the sun/moon button in the header (in the menu on phones).
-Dark is the default; the choice is kept in the browser's localStorage. In the
+Dark is the default; the choice is kept in the browser's
+sessionStorage until the tab closes, so the sites need no cookie banner. In the
 light theme the closing call to action and the footer stay dark brown (`.inverse`).
 Use the colour tokens (`text-fjord`, `bg-elev`, `text-accent-ink`...) in new
 templates, never fixed hex values, so both themes keep working.
@@ -45,6 +46,14 @@ templates, never fixed hex values, so both themes keep working.
 Viktorious Studio is its own site (`studio/`) that shows the demos. Each demo is
 one file in `src/content/studio/` (see the README there). Page text is in
 `studio/src/content/pages/<lang>/`, with the home page in `home.md`.
+
+## Legal pages
+
+- Terms, cookie policy, and cancellation and refund policy: `src/content/legal/<lang>/`. One text per language, shown on all five sites. Links to all four legal pages are in every footer (`src/components/LegalLinks.astro`).
+- Privacy notice: one per site, in its `content/pages/`, because each site collects different things. When a form changes, change the notice and `docs/forms.md` too.
+- All of them are drafts until a lawyer has read them. Change the "Last updated" date when you change a text.
+- Nothing may be stored in the visitor's browser, and nothing loaded from another company, before the visitor asks for it. Something that needs consent (analytics with cookies, an embedded map or video that loads by itself) also needs a consent question first.
+- Where the photos come from: `docs/images.md`.
 
 ## Five sites in this repo
 

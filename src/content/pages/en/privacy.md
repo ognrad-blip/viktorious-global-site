@@ -12,19 +12,21 @@ The controller is [Legal name of the company], [Seat address, postcode, city], S
 
 This notice is written to meet both the EU General Data Protection Regulation ([GDPR, Regulation (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)), which applies in Norway through the EEA Agreement, and Serbia's *Zakon o zaštiti podataka o ličnosti* (Law on Personal Data Protection, *Službeni glasnik RS* 87/2018).
 
-> **For lawyer review:** whether an EU/EEA representative is needed under GDPR Article 27, and which transfer mechanism applies to data sent between Serbia and the EEA.
-
 ## What the forms collect
 
-**Sales or customer service enquiry:** name, company, role, email, phone, what you need help with, what you sell and who your customers are, channels, rough volumes and when you would like to start.
+**Sales or customer service enquiry:** name, company, email, phone if you give it, what you need help with, what you sell and who your customers are, channels, rough volumes and, if you like, when you want to start.
 
-**Buyer request for quote:** name, company, role, email, phone, country, a description of what you need, volumes, any files you upload (drawings, specifications), and whether you need an NDA.
+**Buyer request for quote:** name, company, country, email, phone if you give it, a description of what you need, volumes, any files you upload (drawings, specifications), and whether you need an NDA.
 
-**Manufacturer enquiry:** name, company, PIB, role, email, phone, products, certificates and the market you are interested in.
+**Manufacturer enquiry:** name, company, email, phone if you give it, products, certificates and the market you are interested in.
 
 **Email and phone:** whatever you choose to send me.
 
-I do not use tracking cookies. If analytics are added, they will be cookieless and will not identify you. If you switch between the light and dark look of the site, that choice is saved in your own browser so the site remembers it. It is not sent to me and it is not used to identify you.
+**Visiting the site:** the hosting service handles technical data, such as your IP address, the page you open and the type of browser, to show you the pages and keep them secure. I do not use it to find out who you are.
+
+You decide what you send me. Without a phone number or an email address I cannot answer. I make no automated decisions about you.
+
+I do not use tracking cookies. If analytics are added, they will be cookieless and will not identify you. What the site stores in your browser is listed in the [cookie policy](../cookies/).
 
 ## Why I use it, and the legal basis
 
@@ -33,6 +35,7 @@ I do not use tracking cookies. If analytics are added, they will be cookieless a
 | Answering your enquiry and preparing a quote, shortlist or meeting | Steps taken at your request before entering into a contract (GDPR Art. 6(1)(b); the equivalent basis in the Serbian law) |
 | Passing a buyer's request to suitable factories | Steps at your request (Art. 6(1)(b)); I tell you before your files go to a factory |
 | Following up on an existing business contact | Legitimate interest in running my business (Art. 6(1)(f)) |
+| Showing the site and keeping it secure | Legitimate interest in a site that works (Art. 6(1)(f)) |
 | Keeping records required by law | Legal obligation (Art. 6(1)(c)) |
 
 ## Who receives it
@@ -48,7 +51,9 @@ I do not sell personal data or use it for advertising.
 
 This notice covers the data you send me through this website. When we run sales or customer service for a client, we handle that client's customer data on the client's behalf and on their instructions, as their data processor, under a written data processing agreement. The client's own privacy notice tells their customers how that data is used.
 
-> **For lawyer review:** the data processing agreement template, and the transfer mechanism for client data handled in Serbia, which is outside the EEA.
+## Where it is processed
+
+In Serbia, Norway and the EU, and with service providers that may also process data in the United States. The legal basis for transfers between these countries is [to be confirmed before the forms open].
 
 ## How long I keep it
 
@@ -68,4 +73,4 @@ You can complain to the data protection authority where you live or work:
 
 ## Changes
 
-Last updated: [date]. If I change this notice, the new version will be posted here.
+Last updated: 29 December 2026. If I change this notice, the new version will be posted here.

@@ -9,7 +9,7 @@ const { eyebrow, heading, lead, status } = Astro.props;
   <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-white/15 to-transparent"></div>
   <div class="wrap hero-in relative pt-20 pb-20 md:pt-32 md:pb-28">
     {eyebrow ? <p class="eyebrow">{eyebrow}</p> : <span />}
-    <h1 class="display mt-6 max-w-5xl text-[2.5rem] sm:text-6xl lg:text-[4.5rem]" set:html={rich(heading)} />
+    <h1 class="display mt-6 max-w-5xl text-[clamp(1.75rem,10.2vw,2.5rem)] break-words sm:text-6xl lg:text-[4.5rem]" set:html={rich(heading)} />
     {lead ? <p class="mt-8 max-w-2xl text-lg leading-relaxed text-fjord-100/85 sm:text-xl" set:html={rich(lead)} /> : <span />}
     {status && <p class="status-pill"><span aria-hidden="true">●</span>{status}</p>}
     <div><slot /></div>

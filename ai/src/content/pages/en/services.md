@@ -2,13 +2,13 @@
 title: Services
 description: Websites, AI assistants and agents, business automation, data and custom solutions. Srdjan's team builds them, I find the solution to your problem and stay your one contact.
 heading: Seven areas. We start where you lose the most time.
-lead: Srdjan's team brings the AI expertise and the engineering, I bring creative solutions to your company's real problems. Each service works on its own, but the biggest savings come when we combine them, so AI takes over the routine and you and your people do what AI cannot.
+lead: Srdjan's team brings the AI expertise and the engineering, I bring creative solutions to your company's real problems. Each service works on its own, but they do more when we combine them, so AI takes over the routine and you and your people do what AI cannot.
 services:
   - id: web
     tag: Web and digital products
     title: The base everything else is built on.
     summary: Websites, online shops, ordering and booking systems, custom web and mobile apps.
-    lead: A website or app is where customers find you, order and book. Built well, work that is done today by phone, message and paper moves to a system that runs by itself, day and night.
+    lead: A website or app is where customers find you, order and book. Built well, work that is done today by phone, message and paper moves to a system that also runs outside working hours.
     note: "On its own: faster orders and fewer calls. Combined: this is the entry point that feeds the AI assistants, the automation and the dashboards."
     link:
       label: See examples in the Studio
@@ -24,10 +24,10 @@ services:
         text: An existing site that is slow or hard to find on Google is fixed so it gets found more easily and more visitors become customers.
   - id: assistants
     tag: AI assistants and agents
-    title: Someone who always answers, replies and gets it done.
+    title: Someone who answers, replies and takes on the routine work.
     summary: Chat and voice assistants, AI agents that finish tasks on their own, and an internal assistant for staff.
     lead: An assistant talks to people, an agent does the work in your systems. Together they take over the repeated questions and the tasks done the same way every day, so nobody has to drop what they are doing to answer a phone or a message.
-    note: "On its own: an answer within seconds, at any hour. Combined: the assistant takes the request, the agent carries it through orders, calendar or CRM, and a person only gets what needs a decision."
+    note: "On its own: a quick first answer, also outside working hours. Combined: the assistant takes the request, the agent carries it through orders, calendar or CRM, and a person only gets what needs a decision."
     link:
       label: See the CHAT4U demo
       href: studio:/en/
@@ -115,7 +115,7 @@ services:
       - title: Staff training
         text: Your people learn to use AI tools in their daily work, in their own language and on their own examples.
       - title: Ready-made solutions by industry
-        text: Restaurants, repair shops, clinics, real estate, logistics, manufacturing. We start from a solution that already works in that industry and adapt it to you, which is faster than building from scratch.
+        text: Restaurants, repair shops, clinics, real estate, logistics, manufacturing. If we already have an example for your industry, we start from it and adapt it to you, so we do not have to build everything from scratch.
 startHeading: How we work
 steps:
   - title: Conversation

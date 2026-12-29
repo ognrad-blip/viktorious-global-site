@@ -27,14 +27,14 @@ steps:
     text: What we will handle, who does it, opening hours and how you pay, made for your company. You commit to nothing until you say yes.
   - title: Set-up and start
     text: We learn your products, your systems and your tone of voice. You approve the reply templates and routines before we answer a single customer. Then we start, and I stay your contact.
-guarantee: You pay prices at Serbian cost levels. Prices are not on the website. After the first meeting you get a written proposal made for your company.
+guarantee: The work is done in Serbia, at Serbian cost levels. Prices are not on the website. After the first meeting you get a written proposal made for your company.
 compare:
   heading: "Your own customer service staff, or us?"
   columns: ["Your own staff", "Viktorious Group"]
   rows:
     - label: "Cost"
       hire: "A Norwegian salary for each person."
-      me: "About the cost of one person in Norway gets you a team with a leader."
+      me: "A written price for the work you need, done at Serbian cost levels."
     - label: "Start-up"
       hire: "Advert, interviews, notice period and training before the first customer gets an answer."
       me: "The team already exists. We only need to learn your products and routines."
@@ -43,7 +43,7 @@ compare:
       me: "Native Norwegian in charge, and you interview the team before you decide."
     - label: "Holidays and sickness"
       hire: "The queue grows."
-      me: "Several people on the job, so someone can always take over."
+      me: "Several people know the job, so others can step in."
     - label: "Energy"
       hire: "The same questions day after day wear one person out."
       me: "The work is shared, so the answers stay fresh."

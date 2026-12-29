@@ -28,11 +28,12 @@ const fullTitle = `${title} | Viktorious Sales`;
     <meta name="robots" content="noindex" />
     <script is:inline>
       // Before first paint, so the chosen theme shows without a flash. Dark is the default.
+      // sessionStorage: gone when the tab closes, so it needs no cookie consent.
       (() => {
         const d = document.documentElement;
         d.classList.add('js');
         let th = 'dark';
-        try { if (localStorage.getItem('theme') === 'light') th = 'light'; } catch {}
+        try { localStorage.removeItem('theme'); if (sessionStorage.getItem('theme') === 'light') th = 'light'; } catch {}
         d.dataset.theme = th;
       })();
     </script>
@@ -52,7 +53,7 @@ const fullTitle = `${title} | Viktorious Sales`;
         root.classList.add('theme-fade');
         root.dataset.theme = next;
         setTimeout(() => root.classList.remove('theme-fade'), 450);
-        try { localStorage.setItem('theme', next); } catch {}
+        try { sessionStorage.setItem('theme', next); } catch {}
         paint();
       }));
 

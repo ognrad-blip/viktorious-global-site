@@ -44,8 +44,8 @@ const { heading, lead, note, steps } = Astro.props;
   @media (min-width: 1024px) {
     .story { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; margin-top: 2rem; }
     .part, .note.phone { display: none; }
-    .step { min-height: 40vh; display: flex; flex-direction: column; justify-content: center; border: 0; opacity: .45; transition: opacity .6s; }
-    .step.now { opacity: 1; }
+    .step { min-height: 40vh; display: flex; flex-direction: column; justify-content: center; border: 0; border-left: 2px solid var(--color-line); padding-left: 1.5rem; transition: border-color .6s; }
+    .step.now { border-left-color: var(--color-accent); }
     .side { display: block; position: sticky; top: calc(50vh - 16rem); align-self: start; margin-top: max(0px, calc(20vh - 14rem)); }
     .record { border-radius: 1.25rem; border: 1px solid var(--color-line); background: var(--color-elev); overflow: hidden; }
     .record dl { padding: 1rem 1.75rem 1.25rem; }
@@ -54,8 +54,6 @@ const { heading, lead, note, steps } = Astro.props;
     .bar { height: 3px; background: var(--color-line); }
     .bar i { display: block; height: 100%; background: var(--color-accent); transform-origin: left; transition: transform .7s var(--ease-out-soft); }
   }
-  /* Without scripts every step is readable at full strength. */
-  :global(html:not(.js)) .step { opacity: 1; }
   @media (prefers-reduced-motion: reduce) { .step, .row, .bar i { transition: none; } }
 </style>
 
