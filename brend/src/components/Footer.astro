@@ -1,4 +1,5 @@
 ---
+import LegalLinks from '../../../src/components/LegalLinks.astro';
 import Logo from '../../../src/components/Logo.astro';
 import { companyFor, siteUrls } from '../../../src/data/site';
 import { langFromUrl, t } from '../../../src/i18n';
@@ -9,7 +10,7 @@ const ui = uiFor(lang);
 const f = t(lang).footer;
 const c = companyFor(lang);
 const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
-const nav = [['#put', ui.nav.path], ['#ai', ui.nav.ai], ['#identitet', ui.nav.identity], ['#provera', ui.check], ['#besplatan-pregled', ui.nav.review], ['company/', ui.company], ['privacy/', ui.privacy]];
+const nav = [['#put', ui.nav.path], ['#ai', ui.nav.ai], ['#identitet', ui.nav.identity], ['#provera', ui.check], ['#besplatan-pregled', ui.nav.review], ['company/', ui.company]];
 const rows: [string, string][] = [[f.rows.company, c.legalName], [f.rows.seat, c.seatAddress], [f.rows.mb, c.maticniBroj], [f.rows.pib, c.pib], [f.rows.vat, c.vat]];
 ---
 <footer class="border-t border-line bg-stone text-sm text-ink">
@@ -33,8 +34,9 @@ const rows: [string, string][] = [[f.rows.company, c.legalName], [f.rows.seat, c
       {rows.map(([k, v]) => <div class="grid grid-cols-[7rem_1fr] gap-3"><dt class="text-muted">{k}</dt><dd set:html={rich(v)} /></div>)}
     </dl>
   </div>
-  <div class="wrap flex flex-col gap-2 border-t border-line py-6 text-xs text-muted sm:flex-row sm:justify-between">
-    <p>{c.registry}.</p>
-    <p>© {new Date().getFullYear()} Viktorious Group · {f.noCookies}</p>
+  <div class="wrap border-t border-line pt-4"><LegalLinks /></div>
+  <div class="wrap flex flex-col gap-2 pt-4 pb-6 text-xs text-muted sm:flex-row sm:justify-between sm:gap-8">
+    <p class="max-w-xl">{c.registry}.</p>
+    <p class="shrink-0">© {new Date().getFullYear()} Viktorious Group · {f.noCookies}</p>
   </div>
 </footer>

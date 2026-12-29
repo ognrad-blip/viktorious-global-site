@@ -1,4 +1,5 @@
 ---
+import LegalLinks from '../../../src/components/LegalLinks.astro';
 import Logo from './Logo.astro';
 import { nav } from '../nav';
 import { companyFor, siteUrls } from '../../../src/data/site';
@@ -20,7 +21,7 @@ const rows: [string, string][] = [
       <p class="body mt-5 max-w-xs">Outsourced B2B sales for US companies, run from Serbia. Part of <a class="underline underline-offset-4 hover:text-fjord" href={`${siteUrls.global}/en/`}>Viktorious Group</a>.</p>
     </div>
     <ul class="space-y-2.5">
-      {[...nav, { href: '/company/', label: 'Company' }, { href: '/privacy/', label: 'Privacy' }].map((n) => <li><a class="text-muted transition-colors hover:text-fjord" href={n.href}>{n.label}</a></li>)}
+      {[...nav, { href: '/company/', label: 'Company' }].map((n) => <li><a class="text-muted transition-colors hover:text-fjord" href={n.href}>{n.label}</a></li>)}
     </ul>
     <ul class="space-y-2.5">
       <li set:html={rich(c.email)} />
@@ -32,8 +33,9 @@ const rows: [string, string][] = [
       {rows.map(([k, v]) => <div class="grid grid-cols-[8rem_1fr] gap-3"><dt class="text-muted">{k}</dt><dd set:html={rich(v)} /></div>)}
     </dl>
   </div>
-  <div class="wrap flex flex-col gap-2 border-t border-line py-6 text-xs text-muted sm:flex-row sm:justify-between">
-    <p>{c.registry}.</p>
-    <p>© {new Date().getFullYear()} Viktorious Group. No tracking cookies.</p>
+  <div class="wrap border-t border-line pt-4"><LegalLinks /></div>
+  <div class="wrap flex flex-col gap-2 pt-4 pb-6 text-xs text-muted sm:flex-row sm:justify-between sm:gap-8">
+    <p class="max-w-xl">{c.registry}.</p>
+    <p class="shrink-0">© {new Date().getFullYear()} Viktorious Group. No tracking cookies.</p>
   </div>
 </footer>

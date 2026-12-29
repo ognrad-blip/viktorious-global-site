@@ -2,6 +2,7 @@
 // home.md must have the same fields in every language; the build stops if not.
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { legalFrom } from '../../src/content.config';
 
 const sw = z.object({ legend: z.string(), bad: z.string(), good: z.string() });
 const row = z.object({ title: z.string(), text: z.string() });
@@ -44,7 +45,7 @@ const home = z.object({
   review: z.object({
     heading: z.string(), text: z.string(),
     firm: z.string(), place: z.string(), contact: z.string(), contactHint: z.string(),
-    send: z.string(), sending: z.string(), reply: z.string(), privacyBefore: z.string(), privacyLink: z.string(), phoneBefore: z.string(),
+    send: z.string(), sending: z.string(), reply: z.string(), consentBefore: z.string(), consentLink: z.string(), consentRequired: z.string(), phoneBefore: z.string(),
     required: z.string(), badContact: z.string(), success: z.string(), successText: z.string(), error: z.string(), noscript: z.string(),
   }),
   studio: z.object({ heading: z.string(), text: z.string(), link: z.string() }),
@@ -55,4 +56,5 @@ const pages = defineCollection({
   schema: z.object({ title: z.string(), description: z.string(), heading: z.string(), lead: z.string(), status: z.string() }),
 });
 const homes = defineCollection({ loader: glob({ pattern: '*/home.md', base: './src/content/pages' }), schema: home });
-export const collections = { pages, homes };
+const legal = legalFrom('../src/content/legal');
+export const collections = { pages, homes, legal };

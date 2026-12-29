@@ -43,7 +43,7 @@ offers:
   - id: crm
     title: Follow-up and CRM
     short: Follow-up
-    text: Every lead gets a next step and an owner, so nothing falls through the cracks. We work in your CRM, or help you set one up.
+    text: Every lead gets a next step and an owner, so it is clear what happens next. We work in your CRM, or help you set one up.
     get: ["An up-to-date pipeline you can open any time", "Follow-up on leads that went quiet", "After-sale contact with new customers"]
     need: Access to your CRM, or a choice of one.
 extras:

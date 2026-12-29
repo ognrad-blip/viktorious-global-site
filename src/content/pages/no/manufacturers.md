@@ -1,7 +1,7 @@
 ---
 title: For serbiske produsenter
 description: Markedsvurdering, markedsundersøkelse og markedsinngang i Skandinavia for serbiske produsenter. Gratis første møte, en markedsrapport basert på faktiske samtaler med innkjøpere, og deretter leadgenerering og en salgspipeline jeg følger opp, hvis du bestemmer deg for å gå videre.
-heading: Selg til skandinavisk industri, med en som selger til norske bedrifter hver dag.
+heading: Selg til skandinavisk industri, med en som har solgt til norske bedrifter.
 lead: Jeg er norsk og serbisk, med begge språkene som morsmål. Først finner vi ut om et skandinavisk marked er verdt det for produktet ditt. Bestemmer du deg for å gå videre, hjelper jeg deg inn i markedet.
 steps:
   - title: Gratis første møte
@@ -54,7 +54,7 @@ compare:
       me: Rapporten sier deg det før du forplikter deg til noe mer.
     - label: Språk og marked
       hire: Avhenger av hvem du finner.
-      me: Norsk og serbisk som morsmål, flytende engelsk, og daglig B2B-salg til norske bedrifter.
+      me: Norsk og serbisk som morsmål, flytende engelsk, og erfaring med B2B-salg til norske bedrifter.
     - label: Passer best når
       hire: Du vet allerede at markedet fungerer, og vil ha en person på heltid i egen bedrift.
       me: Du vil teste et skandinavisk marked og begynne å selge uten en fast ansettelse.

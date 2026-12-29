@@ -75,7 +75,7 @@ compare:
     - { label: Name, before: "hair primera 031", after: "Primera Hair Salon" }
     - { label: Description, before: "Welcome to our page!!!", after: "Women's and men's haircuts in central Užice. Open on Saturdays too." }
     - { label: Contact, before: "DM us", after: "Call, or book on the website" }
-    - { label: Reviews, before: "No reviews", after: "“The first time I left with the haircut I asked for.”" }
+    - { label: Reviews, before: "No reviews", after: "Ratings and customer reviews" }
 check:
   heading: What do customers see when they look you up?
   lead: Ten questions. Your answers stay on your device. We send nothing and store nothing.
@@ -143,8 +143,9 @@ review:
   send: Send for review
   sending: Sending…
   reply: We reply within one working day.
-  privacyBefore: "What we do with these details is in the"
-  privacyLink: privacy notice
+  consentBefore: "I want you to look at this business and reply to me. I have read the"
+  consentLink: privacy notice
+  consentRequired: Tick this box so that we may reply to you.
   phoneBefore: "Prefer the phone? Call"
   required: Please fill in this field.
   badContact: Enter a phone number or an email address.

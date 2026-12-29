@@ -1,7 +1,7 @@
 ---
 title: For Serbian manufacturers
 description: Market assessment, market research and market entry in Scandinavia for Serbian manufacturers. Free first meeting, a market report based on real calls to buyers, then lead generation and a managed sales pipeline if you decide to go ahead.
-heading: Sell to Scandinavian industry, with someone who sells to Norwegian companies every day.
+heading: Sell to Scandinavian industry, with someone who has sold to Norwegian companies.
 lead: I am Norwegian and Serbian, native in both languages. First we find out whether a Scandinavian market is worth it for your product. Then, if you decide to go ahead, I take you into it.
 steps:
   - title: Free first meeting
@@ -54,7 +54,7 @@ compare:
       me: The report tells you before you commit to anything more.
     - label: Language and market
       hire: Depends on who you can find.
-      me: Native Norwegian and Serbian, fluent English, and daily B2B sales to Norwegian companies.
+      me: Native Norwegian and Serbian, fluent English, and experience in B2B sales to Norwegian companies.
     - label: Best when
       hire: You already know the market works and want a full-time person in-house.
       me: You want to test a Scandinavian market and start selling without a fixed hire.

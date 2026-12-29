@@ -2,7 +2,7 @@
 title: Selskapsopplysninger
 description: Juridiske opplysninger og registreringsopplysninger for Viktorious Group i Serbia.
 heading: Selskapsopplysninger
-lead: Viktorious Group er et serbisk selskap innen B2B-salg, kundeservice, konsulentbistand og handelsformidling.
+lead: Viktorious Group jobber fra Serbia med B2B-salg, kundeservice, konsulentbistand og handelsformidling.
 status: Registreringsopplysningene er plassholdere til selskapet er registrert hos APR.
 ---
 
@@ -11,7 +11,7 @@ status: Registreringsopplysningene er plassholdere til selskapet er registrert h
 Serbisk lov krever at et selskaps nettside viser juridisk navn, forretningsadresse, registreringsnummer, skattenummer og kontaktopplysninger:
 
 - *Zakon o elektronskoj trgovini* (lov om elektronisk handel), artikkel 6, om opplysninger en tilbyder av informasjonssamfunnstjenester skal gjøre tilgjengelig. [Lovteksten](https://must.gov.rs/extfile/sr/2208/zakon_o_elektronskoj_trgovini.pdf).
-- *Zakon o privrednim društvima* (den serbiske selskapsloven), artikkel 25, om opplysninger et selskap skal vise i forretningsbrev og på nettsiden sin.
+- *Zakon o privrednim društvima* (den serbiske selskapsloven), artikkel 25, om opplysninger et selskap skal vise i forretningsbrev og andre dokumenter.
 
 ## Hva selskapet gjør
 

@@ -29,8 +29,8 @@ const who = { us: 'Viktorious', both: 'both of us', you: 'your team' };
     {modes.map((m, i) => (
       <div class="panel" data-panel class:list={[{ on: i === 0 }]}>
         <h2 class="only-nojs">{m.name}</h2>
-        <div><h3>We do</h3><p>{m.us}</p></div>
-        <div><h3>You do</h3><p>{m.you}</p></div>
+        <div><p class="who">We do</p><p>{m.us}</p></div>
+        <div><p class="who">You do</p><p>{m.you}</p></div>
         <p class="sr-only">{stages.map((s, k) => `${s}: ${who[m.owners[k]]}`).join('. ')}.</p>
       </div>
     ))}
@@ -47,7 +47,7 @@ const who = { us: 'Viktorious', both: 'both of us', you: 'your team' };
   .seg label span { display: flex; min-height: 2.75rem; align-items: center; justify-content: center; text-align: center; padding: .4rem .6rem; font-size: .86rem; line-height: 1.2; font-weight: 500; color: var(--color-muted); border-radius: .6rem; transition: color .35s; }
   .seg label:hover span { color: var(--color-fjord); }
   .seg input:checked + span { color: var(--btn-fg); }
-  .seg input:focus-visible + span { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  .seg input:focus-visible + span { outline: 2px solid var(--color-accent-ink); outline-offset: 2px; }
   .thumb { position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / 3); border-radius: .6rem; background: var(--btn-bg); transform: translateX(calc(var(--i, 0) * 100%)); transition: transform .55s var(--ease-out-soft); }
 
   /* Phone: stages run downward, lanes are two columns on the right. */
@@ -63,9 +63,9 @@ const who = { us: 'Viktorious', both: 'both of us', you: 'your team' };
   .panels { display: grid; margin-top: 1.25rem; border-top: 1px solid var(--color-line); padding-top: 1.25rem; }
   .panel { grid-area: 1 / 1; display: grid; gap: 1rem; opacity: 0; visibility: hidden; transform: translateY(6px); transition: opacity .2s, transform .2s, visibility 0s .2s; }
   .panel.on { opacity: 1; visibility: visible; transform: none; transition: opacity .45s .15s, transform .45s .15s var(--ease-out-soft), visibility 0s; }
-  .panel h3 { font-size: .85rem; font-weight: 500; color: var(--color-accent-ink); }
-  .panel div + div h3 { color: var(--color-ink); }
-  .panel p:not(.sr-only) { margin-top: .3rem; line-height: 1.55; color: var(--color-muted); text-wrap: pretty; }
+  .panel .who { font-size: .85rem; font-weight: 500; color: var(--color-accent-ink); }
+  .panel div + div .who { color: var(--color-ink); }
+  .panel p:not(.sr-only, .who) { margin-top: .3rem; line-height: 1.55; color: var(--color-muted); text-wrap: pretty; }
   .only-nojs { display: none; }
 
   /* Without scripts: plain text for all three ways of working. */

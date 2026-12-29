@@ -12,7 +12,7 @@ const fields = [
   { id: 'contact', label: r.contact, max: 120, auto: 'on', hint: r.contactHint },
 ];
 ---
-<div data-review data-required={r.required} data-badcontact={r.badContact} data-sending={r.sending}>
+<div data-review data-required={r.required} data-badcontact={r.badContact} data-needconsent={r.consentRequired} data-sending={r.sending}>
   <form novalidate class="grid gap-6" method="post" action="/api/pregled/">
     <input type="hidden" name="lang" value={lang} />
     <div class="absolute -left-[9999px]" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
@@ -25,12 +25,19 @@ const fields = [
       </div>
     ))}
     <div>
+      <div class="flex items-start gap-3">
+        <input id="r-consent" name="consent" type="checkbox" value="yes" required class="mt-0.5 size-6 shrink-0 cursor-pointer accent-(--color-accent-ink)" aria-describedby="r-consent-e" />
+        <label for="r-consent" class="text-ink">{r.consentBefore} <a class="link" href={`/${lang}/privacy/`}>{r.consentLink}</a>.</label>
+      </div>
+      <p id="r-consent-e" data-err="consent" class="mt-2 text-sm font-medium text-(--warn) empty:hidden"></p>
+    </div>
+    <div>
       <button type="submit" class="btn btn-primary w-full text-base! disabled:cursor-wait disabled:opacity-70 sm:w-auto">{r.send}</button>
       <p data-fail role="alert" class="mt-4 text-base font-medium text-(--warn) empty:hidden"></p>
       <span data-fail-text hidden>{r.error} <a class="underline underline-offset-4" href={tel}>{company.phoneRs}</a>.</span>
       <noscript><p class="mt-4 font-medium text-(--warn)">{r.noscript}</p></noscript>
     </div>
-    <p class="body text-sm">{r.reply} {r.privacyBefore} <a class="link" href={`/${lang}/privacy/`}>{r.privacyLink}</a>.</p>
+    <p class="body text-sm">{r.reply}</p>
   </form>
   <div data-done hidden tabindex="-1" class="outline-none">
     <svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="var(--btn-bg)"/><path d="m20 33 8.5 8.500L45 24" stroke="var(--btn-fg)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -48,10 +55,10 @@ const fields = [
     const done = box.querySelector<HTMLElement>('[data-done]')!;
     const label = button.textContent!;
     const input = (n: string) => form.elements.namedItem(n) as HTMLInputElement;
-    const names = ['firm', 'place', 'contact'];
+    const names = ['firm', 'place', 'contact', 'consent'];
     const check = (n: string) => {
       const el = input(n); const v = el.value.trim();
-      const msg = !v ? box.dataset.required! : n === 'contact' && !isEmail(v) && !isPhone(v) ? box.dataset.badcontact! : '';
+      const msg = n === 'consent' ? (el.checked ? '' : box.dataset.needconsent!) : !v ? box.dataset.required! : n === 'contact' && !isEmail(v) && !isPhone(v) ? box.dataset.badcontact! : '';
       box.querySelector(`[data-err="${n}"]`)!.textContent = msg;
       el.setAttribute('aria-invalid', String(!!msg));
       return !msg;

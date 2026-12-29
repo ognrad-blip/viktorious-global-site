@@ -38,12 +38,13 @@ const fullTitle = title === brand ? title : `${title} | ${brand}`;
     <meta name="robots" content="noindex" />
     <script is:inline>
       // Runs before the page paints, so the chosen theme shows without a flash.
-      // The choice is kept in localStorage on this device only. Dark is the default.
+      // The choice is kept in sessionStorage, so it is gone when the tab closes and
+      // needs no cookie consent (see /cookies/). Dark is the default.
       (() => {
         const d = document.documentElement;
         d.classList.add('js');
         let th = 'dark';
-        try { if (localStorage.getItem('theme') === 'light') th = 'light'; } catch {}
+        try { localStorage.removeItem('theme'); if (sessionStorage.getItem('theme') === 'light') th = 'light'; } catch {}
         d.dataset.theme = th;
       })();
     </script>
@@ -63,7 +64,7 @@ const fullTitle = title === brand ? title : `${title} | ${brand}`;
         document.querySelectorAll('[data-theme-toggle]').forEach((b) => b.addEventListener('click', () => {
           const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
           document.documentElement.dataset.theme = next;
-          try { localStorage.setItem('theme', next); } catch {}
+          try { sessionStorage.setItem('theme', next); } catch {}
           paint();
         }));
       })();

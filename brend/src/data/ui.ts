@@ -9,7 +9,6 @@ const sr = {
   tagline: 'Šta ljudi vide kad traže vašu firmu i šta prvo da popravite.',
   partOf: 'Online brending je deo firme',
   studio: 'Primeri sajtova:',
-  privacy: 'Privatnost',
   company: 'Podaci o firmi',
   phone: {
     query: 'vodoinstalater užice',
@@ -23,7 +22,7 @@ const sr = {
     ],
     score: '4,9', count: 37, route: 'Putanja',
     profile: 'Google profil', trade: 'Vodoinstalater, Užice',
-    review: '„Došao na vreme i počistio za sobom.“', stars: 'Ocena: pet od pet zvezdica',
+    review: 'Ovde stoje utisci mušterija.', stars: 'Ocena: pet od pet zvezdica',
     open: 'Otvoreno do 18 h', call: 'Pozovite', site: 'Sajt',
     photos: 'Slike završenih poslova',
     label: 'Primer, izmišljene firme i ocene. U pravoj pretrazi redosled može da bude drugačiji.',
@@ -38,7 +37,6 @@ const en: BrendUi = {
   tagline: 'What people see when they look up your business, and what to fix first.',
   partOf: 'Online Branding is part of',
   studio: 'Example websites:',
-  privacy: 'Privacy',
   company: 'Company details',
   phone: {
     query: 'plumber užice',
@@ -52,7 +50,7 @@ const en: BrendUi = {
     ],
     score: '4.9', count: 37, route: 'Route',
     profile: 'Google profile', trade: 'Plumber, Užice',
-    review: '“Came on time and cleaned up afterwards.”', stars: 'Rating: five out of five stars',
+    review: 'Customer reviews appear here.', stars: 'Rating: five out of five stars',
     open: 'Open until 18:00', call: 'Call', site: 'Website',
     photos: 'Photos of finished jobs',
     label: 'Example, with invented businesses and ratings. In a real search the order may differ.',

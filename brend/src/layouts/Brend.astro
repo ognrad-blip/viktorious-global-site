@@ -40,10 +40,11 @@ const image = `${siteUrls.brend}/og/brend-${lang}.png`;
     <meta name="robots" content="noindex" />
     <script is:inline>
       // Before first paint, so the chosen theme shows without a flash.
+      // sessionStorage: gone when the tab closes, so it needs no cookie consent.
       (() => {
         const d = document.documentElement;
         d.classList.add('js');
-        try { if (localStorage.getItem('theme') === 'dark') d.dataset.theme = 'dark'; } catch {}
+        try { localStorage.removeItem('theme'); if (sessionStorage.getItem('theme') === 'dark') d.dataset.theme = 'dark'; } catch {}
       })();
     </script>
   </head>
@@ -62,7 +63,7 @@ const image = `${siteUrls.brend}/og/brend-${lang}.png`;
         root.classList.add('theme-fade');
         root.dataset.theme = next;
         setTimeout(() => root.classList.remove('theme-fade'), 450);
-        try { localStorage.setItem('theme', next); } catch {}
+        try { sessionStorage.setItem('theme', next); } catch {}
         paint();
       }));
       const els = document.querySelectorAll('[data-drive],[data-then],[data-wipe]');

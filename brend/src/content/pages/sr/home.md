@@ -75,7 +75,7 @@ compare:
     - { label: Ime, before: "frizer primera 031", after: "Frizerski salon Primera" }
     - { label: Opis, before: "Dobrodošli na našu stranicu!!!", after: "Žensko i muško šišanje u centru Užica. Radimo i subotom." }
     - { label: Kontakt, before: "Poruka u inboks", after: "Pozovite ili zakažite preko sajta" }
-    - { label: Ocene, before: "Nema ocena", after: "„Prvi put sam izašla sa frizurom kakvu sam tražila.“" }
+    - { label: Ocene, before: "Nema ocena", after: "Ocene i utisci mušterija" }
 check:
   heading: Šta mušterije vide kad traže vas?
   lead: Deset pitanja. Odgovori ostaju na vašem uređaju. Ništa ne šaljemo i ništa ne čuvamo.
@@ -143,8 +143,9 @@ review:
   send: Pošaljite na pregled
   sending: Šaljemo…
   reply: Odgovaramo u roku od jednog radnog dana.
-  privacyBefore: "Šta radimo sa ovim podacima piše u"
-  privacyLink: obaveštenju o privatnosti
+  consentBefore: "Želim da pogledate ovu firmu i da mi se javite. Poznato mi je"
+  consentLink: obaveštenje o privatnosti
+  consentRequired: Označite ovo polje da bismo smeli da vam odgovorimo.
   phoneBefore: "Lakše vam je telefonom? Pozovite"
   required: Popunite ovo polje.
   badContact: Upišite broj telefona ili imejl adresu.

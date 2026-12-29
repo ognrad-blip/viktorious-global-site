@@ -1,7 +1,7 @@
 ---
 title: Za proizvođače iz Srbije
 description: Procena tržišta, istraživanje tržišta i izlazak na skandinavsko tržište za proizvođače iz Srbije. Besplatan prvi sastanak, izveštaj o tržištu zasnovan na stvarnim razgovorima sa kupcima, a zatim pronalaženje kupaca i vođenje prodajnog procesa ako odlučite da idemo dalje.
-heading: Prodajte skandinavskoj industriji, uz nekoga ko svakog dana prodaje norveškim firmama.
+heading: Prodajte skandinavskoj industriji, uz nekoga ko je već prodavao norveškim firmama.
 lead: Norvežanin sam i Srbin, oba jezika su mi maternja. Prvo utvrđujemo da li se skandinavsko tržište isplati za vaš proizvod. Zatim, ako odlučite da idemo dalje, uvodim vas na to tržište.
 steps:
   - title: Besplatan prvi sastanak
@@ -54,7 +54,7 @@ compare:
       me: Izveštaj vam to kaže pre nego što se obavežete na bilo šta dalje.
     - label: Jezik i tržište
       hire: Zavisi koga uspete da pronađete.
-      me: Norveški i srpski kao maternji, tečan engleski, i svakodnevna B2B prodaja norveškim firmama.
+      me: Norveški i srpski kao maternji, tečan engleski, i iskustvo u B2B prodaji norveškim firmama.
     - label: Najbolje kada
       hire: Već znate da tržište funkcioniše i želite osobu zaposlenu u firmi sa punim radnim vremenom.
       me: Želite da proverite skandinavsko tržište i počnete da prodajete bez novog zaposlenja.

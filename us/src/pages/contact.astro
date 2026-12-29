@@ -9,12 +9,11 @@ const d = (await getEntry('pages', 'contact'))!.data;
 const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
 // Same list as the US site section in docs/forms.md.
 const fields = [
-  'Name, company, role',
-  'Email and phone',
+  'Name and company',
+  'Email, and phone if you want a call',
   'What you sell and who your customers are',
   'Where you want us to hand over: booked meetings, sell together, full sales cycle or not sure',
-  'The CRM you use, if any',
-  'When you would like to start',
+  'When you would like to start (optional)',
 ];
 ---
 <Us title={d.title} description={d.description}>

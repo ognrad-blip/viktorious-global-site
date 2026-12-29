@@ -1,6 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
-import { pageSchema } from '../../src/content.config';
+import { legalFrom, pageSchema } from '../../src/content.config';
 
 const item = z.object({ title: z.string(), text: z.string() });
 // Who does a stage: our team, both together, or the client.
@@ -42,4 +42,5 @@ const pages = defineCollection({
   }),
 });
 
-export const collections = { pages };
+const legal = legalFrom('../src/content/legal');
+export const collections = { pages, legal };

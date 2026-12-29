@@ -1,0 +1,18 @@
+---
+// Terms, cookie policy and refund policy. The texts are shared by all five
+// sites and live in src/content/legal/<lang>/.
+import { getEntry, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { legalPaths } from '../../i18n';
+import PageHead from '../../components/PageHead.astro';
+
+export const getStaticPaths = legalPaths;
+const { lang, legal } = Astro.params;
+const page = (await getEntry('legal', `${lang}/${legal}`))!;
+const d = page.data;
+const { Content } = await render(page);
+---
+<Base title={d.title} description={d.description}>
+  <PageHead heading={d.heading} lead={d.lead} status={d.status} />
+  <div class="prose-vg mx-auto max-w-3xl px-4 py-16 sm:px-8 md:py-24"><Content /></div>
+</Base>

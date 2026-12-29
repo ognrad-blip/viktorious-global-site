@@ -34,6 +34,8 @@ export async function POST(request) {
   const place = clean(data.place, 80);
   const contact = clean(data.contact, 120);
   const lang = data.lang === 'en' ? 'en' : 'sr';
+  // The box on the form is never ticked in advance. No tick, no email.
+  if (data.consent !== 'yes') return json(422, { ok: false, error: 'consent' });
   if (!firm || !place || !(isEmail(contact) || isPhone(contact))) return json(422, { ok: false, error: 'fields' });
 
   const { RESEND_API_KEY: key, REVIEW_TO: to, REVIEW_FROM: from = 'Viktorious <onboarding@resend.dev>' } = process.env;
@@ -51,7 +53,7 @@ export async function POST(request) {
         from,
         to: [to],
         subject: `Besplatan pregled: ${firm}, ${place}`,
-        text: `Firma: ${firm}\nMesto: ${place}\nKontakt: ${contact}\nJezik strane: ${lang}\n\nObećan odgovor: u roku od jednog radnog dana.`,
+        text: `Firma: ${firm}\nMesto: ${place}\nKontakt: ${contact}\nJezik strane: ${lang}\nSaglasnost za kontakt: označena, ${new Date().toISOString()}\n\nObećan odgovor: u roku od jednog radnog dana.`,
         ...(isEmail(contact) ? { reply_to: contact } : {}),
       }),
     });

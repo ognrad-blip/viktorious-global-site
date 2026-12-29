@@ -19,7 +19,7 @@ items:
   - title: Closing for you
     text: If you would rather hand it over, we carry the dialogue all the way to a signed deal. In Norway, Åsmund meets your customers in person.
   - title: Follow-up and pipeline
-    text: Every lead gets a next step and an owner, so nothing falls through the cracks. We work in your CRM, or help you set one up.
+    text: Every lead gets a next step and an owner, so it is clear what happens next. We work in your CRM, or help you set one up.
 steps:
   - title: A free first meeting
     text: You tell me what you sell, who your customers are and where the sales work stops today. We do not take on everyone. In the first meeting we find out whether we suit each other, and we agree the basis of the work before anything starts.
@@ -36,7 +36,7 @@ compare:
   rows:
     - label: "Cost"
       hire: "A Norwegian salary for one person."
-      me: "About the same cost gets you a team with a leader."
+      me: "A written price for the work you need, done at Serbian cost levels."
     - label: "Start-up"
       hire: "Advert, interviews, notice period and training before the first call."
       me: "The team already exists. We only need to learn your product."
@@ -45,7 +45,7 @@ compare:
       me: "Native Norwegian in charge, and you interview the team before you decide."
     - label: "Holidays and sickness"
       hire: "The work stops."
-      me: "Several people on the job, so someone can always take over."
+      me: "Several people know the job, so others can step in."
     - label: "Energy"
       hire: "One person wears out on the same calls day after day."
       me: "The work is shared, so the calls stay fresh."

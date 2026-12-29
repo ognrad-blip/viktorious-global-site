@@ -1,26 +1,38 @@
 ---
-// Embeds a Tally form once its ID is set in src/data/site.ts. Until then it
-// shows the fields the form will have, so the page layout is final.
+// Opens a Tally form once its ID is set in src/data/site.ts. Tally is a third
+// party that may store cookies, so nothing is loaded from it before the visitor
+// presses the button. Until there is an ID, this shows the fields the form will have.
 interface Props { formId: string; title: string; fields: string[] }
-import { langFromUrl, t } from '../i18n';
+import { langFromUrl, site, t } from '../i18n';
 const { formId, title, fields } = Astro.props;
-const ui = t(langFromUrl(Astro.url)).form;
+const lang = langFromUrl(Astro.url);
+const ui = t(lang).form;
+const cookies = site === 'us' ? '/cookies/' : `/${lang}/cookies/`;
 ---
 {formId ? (
-  <iframe
-    src={`https://tally.so/embed/${formId}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1`}
-    loading="lazy"
-    width="100%"
-    height="900"
-    title={title}
-    class="w-full border-0"
-  ></iframe>
+  <div data-tally={`https://tally.so/embed/${formId}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1`} data-title={title}>
+    <button type="button" class="btn btn-primary hidden [.js_&]:inline-flex">{ui.open}<span class="sr-only">: {title}</span></button>
+    <noscript><a class="btn btn-primary" href={`https://tally.so/r/${formId}`} rel="noopener">{ui.noscript}</a></noscript>
+    <p class="mt-4 max-w-xl text-sm text-muted">{ui.notice}{' '}<a class="underline underline-offset-4" href={cookies}>{ui.more}</a>.</p>
+  </div>
 ) : (
   <div class="border-2 border-dashed border-line bg-elev p-5">
     <p class="text-sm font-semibold text-fjord"><mark class="ph">{ui.notConnected}</mark></p>
     <p class="mt-2 text-sm text-muted">{ui.willAsk}</p>
     <ul class="mt-2 list-disc space-y-1 pl-5 text-sm">
-      {fields.map((f) => <li>{f}</li>)}
+      {[...fields, ui.consent].map((f) => <li>{f}</li>)}
     </ul>
   </div>
 )}
+<script>
+  document.querySelectorAll<HTMLElement>('[data-tally]').forEach((box) => {
+    box.querySelector('button')?.addEventListener('click', () => {
+      const frame = document.createElement('iframe');
+      frame.src = box.dataset.tally!;
+      frame.title = box.dataset.title!;
+      frame.className = 'h-[900px] w-full border-0';
+      box.replaceChildren(frame);
+      frame.focus();
+    });
+  });
+</script>

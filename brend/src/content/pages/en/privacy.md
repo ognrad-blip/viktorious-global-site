@@ -12,10 +12,6 @@ The controller is [Legal name of the company], [Seat address, postcode, city], S
 
 This notice is written to meet both the EU General Data Protection Regulation ([GDPR, Regulation (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)), which applies in Norway through the EEA Agreement, and Serbia's *Zakon o zaštiti podataka o ličnosti* (Law on Personal Data Protection, *Službeni glasnik RS* 87/2018).
 
-> **For lawyer review:** Resend processes data in the United States, so the basis for that transfer needs checking.
-
-> **For lawyer review:** whether an EU/EEA representative is needed under GDPR Article 27, and which transfer mechanism applies to data sent between Serbia and the EEA.
-
 ## What the form collects
 
 **Free review request:** business name, town, and phone or email. To do the review we look at what is already public about the business online.
@@ -24,7 +20,11 @@ This notice is written to meet both the EU General Data Protection Regulation ([
 
 **Email and phone:** whatever you choose to send me.
 
-I do not use tracking cookies. If analytics are added, they will be cookieless and will not identify you. If you switch between the light and dark look of the site, that choice is saved in your own browser so the site remembers it. It is not sent to me and it is not used to identify you.
+**Visiting the site:** the hosting service handles technical data, such as your IP address, the page you open and the type of browser, to show you the pages and keep them secure. I do not use it to find out who you are.
+
+You decide what you send me. Without a phone number or an email address I cannot answer. I make no automated decisions about you.
+
+I do not use tracking cookies. If analytics are added, they will be cookieless and will not identify you. What the site stores in your browser is listed in the [cookie policy](../cookies/).
 
 ## Why I use it, and the legal basis
 
@@ -32,6 +32,7 @@ I do not use tracking cookies. If analytics are added, they will be cookieless a
 | --- | --- |
 | Answering your enquiry and preparing the free review | Steps taken at your request before entering into a contract (GDPR Art. 6(1)(b); the equivalent basis in the Serbian law) |
 | Following up on an existing business contact | Legitimate interest in running my business (Art. 6(1)(f)) |
+| Showing the site and keeping it secure | Legitimate interest in a site that works (Art. 6(1)(f)) |
 | Keeping records required by law | Legal obligation (Art. 6(1)(c)) |
 
 ## Who receives it
@@ -40,6 +41,10 @@ I do not use tracking cookies. If analytics are added, they will be cookieless a
 - **Service providers** that process data for me: the service that forwards your request by email ([Resend](https://resend.com/legal/privacy-policy)), email ([Google Workspace or Zoho, to be decided]) and website hosting (Vercel).
 
 I do not sell personal data or use it for advertising.
+
+## Where it is processed
+
+In Serbia, Norway and the EU, and with service providers that may also process data in the United States. The legal basis for transfers between these countries is [to be confirmed before the forms open].
 
 ## How long I keep it
 
@@ -59,4 +64,4 @@ You can complain to the data protection authority where you live or work:
 
 ## Changes
 
-Last updated: [date]. If I change this notice, the new version will be posted here.
+Last updated: 29 December 2026. If I change this notice, the new version will be posted here.

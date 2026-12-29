@@ -2,13 +2,13 @@
 title: Usluge
 description: Sajtovi, AI asistenti i agenti, automatizacija poslovanja, podaci i rešenja po meri. Srđanov tim ih gradi, ja pronalazim rešenje za vaš problem i ostajem vaša jedina kontakt osoba.
 heading: Sedam oblasti. Počinjemo od one gde gubite najviše vremena.
-lead: Srđanov tim donosi AI ekspertizu i razvoj, ja donosim kreativna rešenja za konkretne probleme vaše firme. Svaka usluga radi i samostalno, ali najveća ušteda dolazi kada ih spojimo, pa AI preuzme rutinu, a vi i vaši ljudi radite ono što AI ne može.
+lead: Srđanov tim donosi AI ekspertizu i razvoj, ja donosim kreativna rešenja za konkretne probleme vaše firme. Svaka usluga radi i samostalno, ali zajedno mogu više, pa AI preuzme rutinu, a vi i vaši ljudi radite ono što AI ne može.
 services:
   - id: web
     tag: Web i digitalni proizvodi
     title: Osnova na kojoj se sve ostalo gradi.
     summary: Sajtovi, webshopovi, sistemi za porudžbine i rezervacije, web i mobilne aplikacije po meri.
-    lead: Sajt ili aplikacija su mesto gde vas kupci pronalaze, naručuju i zakazuju. Kada su dobro napravljeni, posao koji se danas radi telefonom, porukama i papirom prelazi na sistem koji radi sam, danju i noću.
+    lead: Sajt ili aplikacija su mesto gde vas kupci pronalaze, naručuju i zakazuju. Kada su dobro napravljeni, posao koji se danas radi telefonom, porukama i papirom prelazi na sistem koji radi i van radnog vremena.
     note: "Samostalno: brže porudžbine i manje telefoniranja. U kombinaciji: ovo je ulaz kroz koji podaci stižu do AI asistenata, automatizacije i dashboarda."
     link:
       label: Pogledajte primere u Studiju
@@ -24,10 +24,10 @@ services:
         text: Postojeći sajt koji je spor ili se ne vidi na Google-u sređujemo tako da se lakše pronalazi i da posetioci češće postanu kupci.
   - id: assistants
     tag: AI asistenti i agenti
-    title: Neko ko se uvek javi, odgovori i odradi posao.
+    title: Neko ko se javi, odgovori i preuzme rutinu.
     summary: Chat i glasovni asistenti, AI agenti koji sami završavaju zadatke i interni asistent za zaposlene.
     lead: Asistent razgovara sa ljudima, a agent obavlja posao u vašim sistemima. Zajedno preuzimaju pitanja koja se ponavljaju i zadatke koji se svaki dan rade na isti način, pa niko ne mora da prekida ono što radi da bi odgovorio na telefon ili poruku.
-    note: "Samostalno: odgovor za nekoliko sekundi, u bilo koje doba. U kombinaciji: asistent prima zahtev, agent ga sprovodi kroz porudžbine, kalendar ili CRM, a čovek dobija samo ono što traži odluku."
+    note: "Samostalno: brz prvi odgovor, i van radnog vremena. U kombinaciji: asistent prima zahtev, agent ga sprovodi kroz porudžbine, kalendar ili CRM, a čovek dobija samo ono što traži odluku."
     link:
       label: Pogledajte CHAT4U demo
       href: studio:/sr/
@@ -115,7 +115,7 @@ services:
       - title: Obuka zaposlenih
         text: Vaši ljudi uče da koriste AI alate u svom svakodnevnom poslu, na svom jeziku i na svojim primerima.
       - title: Gotova rešenja po branšama
-        text: Restorani, servisi, ordinacije, nekretnine, logistika, proizvodnja. Polazimo od rešenja koje već radi u toj branši i prilagodimo ga vama, što je brže od razvoja od nule.
+        text: Restorani, servisi, ordinacije, nekretnine, logistika, proizvodnja. Ako za vašu branšu već imamo primer, polazimo od njega i prilagođavamo ga vama, pa ne moramo sve da pravimo od nule.
 startHeading: Kako radimo
 steps:
   - title: Razgovor

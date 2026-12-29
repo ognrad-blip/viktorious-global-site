@@ -1,0 +1,13 @@
+---
+// Privacy, cookies, terms and refunds: in the footer of every page on all five sites.
+import { langFromUrl, site, t } from '../i18n';
+const lang = langFromUrl(Astro.url);
+const l = t(lang).legal;
+const base = site === 'us' ? '' : `/${lang}`;
+const links = [['privacy', l.privacy], ['cookies', l.cookies], ['terms', l.terms], ['refunds', l.refunds]];
+---
+<nav aria-label={l.label}>
+  <ul class="flex flex-wrap gap-x-6 text-sm">
+    {links.map(([page, label]) => <li><a class="inline-block py-1.5 underline-offset-4 hover:underline" href={`${base}/${page}/`}>{label}</a></li>)}
+  </ul>
+</nav>

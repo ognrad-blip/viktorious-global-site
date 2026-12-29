@@ -4,6 +4,7 @@ import { langFromUrl, footerNavFor, brandFor, site, t } from '../i18n';
 import { rich } from '../lib/text';
 import { aiUi } from '../i18n/ai';
 import { studioUi } from '../i18n/studio';
+import LegalLinks from './LegalLinks.astro';
 import Logo from './Logo.astro';
 const year = new Date().getFullYear();
 const lang = langFromUrl(Astro.url);
@@ -37,7 +38,6 @@ const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
         <p class="eyebrow">{f.site}</p>
         <ul class="mt-4 space-y-2 text-sm">
           {nav.map((n) => <li><a class="transition-colors hover:text-white" href={n.href}>{n.label}</a></li>)}
-          <li><a class="transition-colors hover:text-white" href={`/${lang}/privacy/`}>{ui.nav.privacy}</a></li>
         </ul>
       </div>
       <div class="md:col-span-3">
@@ -58,9 +58,10 @@ const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
         </dl>
       </div>
     </div>
-    <div class="mt-16 md:mt-20 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-fjord-100/70 sm:flex-row sm:justify-between">
-      <p>{company.registry}.</p>
-      <p>© {year} Viktorious Group · {f.noCookies}</p>
+    <div class="mt-16 border-t border-white/10 pt-4 text-fjord-100 md:mt-20"><LegalLinks /></div>
+    <div class="mt-4 flex flex-col gap-2 text-xs text-fjord-100/70 sm:flex-row sm:justify-between sm:gap-8">
+      <p class="max-w-xl">{company.registry}.</p>
+      <p class="shrink-0">© {year} Viktorious Group · {f.noCookies}</p>
     </div>
   </div>
 </footer>
