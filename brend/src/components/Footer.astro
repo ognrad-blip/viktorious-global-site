@@ -1,0 +1,40 @@
+---
+import Logo from '../../../src/components/Logo.astro';
+import { companyFor, siteUrls } from '../../../src/data/site';
+import { langFromUrl, t } from '../../../src/i18n';
+import { rich } from '../../../src/lib/text';
+import { uiFor } from '../data/ui';
+const lang = langFromUrl(Astro.url);
+const ui = uiFor(lang);
+const f = t(lang).footer;
+const c = companyFor(lang);
+const tel = (n: string) => `tel:${n.replace(/\s/g, '')}`;
+const nav = [['#put', ui.nav.path], ['#ai', ui.nav.ai], ['#identitet', ui.nav.identity], ['#provera', ui.check], ['#besplatan-pregled', ui.nav.review], ['company/', ui.company], ['privacy/', ui.privacy]];
+const rows: [string, string][] = [[f.rows.company, c.legalName], [f.rows.seat, c.seatAddress], [f.rows.mb, c.maticniBroj], [f.rows.pib, c.pib], [f.rows.vat, c.vat]];
+---
+<footer class="border-t border-line bg-stone text-sm text-ink">
+  <div class="wrap grid gap-12 pt-16 pb-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_.9fr_1fr_1.5fr]">
+    <div>
+      <Logo light />
+      <p class="body mt-5 max-w-xs">{ui.tagline}</p>
+      <p class="body mt-3 max-w-xs">{ui.studio} <a class="link" href={`${siteUrls.studio}/${lang}/`}>Viktorious Studio</a>.</p>
+      <p class="body mt-3 max-w-xs">{ui.partOf} <a class="link" href={`${siteUrls.global}/${lang}/`}>Viktorious Group</a>.</p>
+    </div>
+    <ul class="-my-1.5">
+      {nav.map(([href, label]) => <li><a class="inline-block py-1.5 text-muted transition-colors hover:text-fjord" href={`/${lang}/${href}`}>{label}</a></li>)}
+    </ul>
+    <ul class="space-y-2.5">
+      <li class="[overflow-wrap:anywhere]" set:html={rich(c.email)} />
+      <li><a class="num hover:text-accent-ink" href={tel(c.phoneRs)}>{c.phoneRs}</a> <span class="text-muted">{f.serbia}</span></li>
+      <li><a class="num hover:text-accent-ink" href={tel(c.phoneNo)}>{c.phoneNo}</a> <span class="text-muted">{f.norway}</span></li>
+      <li><a class="hover:text-accent-ink" href={c.linkedinUrl} rel="noopener">LinkedIn</a></li>
+    </ul>
+    <dl class="space-y-2.5">
+      {rows.map(([k, v]) => <div class="grid grid-cols-[7rem_1fr] gap-3"><dt class="text-muted">{k}</dt><dd set:html={rich(v)} /></div>)}
+    </dl>
+  </div>
+  <div class="wrap flex flex-col gap-2 border-t border-line py-6 text-xs text-muted sm:flex-row sm:justify-between">
+    <p>{c.registry}.</p>
+    <p>© {new Date().getFullYear()} Viktorious Group · {f.noCookies}</p>
+  </div>
+</footer>

@@ -1,0 +1,77 @@
+---
+// Page shell for Online brending. Light is the default look on this site.
+import '../styles/brend.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { langs, langFromUrl, swapLang, htmlLang, hreflang, ogLocale, defaultLang, t } from '../../../src/i18n';
+import { siteUrls } from '../../../src/data/site';
+
+interface Props { title: string; description: string; alternates?: boolean }
+const { title, description, alternates = true } = Astro.props;
+const lang = langFromUrl(Astro.url);
+const path = Astro.url.pathname;
+const canonical = new URL(path, Astro.site);
+const fullTitle = `${title} | Viktorious Group`;
+// The picture must be reachable, so it uses the address where the site lives now.
+const image = `${siteUrls.brend}/og/brend-${lang}.png`;
+---
+<!doctype html>
+<html lang={htmlLang[lang]} data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {alternates && langs.map((l) => <link rel="alternate" hreflang={hreflang[l]} href={new URL(swapLang(path, l), Astro.site)} />)}
+    {alternates && <link rel="alternate" hreflang="x-default" href={new URL(swapLang(path, defaultLang), Astro.site)} />}
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={ogLocale[lang]} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#F8FAFB" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="robots" content="noindex" />
+    <script is:inline>
+      // Before first paint, so the chosen theme shows without a flash.
+      (() => {
+        const d = document.documentElement;
+        d.classList.add('js');
+        try { if (localStorage.getItem('theme') === 'dark') d.dataset.theme = 'dark'; } catch {}
+      })();
+    </script>
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-fjord focus:px-3 focus:py-2 focus:text-paper">{t(lang).skip}</a>
+    <Header />
+    <main id="main" class="flex-1"><slot /></main>
+    <Footer />
+    <script>
+      const root = document.documentElement;
+      const meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+      const paint = () => { if (meta) meta.content = root.dataset.theme === 'dark' ? '#0B0B0B' : '#F8FAFB'; };
+      paint();
+      document.querySelectorAll('[data-theme-toggle]').forEach((b) => b.addEventListener('click', () => {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.classList.add('theme-fade');
+        root.dataset.theme = next;
+        setTimeout(() => root.classList.remove('theme-fade'), 450);
+        try { localStorage.setItem('theme', next); } catch {}
+        paint();
+      }));
+      const els = document.querySelectorAll('[data-drive],[data-then],[data-wipe]');
+      // Watch the parent: a clipped or shifted element may not count as visible itself.
+      els.forEach((e) => {
+        const p = e.parentElement!;
+        const o = new IntersectionObserver((en) => { if (en.some((x) => x.isIntersecting)) { e.classList.add('in'); o.disconnect(); } }, { rootMargin: '0px 0px -15% 0px' });
+        o.observe(p);
+      });
+    </script>
+  </body>
+</html>

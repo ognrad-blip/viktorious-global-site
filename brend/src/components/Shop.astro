@@ -1,0 +1,20 @@
+---
+// A shop front with an open sign.
+interface Props { open: string }
+const { open } = Astro.props;
+---
+<svg viewBox="0 0 420 400" class="block h-auto w-full" aria-hidden="true">
+  <path fill="var(--sky)" d="M20 380V70a40 40 0 0 1 40-40h300a40 40 0 0 1 40 40v310z" />
+  <path fill="var(--skin-d)" stroke="var(--skin-a)" stroke-width="5" d="M56 150h308v230H56z" />
+  <path fill="var(--skin-c)" stroke="var(--skin-a)" stroke-width="5" d="M80 196h140v112H80zM256 196h84v184h-84z" />
+  <path fill="var(--skin-b)" d="M80 322h140v36H80z" />
+  <path fill="none" stroke="var(--skin-d)" stroke-width="6" stroke-linecap="round" opacity=".7" d="m100 284 44-60M124 288l24-32" />
+  <g stroke="var(--skin-a)" stroke-width="5" stroke-linejoin="round">
+    {[0, 1, 2, 3, 4, 5].map((n) => <path fill={n % 2 ? 'var(--skin-d)' : 'var(--point)'} d={`M${54 + n * 52} 100h52v52a26 26 0 0 1-52 0z`} />)}
+    <path fill="var(--skin-a)" d="M54 78h312v24H54z" />
+  </g>
+  <circle cx="270" cy="296" r="6" fill="var(--point)" />
+  <path fill="none" stroke="var(--skin-a)" stroke-width="3" d="m276 236 22-18 22 18" />
+  <rect x="262" y="236" width="72" height="30" rx="4" fill="var(--skin-a)" /><text x="298" y="256" text-anchor="middle" font-size="13" font-weight="700" fill="var(--sky)" font-family="Manrope Variable, sans-serif">{open}</text>
+  <path stroke="var(--skin-b)" stroke-width="4" stroke-linecap="round" d="M0 380h420" />
+</svg>

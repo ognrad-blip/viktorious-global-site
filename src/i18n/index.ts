@@ -10,15 +10,15 @@ import { studioUi } from './studio';
 
 export type Lang = 'en' | 'no' | 'sr';
 
-// The repo builds four sites from the same components: Viktorious Group (this
-// folder), Viktorious AI (ai/), Viktorious Studio (studio/) and Viktorious Sales for the US market (us/, English
+// The repo builds five sites from the same components: Viktorious Group (this
+// folder), Viktorious AI (ai/), Viktorious Studio (studio/), Online brending (brend/) and Viktorious Sales for the US market (us/, English
 // only, no language prefix in the address). The astro.config.mjs in each
 // of those folders sets PUBLIC_SITE. See README.md.
-export type SiteId = 'global' | 'ai' | 'studio' | 'us';
+export type SiteId = 'global' | 'ai' | 'studio' | 'brend' | 'us';
 const siteEnv = import.meta.env.PUBLIC_SITE;
-export const site: SiteId = siteEnv === 'ai' || siteEnv === 'studio' || siteEnv === 'us' ? siteEnv : 'global';
-export const langs: Lang[] = site === 'us' ? ['en'] : site === 'ai' || site === 'studio' ? ['sr', 'en'] : ['en', 'no', 'sr'];
-export const defaultLang: Lang = site === 'us' ? 'en' : site === 'ai' || site === 'studio' ? 'sr' : 'no';
+export const site: SiteId = siteEnv === 'ai' || siteEnv === 'studio' || siteEnv === 'brend' || siteEnv === 'us' ? siteEnv : 'global';
+export const langs: Lang[] = site === 'us' ? ['en'] : site === 'ai' || site === 'studio' || site === 'brend' ? ['sr', 'en'] : ['en', 'no', 'sr'];
+export const defaultLang: Lang = site === 'us' ? 'en' : site === 'ai' || site === 'studio' || site === 'brend' ? 'sr' : 'no';
 
 // <html lang>: Norwegian Bokmål, Serbian in Latin script.
 export const htmlLang: Record<Lang, string> = { en: 'en', no: 'nb', sr: 'sr-Latn' };

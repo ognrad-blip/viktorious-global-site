@@ -10,6 +10,7 @@ import { Image } from 'astro:assets';
 import { studioUi } from '../../../../src/i18n/studio';
 import { langPaths, t, type Lang } from '../../../../src/i18n';
 import { demosFor } from '../../../../src/lib/studio';
+import { siteUrls } from '../../../../src/data/site';
 import { rich } from '../../../../src/lib/text';
 
 export const getStaticPaths = langPaths;
@@ -134,6 +135,17 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
     <p class="eyebrow"><span class="n">03</span>{ui.stepsEyebrow}</p>
     <h2 id="steps" class="h-section mt-5 max-w-2xl">{d.startHeading}</h2>
     <div class="mt-14 md:mt-20">{d.steps && <Steps steps={d.steps} cols={4} />}</div>
+  </section>
+
+  <!-- The next step after a website: Viktorious AI -->
+  <section class="wrap" aria-labelledby="more">
+    <div class="grid gap-6 border-t border-line pt-12 md:grid-cols-12 md:items-end">
+      <div class="md:col-span-8">
+        <h2 id="more" class="text-2xl font-semibold tracking-tight text-fjord sm:text-3xl">{a.more.heading}</h2>
+        <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted">{a.more.text}</p>
+      </div>
+      <p class="md:col-span-4 md:text-right"><a class="link-arrow" href={`${siteUrls.ai}/${lang}/`}>{a.more.link} <span aria-hidden="true">→</span></a></p>
+    </div>
   </section>
 
   {d.cta && <CtaBand heading={ui.ready} href={d.cta.href} label={d.cta.label} />}

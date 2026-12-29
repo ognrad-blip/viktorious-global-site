@@ -1,0 +1,11 @@
+---
+interface Props { name: string; legend: string; bad: string; good: string }
+const { name, legend, bad, good } = Astro.props;
+---
+<fieldset class="m-0 border-0 p-0">
+  <legend class="sr-only">{legend}</legend>
+  <div class="sw">
+    <label><input type="radio" name={name} value="bad" checked autocomplete="off" />{bad}</label>
+    <label><input type="radio" name={name} value="good" autocomplete="off" />{good}</label>
+  </div>
+</fieldset>
